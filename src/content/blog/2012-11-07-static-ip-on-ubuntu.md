@@ -1,4 +1,5 @@
 ---
+cover: /covers/2012-11-07-static-ip-on-ubuntu.svg
 title: "Static IP on Ubuntu"
 date: 2012-11-07
 tags: 

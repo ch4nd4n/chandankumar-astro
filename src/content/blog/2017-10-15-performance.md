@@ -1,4 +1,5 @@
 ---
+cover: /covers/2017-10-15-performance.svg
 title:  "Application Performance"
 date:   2017-10-14
 tags: 

@@ -1,4 +1,5 @@
 ---
+cover: /covers/livingstone-timelapse.svg
 title: Timelapse Livingstone Daisy on a Nikon DSLR
 date: 2021-11-11
 tags: []

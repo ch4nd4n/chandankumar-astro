@@ -1,4 +1,5 @@
 ---
+cover: /covers/01-28-remix-run-mongodb.svg
 title: "Remix Run Tutorial: Mongodb connection with Mongoose and Typegoose"
 date: 2022-01-28
 tags:

@@ -1,11 +1,19 @@
 ---
 /**
  * PostLayout.astro — individual post shell.
- * Large title in accent, date + tag meta, prose body.
+ * Matches the Pardhan Gond post design: breadcrumb, meta, serif title,
+ * framed cover, sticky table of contents, bordered article card.
+ * Site Nav and Footer still come from BaseLayout.
  */
 import BaseLayout from './BaseLayout.astro';
-import Icon from '../components/Icon.astro';
 import CommentSection from '../components/comments/CommentSection';
+import '../styles/gond.css';
+
+interface Heading {
+  depth: number;
+  slug: string;
+  text: string;
+}
 
 interface Props {
   title: string;
@@ -14,141 +22,508 @@ interface Props {
   excerpt: string;
   icon: string;
   slug: string;
+  cover?: string;
+  headings?: Heading[];
+  readingMinutes?: number;
 }
 
-const { title, date, tags, excerpt, icon, slug } = Astro.props;
+const { title, date, tags, excerpt, slug, cover, headings = [], readingMinutes = 1 } = Astro.props;
 
-const dateObj   = new Date(date);
-const formatted = dateObj.toLocaleDateString('en-US', {
-  year: 'numeric', month: 'long', day: 'numeric',
-});
+// Dates are YYYY-MM-DD (parsed as UTC midnight), so format in UTC to avoid showing the previous day.
+const formatted = new Intl.DateTimeFormat('en-US', {
+  year: 'numeric', month: 'short', day: '2-digit', timeZone: 'UTC',
+}).format(new Date(date));
+const tocItems = headings.filter(h => h.depth === 2 || h.depth === 3);
 ---
 
 <BaseLayout title={title} description={excerpt}>
-  <article class="post">
-    <!-- Back link -->
-    <a href="/blog" class="back">← All posts</a>
+  <Fragment slot="head">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Inconsolata:wght@500;700&family=Work+Sans:ital,wght@0,400;0,500;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </Fragment>
 
-    <!-- Header -->
-    <header class="post-header">
-      <div class="post-meta">
-        <Icon name={icon} size={13} stroke={1.6} />
-        <span>{formatted}</span>
-        <span>—</span>
-        <span class="tags">{tags.join(' · ')}</span>
-      </div>
-      <h1 class="post-title">{title}</h1>
-      <p class="post-excerpt">{excerpt}</p>
-      <div class="rule"></div>
-    </header>
-
-    <!-- Body (Markdown renders into .prose) -->
-    <div class="prose">
-      <slot />
+  <div class="gond gond-post">
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-bar">
+      <a href="/blog" class="back-link">← Back to All Posts</a>
+      <span class="post-path">/blog/{slug}</span>
     </div>
 
-    <CommentSection slug={slug} client:load />
-
-    <!-- Tag footer -->
-    <footer class="post-footer">
-      <div class="tag-row">
-        {tags.map(tag => (
-          <a href={`/blog?tag=${tag}`} class="tag">{tag}</a>
-        ))}
+    <!-- Article header -->
+    <header class="article-top-header">
+      <div class="post-meta">
+        <span class="pigment-dot" aria-hidden="true"></span>
+        <time datetime={date}>{formatted}</time>
+        <span aria-hidden="true">•</span>
+        <span>{readingMinutes} min read</span>
       </div>
-      <a href="/blog" class="back-bottom">← Back to archive</a>
+      <h1 class="article-title">{title}</h1>
+      {tags.length > 0 && (
+        <div class="tag-row" role="group" aria-label="Post tags">
+          {tags.map(tag => (
+            <a href={`/blog?tag=${encodeURIComponent(tag)}`} class="tag">{tag}</a>
+          ))}
+        </div>
+      )}
+    </header>
+
+    <!-- Framed cover -->
+    {cover && (
+      <figure class="hero-artwork-frame">
+        <img src={cover} alt={`Pardhan Gond illustration for ${title}`} width="880" height="230" decoding="async" fetchpriority="high" />
+        <figcaption class="artwork-caption">
+          <span>Fig. 01 — Pardhan Gond cover</span>
+        </figcaption>
+      </figure>
+    )}
+
+    <div class:list={['content-grid', { 'content-grid--no-toc': tocItems.length === 0 }]}>
+      <!-- Sticky table of contents -->
+      {tocItems.length > 0 && (
+        <aside class="sticky-sidebar" aria-label="Table of contents">
+          <div class="sidebar-card">
+            <div class="sidebar-title">
+              <span class="pigment-dot pigment-dot--forest" aria-hidden="true"></span>
+              <span>Table of Contents</span>
+            </div>
+            <ul class="toc-nav" id="toc-list">
+              {tocItems.map(item => (
+                <li class:list={[{ 'toc-sub': item.depth === 3 }]}>
+                  <a href={`#${item.slug}`}>{item.text}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </aside>
+      )}
+
+      <!-- Article card -->
+      <article class="article-shell">
+        {excerpt && <blockquote class="lead-quote">{excerpt}</blockquote>}
+
+        <!-- Body (Markdown renders into .prose) -->
+        <div class="prose">
+          <slot />
+        </div>
+
+        <section class="comments-card" aria-label="Comments">
+          <CommentSection slug={slug} client:load />
+        </section>
+      </article>
+    </div>
+
+    <!-- Footer -->
+    <footer class="post-footer">
+      {tags.length > 0 && (
+        <div class="tag-row" role="group" aria-label="Post tags">
+          {tags.map(tag => (
+            <a href={`/blog?tag=${encodeURIComponent(tag)}`} class="tag">{tag}</a>
+          ))}
+        </div>
+      )}
+      <a href="/blog" class="back-link">← Back to Archive</a>
     </footer>
-  </article>
+  </div>
+
+  <script>
+    // Scroll-spy for the table of contents + copy buttons on code blocks.
+    const tocLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>('#toc-list a'));
+    const sections = tocLinks
+      .map(link => document.getElementById(link.getAttribute('href')?.slice(1) ?? ''))
+      .filter((el): el is HTMLElement => el !== null);
+
+    function updateActiveToc() {
+      const pos = window.scrollY + 140;
+      let current = sections[0]?.id ?? '';
+      for (const section of sections) {
+        if (section.offsetTop <= pos) current = section.id;
+      }
+      tocLinks.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === `#${current}`);
+      });
+    }
+    if (tocLinks.length) {
+      window.addEventListener('scroll', updateActiveToc, { passive: true });
+      updateActiveToc();
+    }
+
+    document.querySelectorAll<HTMLPreElement>('.prose pre').forEach(pre => {
+      const win = document.createElement('div');
+      win.className = 'code-window';
+      const head = document.createElement('div');
+      head.className = 'code-header';
+      const label = document.createElement('span');
+      label.textContent = (pre.dataset.language || 'code').toUpperCase();
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'copy-btn';
+      btn.textContent = 'Copy';
+      btn.setAttribute('aria-live', 'polite');
+      btn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(pre.innerText);
+          btn.textContent = 'Copied!';
+          btn.classList.add('copied');
+          setTimeout(() => {
+            btn.textContent = 'Copy';
+            btn.classList.remove('copied');
+          }, 1800);
+        } catch {
+          btn.textContent = 'Copy failed';
+        }
+      });
+      head.append(label, btn);
+      pre.parentNode?.insertBefore(win, pre);
+      win.append(head, pre);
+    });
+  </script>
 </BaseLayout>
 
 <style>
-  .back {
-    display: inline-block;
-    margin: var(--space-8) 0 0;
-    font-size: 13px;
-    font-weight: 500;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--text-muted);
-    text-decoration: none;
-  }
-  .back:hover { color: var(--text-primary); }
-
-  .post-header {
-    padding: var(--space-8) 0 var(--space-6);
-    border-bottom: 1px solid var(--border);
+  .gond-post {
+    padding: var(--space-8) 0 var(--space-12);
   }
 
-  .post-meta {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 11px;
-    font-weight: 500;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--text-muted);
-    margin-bottom: var(--space-4);
+  /* Visible keyboard focus everywhere (no focus ring on mouse click) */
+  .back-link:focus-visible,
+  .tag:focus-visible,
+  .toc-nav a:focus-visible,
+  .gond-post :global(a:focus-visible),
+  .gond-post :global(.copy-btn:focus-visible) {
+    outline: 2px solid var(--g-terracotta);
+    outline-offset: 2px;
   }
 
-  .post-title {
-    font-size: clamp(36px, 6vw, 72px);
-    font-weight: 800;
-    letter-spacing: -0.04em;
-    line-height: 0.92;
-    color: var(--accent);
-    margin: 0 0 var(--space-6);
-    max-width: 20ch;
+  /* Skip double-tap zoom delay on tappable controls */
+  .back-link, .tag, .toc-nav a, .prose :global(.copy-btn) {
+    touch-action: manipulation;
   }
 
-  .post-excerpt {
-    font-size: var(--text-base);
-    line-height: var(--leading-relaxed);
-    color: var(--text-muted);
-    max-width: var(--measure-prose);
-    margin: 0;
-  }
-
-  .rule {
-    height: 1px;
-    background: var(--border);
-    margin-top: var(--space-6);
-  }
-
-  .prose { margin-top: var(--space-8); }
-
-  .post-footer {
-    margin-top: var(--space-12);
-    padding-top: var(--space-6);
-    border-top: 1px solid var(--border);
+  /* Breadcrumb */
+  .breadcrumb-bar {
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: var(--space-4);
+    gap: 0.75rem;
+    margin-bottom: 1.4rem;
   }
-
-  .tag-row { display: flex; flex-wrap: wrap; gap: var(--space-2); }
-
-  .tag {
-    font-size: 11px;
-    font-weight: 500;
-    letter-spacing: 0.1em;
+  .back-link {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 0.84rem;
     text-transform: uppercase;
-    color: var(--text-muted);
+    letter-spacing: 0.07em;
+    color: var(--g-forest);
+    background: var(--g-surface);
+    border: 1.5px solid var(--g-ink);
+    padding: 0.35rem 0.75rem;
     text-decoration: none;
-    padding: 4px 8px;
-    border: 1px solid var(--border);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
   }
-  .tag:hover { border-color: var(--border-strong); color: var(--text-primary); }
+  .back-link:hover { background: var(--g-ink); color: var(--g-canvas); }
+  .post-path {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--g-muted);
+    letter-spacing: 0.04em;
+  }
 
-  .back-bottom {
-    font-size: 13px;
-    font-weight: 500;
+  /* Article header */
+  .article-top-header { margin-bottom: 1.75rem; }
+  .post-meta {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 0.84rem;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--g-muted);
+    margin-bottom: 0.6rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .pigment-dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    border: 1.5px solid var(--g-ink);
+    background: var(--g-forest);
+    flex-shrink: 0;
+  }
+  .pigment-dot--forest { background: var(--g-forest); }
+  .article-title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 2.35rem;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: var(--g-text);
+    margin-bottom: 0.95rem;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+  .tag-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .tag {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    background: var(--g-surface);
+    border: 1.5px solid var(--g-ink);
+    padding: 0.2rem 0.65rem;
+    color: var(--g-text);
+    text-decoration: none;
+  }
+  .tag:hover { background: var(--g-ink); color: var(--g-canvas); }
+
+  /* Framed cover (double border, hard offset shadow) */
+  .hero-artwork-frame {
+    margin: 0 0 2.25rem;
+    background: var(--g-surface);
+    border: 2px solid var(--g-ink);
+    outline: 1px solid var(--g-ink);
+    outline-offset: -6px;
+    padding: 6px;
+    box-shadow: 5px 5px 0 var(--g-ink);
+  }
+  .hero-artwork-frame img { display: block; width: 100%; height: auto; }
+  .artwork-caption {
+    padding: 0.55rem 0.85rem 0.35rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--g-muted);
+  }
+
+  /* Two-column layout */
+  .content-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: start;
+  }
+  @media (min-width: 920px) {
+    .content-grid { grid-template-columns: 265px minmax(0, 1fr); }
+    .content-grid--no-toc { grid-template-columns: minmax(0, 1fr); }
+    .sticky-sidebar { position: sticky; top: 1.5rem; }
+  }
+  .sticky-sidebar { display: flex; flex-direction: column; gap: 1.25rem; }
+
+  .sidebar-card {
+    background: var(--g-surface);
+    border: 2px solid var(--g-ink);
+    outline: 1px solid var(--g-ink);
+    outline-offset: -5px;
+    padding: 1.2rem 1.25rem;
+  }
+  .sidebar-title {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--g-forest);
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+  .toc-nav {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+  .toc-nav li { margin: 0; padding: 0; }
+  .toc-nav a {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 0.84rem;
+    color: var(--g-muted);
+    text-decoration: none;
+    display: block;
+    padding: 0.2rem 0.35rem;
+    border-left: 3px solid transparent;
+  }
+  .toc-nav a:hover { color: var(--g-text); }
+  .toc-nav a.active {
+    color: var(--g-text);
+    background: var(--g-canvas);
+    border-left-color: var(--g-terracotta);
+  }
+  .toc-nav .toc-sub a { padding-left: 1.1rem; font-size: 0.8rem; }
+
+  /* Article card */
+  .article-shell {
+    background: var(--g-surface);
+    border: 2px solid var(--g-ink);
+    outline: 1px solid var(--g-ink);
+    outline-offset: -6px;
+    padding: 2.15rem 2.25rem;
+    min-width: 0;
+  }
+  .lead-quote {
+    background: var(--g-canvas);
+    border: 2px solid var(--g-ink);
+    border-left: 6px solid var(--g-forest);
+    padding: 1rem 1.25rem;
+    margin: 0 0 1.35rem;
+    font-family: var(--font-display);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 1.1rem;
+    line-height: 1.5;
+    color: var(--g-text);
+  }
+
+  /* Prose — reference typography */
+  .prose { margin-top: 0; font-size: 1.02rem; line-height: 1.7; color: var(--g-text); }
+  .prose :global(p) { margin-bottom: 1.15rem; }
+  .prose :global(h2) {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.58rem;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin: var(--space-12) 0 0.85rem;
+    color: var(--g-text);
+    scroll-margin-top: 1.5rem;
+    text-wrap: balance;
+  }
+  .prose :global(h3) {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.22rem;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    margin: 1.45rem 0 0.6rem;
+    color: var(--g-text);
+    scroll-margin-top: 1.5rem;
+  }
+  .prose :global(ul), .prose :global(ol) {
+    margin: 0.75rem 0 1.35rem 1.45rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+  .prose :global(li::marker) {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    color: var(--g-terracotta);
+  }
+  .prose :global(a) { color: var(--g-terracotta); }
+  .prose :global(:not(pre) > code) {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 0.93em;
+    background: var(--g-canvas);
+    border: 1px solid var(--g-muted);
+    padding: 0.1rem 0.38rem;
+    color: var(--g-terracotta);
+  }
+  .prose :global(blockquote) {
+    background: var(--g-canvas);
+    border: 2px solid var(--g-ink);
+    border-left: 6px solid var(--g-forest);
+    padding: 1rem 1.25rem;
+    margin: 1.35rem 0;
+    font-family: var(--font-display);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 1.05rem;
+  }
+  .prose :global(hr) {
+    border: 0;
+    height: 1.5px;
+    background: var(--g-ink);
+    margin: 1.9rem 0;
+  }
+
+  /* Code windows — frame + copy button (Shiki keeps its own highlighting) */
+  .prose :global(.code-window) {
+    margin: 1rem 0 1.55rem;
+    border: 2px solid var(--g-ink);
+    background: var(--g-code);
+    box-shadow: 4px 4px 0 rgba(27, 25, 23, 0.25);
+  }
+  .prose :global(.code-header) {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.45rem 0.9rem;
+    background: var(--g-code-bar);
+    border-bottom: 1.5px solid var(--g-code-line);
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: var(--text-muted);
-    text-decoration: none;
+    color: var(--g-ochre);
   }
-  .back-bottom:hover { color: var(--text-primary); }
+  .prose :global(.copy-btn) {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 0.75rem;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    background: var(--g-canvas);
+    color: var(--g-text);
+    border: 1.5px solid var(--g-ink);
+    padding: 0.2rem 0.6rem;
+    cursor: pointer;
+  }
+  .prose :global(.copy-btn:hover) { background: var(--g-ochre); }
+  .prose :global(.copy-btn.copied) { background: var(--g-forest); color: var(--g-canvas); }
+  .prose :global(.code-window pre) {
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    padding: 1.05rem 1.2rem;
+    font-family: var(--font-mono);
+    font-size: 0.92rem;
+    line-height: 1.58;
+  }
+
+  /* Comments card */
+  .comments-card {
+    margin-top: 2.25rem;
+    background: var(--g-canvas);
+    border: 2px solid var(--g-ink);
+    outline: 1px solid var(--g-ink);
+    outline-offset: -5px;
+    padding: 1.4rem 1.5rem;
+  }
+
+  /* Footer */
+  .post-footer {
+    margin-top: var(--space-12);
+    padding-top: 1.25rem;
+    border-top: 2px solid var(--g-ink);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  .post-footer .tag { font-size: 0.74rem; }
+
+  @media (max-width: 640px) {
+    .article-title { font-size: 1.72rem; }
+    .article-shell { padding: 1.35rem 1.15rem; }
+    .comments-card { padding: 1.1rem; }
+  }
 </style>

@@ -1,0 +1,140 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <!-- Definitions for repetitive patterns in Gond art -->
+  <defs>
+    <!-- Wave line pattern for filling areas -->
+    <pattern id="waveFill" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 10 Q 5 5, 10 10 T 20 10" fill="none" stroke="#C84B31" stroke-width="2"/>
+    </pattern>
+    <pattern id="dashFill" width="12" height="12" patternUnits="userSpaceOnUse">
+      <line x1="2" y1="6" x2="10" y2="6" stroke="#2D6A4F" stroke-width="2.5" stroke-linecap="round"/>
+    </pattern>
+    <pattern id="dotFill" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="2.5" fill="#E09F24"/>
+    </pattern>
+  </defs>
+
+  <!-- Background: Unbleached khadi paper -->
+  <rect width="880" height="230" fill="#EFE7D6"/>
+
+  <!-- Crisp double-line border -->
+  <rect x="10" y="10" width="860" height="210" fill="none" stroke="#1B1917" stroke-width="3"/>
+  <rect x="16" y="16" width="848" height="198" fill="none" stroke="#1B1917" stroke-width="1"/>
+
+  <!-- Gond Art Motif: Majestic Mountain Ibex / Markhor (Symbolizing Leh / Kashmir) -->
+  <g id="ibex-silhouette">
+    <!-- Body Silhouette (Bold dark animal) -->
+    <path d="M 180 140 
+             C 170 110, 190 90, 220 85
+             C 240 80, 260 70, 280 90
+             C 300 110, 340 105, 360 115
+             C 380 125, 390 145, 385 165
+             C 380 185, 360 195, 330 190
+             C 310 185, 290 195, 270 190
+             C 250 185, 230 195, 200 190
+             C 180 185, 175 160, 180 140 Z" 
+          fill="#1B1917" stroke="#1B1917" stroke-width="2"/>
+
+    <!-- Head & Snout -->
+    <path d="M 180 110 C 160 100, 140 105, 130 115 C 140 125, 160 125, 180 130 Z" fill="#1B1917"/>
+
+    <!-- Majestic Curved Horns -->
+    <path d="M 165 105 C 130 90, 100 50, 110 30 C 120 15, 150 25, 160 50 C 168 70, 175 90, 180 105" 
+          fill="none" stroke="#1B1917" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 165 105 C 130 90, 100 50, 110 30 C 120 15, 150 25, 160 50 C 168 70, 175 90, 180 105" 
+          fill="none" stroke="#EFE7D6" stroke-width="2" stroke-dasharray="4,6"/>
+
+    <!-- Legs -->
+    <rect x="210" y="185" width="12" height="30" fill="#1B1917"/>
+    <rect x="235" y="185" width="12" height="28" fill="#1B1917"/>
+    <rect x="325" y="185" width="12" height="30" fill="#1B1917"/>
+    <rect x="350" y="185" width="12" height="28" fill="#1B1917"/>
+
+    <!-- Interior Surface Textures (Gond pattern fills) -->
+    <!-- Torso Pattern Block 1 (Wave lines) -->
+    <path d="M 220 105 C 240 100, 260 105, 270 130 C 260 160, 230 160, 220 135 Z" fill="url(#waveFill)" stroke="#1B1917" stroke-width="2"/>
+    
+    <!-- Torso Pattern Block 2 (Dashes) -->
+    <path d="M 280 110 C 300 110, 330 120, 335 145 C 330 170, 290 170, 280 145 Z" fill="url(#dashFill)" stroke="#1B1917" stroke-width="2"/>
+
+    <!-- Rhythmic Tribal Dot Accents on Animal Body -->
+    <circle cx="200" cy="135" r="3" fill="#EFE7D6"/>
+    <circle cx="210" cy="145" r="3" fill="#EFE7D6"/>
+    <circle cx="205" cy="155" r="3" fill="#EFE7D6"/>
+    <circle cx="365" cy="140" r="3" fill="#EFE7D6"/>
+    <circle cx="355" cy="155" r="3" fill="#EFE7D6"/>
+    <circle cx="370" cy="165" r="3" fill="#EFE7D6"/>
+  </g>
+
+  <!-- Gond Art Motif: Sacred Chinar / Mountain Tree (Right Side) -->
+  <g id="chinar-tree">
+    <!-- Tree Trunk -->
+    <path d="M 700 215 C 695 180, 705 140, 690 110 L 715 110 C 705 140, 715 180, 720 215 Z" fill="#1B1917"/>
+    
+    <!-- Tree Foliage Canopy (Stacked Leafy Lobes) -->
+    <path d="M 700 110 C 640 110, 630 60, 670 40 C 700 20, 710 40, 730 30 C 760 20, 780 60, 740 90 C 730 100, 715 105, 700 110 Z" 
+          fill="#2D6A4F" stroke="#1B1917" stroke-width="3"/>
+
+    <!-- Interior Surface: Turmeric Ochre Dots and Waves in Canopy -->
+    <circle cx="670" cy="60" r="6" fill="#E09F24"/>
+    <circle cx="700" cy="50" r="8" fill="#E09F24"/>
+    <circle cx="730" cy="65" r="5" fill="#E09F24"/>
+    <circle cx="690" cy="80" r="6" fill="#E09F24"/>
+    <path d="M 670 75 Q 700 55, 730 75" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+    <path d="M 660 60 Q 700 35, 740 55" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+  </g>
+
+  <!-- Gond Art Motif: Migratory Mountain Birds (Representing travel) -->
+  <g id="birds" stroke="#1B1917" stroke-width="3" fill="none" stroke-linecap="round">
+    <!-- Bird 1 -->
+    <path d="M 450 60 Q 465 40, 480 60 Q 495 40, 510 60"/>
+    <!-- Bird 2 -->
+    <path d="M 530 45 Q 542 30, 555 45 Q 567 30, 580 45"/>
+    <!-- Bird 3 -->
+    <path d="M 490 90 Q 500 75, 510 90 Q 520 75, 530 90"/>
+  </g>
+
+  <!-- Gond Art Motif: Stylized Himalayan Mountains & Sun (Background Center) -->
+  <g id="mountains-sun">
+    <!-- Radiant Tribal Sun -->
+    <circle cx="500" cy="130" r="28" fill="#E09F24" stroke="#1B1917" stroke-width="3"/>
+    <!-- Sun Rays (Dashes and triangles) -->
+    <line x1="500" y1="90" x2="500" y2="78" stroke="#1B1917" stroke-width="3" stroke-linecap="round"/>
+    <line x1="535" y1="95" x2="545" y2="85" stroke="#1B1917" stroke-width="3" stroke-linecap="round"/>
+    <line x1="540" y1="130" x2="552" y2="130" stroke="#1B1917" stroke-width="3" stroke-linecap="round"/>
+    <line x1="465" y1="95" x2="455" y2="85" stroke="#1B1917" stroke-width="3" stroke-linecap="round"/>
+    <line x1="460" y1="130" x2="448" y2="130" stroke="#1B1917" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Mountain Range Silhouettes -->
+    <polygon points="380,215 440,140 500,215" fill="#C84B31" stroke="#1B1917" stroke-width="3"/>
+    <polygon points="460,215 540,110 620,215" fill="#2D6A4F" stroke="#1B1917" stroke-width="3"/>
+    <polygon points="560,215 620,150 680,215" fill="#C84B31" stroke="#1B1917" stroke-width="3"/>
+
+    <!-- Mountain Interior Pattern: Parallel Dashes and Dots -->
+    <line x1="435" y1="175" x2="445" y2="175" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="430" y1="185" x2="450" y2="185" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="425" y1="195" x2="455" y2="195" stroke="#EFE7D6" stroke-width="2"/>
+
+    <circle cx="540" cy="160" r="3" fill="#EFE7D6"/>
+    <circle cx="530" cy="175" r="3" fill="#EFE7D6"/>
+    <circle cx="550" cy="175" r="3" fill="#EFE7D6"/>
+    <circle cx="520" cy="190" r="3" fill="#EFE7D6"/>
+    <circle cx="540" cy="190" r="3" fill="#EFE7D6"/>
+    <circle cx="560" cy="190" r="3" fill="#EFE7D6"/>
+  </g>
+
+  <!-- Traditional Gond Border Embellishments (Ground line & Dots) -->
+  <line x1="22" y1="215" x2="858" y2="215" stroke="#1B1917" stroke-width="3"/>
+  <line x1="22" y1="219" x2="858" y2="219" stroke="#1B1917" stroke-width="1"/>
+  
+  <!-- Ground Flora / Grass Tufts (Bottom Border) -->
+  <path d="M 50 215 L 55 195 L 60 215 L 65 198 L 70 215" fill="none" stroke="#1B1917" stroke-width="2"/>
+  <path d="M 120 215 L 127 190 L 135 215 L 140 195 L 145 215" fill="none" stroke="#1B1917" stroke-width="2"/>
+  <path d="M 780 215 L 785 192 L 790 215 L 797 196 L 804 215" fill="none" stroke="#1B1917" stroke-width="2"/>
+
+  <!-- Border Corner Tribal Accents (Filled Squares & Dots) -->
+  <rect x="22" y="22" width="10" height="10" fill="#C84B31"/>
+  <rect x="848" y="22" width="10" height="10" fill="#C84B31"/>
+  <rect x="22" y="198" width="10" height="10" fill="#C84B31"/>
+  <rect x="848" y="198" width="10" height="10" fill="#C84B31"/>
+
+</svg>

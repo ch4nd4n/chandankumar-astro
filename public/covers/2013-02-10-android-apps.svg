@@ -1,0 +1,139 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Reusable Gond Dot/Dash Fills for Interior Textures -->
+    <pattern id="gond-dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.5" fill="#C84B31" />
+    </pattern>
+    <pattern id="gond-waves" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="8" x2="16" y2="8" stroke="#E09F24" stroke-width="2.5" />
+    </pattern>
+    <pattern id="gond-dashes" width="10" height="10" patternUnits="userSpaceOnUse">
+      <line x1="5" y1="0" x2="5" y2="10" stroke="#2D6A4F" stroke-width="2" />
+    </pattern>
+  </defs>
+
+  <!-- Background: Unbleached Khadi Paper -->
+  <rect x="0" y="0" width="880" height="230" fill="#EFE7D6" />
+
+  <!-- Outer Crisp Double-Line Border -->
+  <rect x="8" y="8" width="864" height="214" fill="none" stroke="#1B1917" stroke-width="3" />
+  <rect x="14" y="14" width="852" height="202" fill="none" stroke="#1B1917" stroke-width="1" />
+
+  <!-- Decorative Border Corner Motifs (Gond Style Triangles) -->
+  <polygon points="8,8 35,8 8,35" fill="#C84B31" />
+  <polygon points="872,8 845,8 872,35" fill="#2D6A4F" />
+  <polygon points="8,222 35,222 8,195" fill="#E09F24" />
+  <polygon points="872,222 845,222 872,195" fill="#C84B31" />
+
+  <!-- LEFT: Gond Sacred Tree of Technology (Merging Android Robot silhouette with Tribal Tree Motif) -->
+  <g id="gond-tree-robot">
+    <!-- Tree Trunk / Android Body Base -->
+    <path d="M 120,195 L 140,120 L 120,90 L 160,90 L 140,120 L 160,195 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="3" />
+    <rect x="110" y="90" width="60" height="75" rx="30" fill="url(#gond-dashes)" stroke="#1B1917" stroke-width="3" />
+    
+    <!-- Android Head (Tree Canopy Root) -->
+    <path d="M 115,70 L 165,70 C 175,70 175,35 140,35 C 105,35 105,70 115,70 Z" fill="#C84B31" stroke="#1B1917" stroke-width="3" />
+    <!-- Antennas -->
+    <line x1="125" y1="35" x2="115" y2="18" stroke="#1B1917" stroke-width="3" />
+    <line x1="155" y1="35" x2="165" y2="18" stroke="#1B1917" stroke-width="3" />
+    <!-- Eyes -->
+    <circle cx="127" cy="52" r="3" fill="#EFE7D6" />
+    <circle cx="153" cy="52" r="3" fill="#EFE7D6" />
+
+    <!-- Foliage / Branches branching out (Tribal Leaf/Bird motifs) -->
+    <!-- Left Branch -->
+    <path d="M 115,95 Q 70,85 50,110 Q 30,135 60,150 Q 85,140 115,115 Z" fill="#E09F24" stroke="#1B1917" stroke-width="3" />
+    <path d="M 50,110 Q 40,120 60,150 Z" fill="url(#gond-waves)" />
+    
+    <!-- Right Branch -->
+    <path d="M 165,95 Q 210,85 230,110 Q 250,135 220,150 Q 195,140 165,115 Z" fill="#E09F24" stroke="#1B1917" stroke-width="3" />
+    <path d="M 230,110 Q 240,120 220,150 Z" fill="url(#gond-waves)" />
+  </g>
+
+  <!-- CENTER-LEFT: Gond Musical Bird (Representing Google Music / Audio) -->
+  <g id="gond-bird">
+    <!-- Bird Body -->
+    <path d="M 330,120 C 310,100 290,130 310,160 C 330,190 380,180 400,140 C 420,100 380,70 330,120 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="3" />
+    <!-- Bird Interior Texture -->
+    <path d="M 335,110 C 320,105 315,130 330,150 C 350,165 370,140 360,120 Z" fill="url(#gond-dots)" />
+    
+    <!-- Bird Head & Beak -->
+    <path d="M 400,120 C 415,120 425,105 435,110 C 425,120 415,130 400,130 Z" fill="#C84B31" stroke="#1B1917" stroke-width="3" />
+    <circle cx="410" cy="116" r="2.5" fill="#EFE7D6" />
+
+    <!-- Elaborate Tail Feathers -->
+    <path d="M 290,140 Q 250,120 230,100 Q 260,150 290,160 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2.5" />
+    <path d="M 295,150 Q 250,160 220,165 Q 255,180 295,170 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2.5" />
+    <path d="M 300,160 Q 260,200 240,210 Q 275,200 305,180 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2.5" />
+
+    <!-- Musical Notes as Tribal Flying Insects/Seeds -->
+    <circle cx="455" cy="80" r="6" fill="#C84B31" stroke="#1B1917" stroke-width="2" />
+    <line x1="461" y1="80" x2="461" y2="60" stroke="#1B1917" stroke-width="2" />
+    <path d="M 461,60 C 470,55 475,65 480,60" fill="none" stroke="#1B1917" stroke-width="2" />
+
+    <circle cx="495" cy="110" r="5" fill="#2D6A4F" stroke="#1B1917" stroke-width="2" />
+    <line x1="500" y1="110" x2="500" y2="92" stroke="#1B1917" stroke-width="2" />
+    <path d="M 500,92 C 508,88 512,96 518,92" fill="none" stroke="#1B1917" stroke-width="2" />
+  </g>
+
+  <!-- CENTER-RIGHT: Gond Wildlife Companion (Leopard/Tiger silhouette representing connectivity/tricks) -->
+  <g id="gond-animal">
+    <!-- Panther Body -->
+    <path d="M 570,175 L 570,130 C 570,110 590,95 620,95 L 680,95 C 710,95 720,110 720,130 L 720,175 Z" fill="#1B1917" stroke="#1B1917" stroke-width="3" />
+    <!-- Animal Interior Patterns (Gond multi-colored dashes and dots) -->
+    <rect x="585" y="105" width="120" height="60" fill="url(#gond-waves)" />
+    
+    <!-- Head & Ears -->
+    <path d="M 700,95 L 720,65 L 735,85 L 730,105 Z" fill="#1B1917" stroke="#1B1917" stroke-width="3" />
+    <circle cx="720" cy="83" r="3" fill="#E09F24" />
+
+    <!-- Legs -->
+    <rect x="580" y="175" width="14" height="30" fill="#2D6A4F" stroke="#1B1917" stroke-width="2.5" />
+    <rect x="610" y="175" width="14" height="30" fill="#2D6A4F" stroke="#1B1917" stroke-width="2.5" />
+    <rect x="670" y="175" width="14" height="30" fill="#2D6A4F" stroke="#1B1917" stroke-width="2.5" />
+    <rect x="700" y="175" width="14" height="30" fill="#2D6A4F" stroke="#1B1917" stroke-width="2.5" />
+
+    <!-- Tail -->
+    <path d="M 570,140 Q 540,150 535,120 Q 530,100 550,115" fill="none" stroke="#1B1917" stroke-width="5" stroke-linecap="round" />
+  </g>
+
+  <!-- RIGHT: Tribal Sun/Connectivity Motif -->
+  <g id="gond-sun">
+    <circle cx="810" cy="115" r="32" fill="#E09F24" stroke="#1B1917" stroke-width="3" />
+    <circle cx="810" cy="115" r="20" fill="url(#gond-dots)" />
+    <!-- Rays -->
+    <line x1="810" y1="73" x2="810" y2="60" stroke="#1B1917" stroke-width="3" />
+    <line x1="810" y1="157" x2="810" y2="170" stroke="#1B1917" stroke-width="3" />
+    <line x1="768" y1="115" x2="755" y2="115" stroke="#1B1917" stroke-width="3" />
+    <line x1="852" y1="115" x2="865" y2="115" stroke="#1B1917" stroke-width="3" />
+    <line x1="780" y1="85" x2="770" y2="75" stroke="#1B1917" stroke-width="3" />
+    <line x1="840" y1="145" x2="850" y2="155" stroke="#1B1917" stroke-width="3" />
+    <line x1="780" y1="145" x2="770" y2="155" stroke="#1B1917" stroke-width="3" />
+    <line x1="840" y1="85" x2="850" y2="75" stroke="#1B1917" stroke-width="3" />
+  </g>
+
+  <!-- Gond Ground Line (Traditional dotted & dashed baseline) -->
+  <line x1="20" y1="205" x2="860" y2="205" stroke="#1B1917" stroke-width="4" />
+  <line x1="20" y1="212" x2="860" y2="212" stroke="#C84B31" stroke-width="3" stroke-dasharray="8,6" />
+
+  <!-- Filling negative spaces with traditional Gond signature dashes and comma-strokes -->
+  <g id="gond-signatures" stroke="#1B1917" stroke-width="2" stroke-linecap="round">
+    <!-- Top edge fills -->
+    <line x1="250" y1="30" x2="255" y2="45" />
+    <line x1="260" y1="25" x2="265" y2="40" />
+    <line x1="270" y1="30" x2="275" y2="45" />
+
+    <line x1="510" y1="25" x2="515" y2="40" />
+    <line x1="520" y1="30" x2="525" y2="45" />
+    <line x1="530" y1="25" x2="535" y2="40" />
+
+    <!-- Between bird and animal -->
+    <line x1="480" y1="170" x2="495" y2="170" />
+    <line x1="485" y1="180" x2="500" y2="180" />
+    <circle cx="510" cy="175" r="2" fill="#C84B31" />
+    <circle cx="470" cy="175" r="2" fill="#2D6A4F" />
+
+    <line x1="760" y1="180" x2="775" y2="180" />
+    <line x1="765" y1="190" x2="780" y2="190" />
+  </g>
+</svg>

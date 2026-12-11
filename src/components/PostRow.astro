@@ -49,11 +49,10 @@ const summary = (excerpt?.trim() || description?.trim() || generated || '').trim
 const wordCount = plainBody ? plainBody.split(/\s+/).filter(Boolean).length : 0;
 const readingMinutes = Math.max(1, Math.ceil(wordCount / 220));
 
-// Format date: "2026-05-12" → "May 12, 2026"
-const dateObj = new Date(date);
-const formatted = dateObj.toLocaleDateString('en-US', {
-  year: 'numeric', month: 'long', day: 'numeric',
-});
+// Format date: "2026-05-12" → "May 12, 2026". Dates parse as UTC midnight, so format in UTC.
+const formatted = new Intl.DateTimeFormat('en-US', {
+  year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC',
+}).format(new Date(date));
 ---
 
 <article class:list={['row', { 'row--last': isLast }]}>
@@ -74,20 +73,18 @@ const formatted = dateObj.toLocaleDateString('en-US', {
 
   <!-- Body -->
   <div class="body">
+    <a href={href} class="title-link">
+      <h2 class="title">{title}</h2>
+    </a>
     <div class="meta">
-      <span>{formatted}</span>
-      <span>·</span>
-      <span>{readingMinutes} min read</span>
+      <span class="nowrap">{readingMinutes} min read</span>
       {tags.length > 0 && (
         <>
-          <span>—</span>
+          <span aria-hidden="true">—</span>
           <span>{tags.join(' · ')}</span>
         </>
       )}
     </div>
-    <a href={href} class="title-link">
-      <h2 class="title">{title}</h2>
-    </a>
     {summary && <p class="summary">{summary}</p>}
   </div>
 </article>
@@ -153,7 +150,9 @@ const formatted = dateObj.toLocaleDateString('en-US', {
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--text-muted);
+    flex-wrap: wrap;
   }
+  .nowrap { white-space: nowrap; }
   .title-link { text-decoration: none; color: var(--text-primary); }
   .row:hover .title { text-decoration: underline; text-decoration-thickness: 2px; }
 

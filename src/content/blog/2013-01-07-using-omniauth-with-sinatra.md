@@ -1,4 +1,5 @@
 ---
+cover: /covers/2013-01-07-using-omniauth-with-sinatra.svg
 title: "Using Omniauth with Sinatra"
 date: 2013-01-07
 tags: 

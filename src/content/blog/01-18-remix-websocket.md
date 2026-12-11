@@ -1,4 +1,5 @@
 ---
+cover: /covers/01-18-remix-websocket.svg
 title: "Remix: Web Socket connection Tutorial under 5 minutes, and beyond"
 date: 2022-01-18
 tags:

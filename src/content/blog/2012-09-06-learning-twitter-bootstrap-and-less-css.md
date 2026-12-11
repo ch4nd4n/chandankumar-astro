@@ -1,4 +1,5 @@
 ---
+cover: /covers/2012-09-06-learning-twitter-bootstrap-and-less-css.svg
 title: "Learning Twitter Bootstrap and Less CSS"
 date: 2012-09-06
 tags: 

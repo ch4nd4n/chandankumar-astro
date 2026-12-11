@@ -1,0 +1,145 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dot-fill" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.5" fill="#1B1917"/>
+    </pattern>
+    <pattern id="dash-fill" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 0 6 L 12 6" stroke="#1B1917" stroke-width="2"/>
+    </pattern>
+    <pattern id="wave-fill" x="0" y="0" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M 0 7 Q 3.5 2, 7 7 T 14 7" fill="none" stroke="#1B1917" stroke-width="1.8"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="880" height="230" fill="#EFE7D6"/>
+
+  <!-- Border -->
+  <rect x="10" y="10" width="860" height="210" fill="none" stroke="#1B1917" stroke-width="3"/>
+  <rect x="16" y="16" width="848" height="198" fill="none" stroke="#1B1917" stroke-width="1"/>
+
+  <!-- Gond Tree Root / Base (Center) -->
+  <path d="M 440 220 L 410 180 L 470 180 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+  <line x1="430" y1="200" x2="430" y2="185" stroke="#EFE7D6" stroke-width="2"/>
+  <line x1="450" y1="200" x2="450" y2="185" stroke="#EFE7D6" stroke-width="2"/>
+
+  <!-- Left Motif: Point-and-Shoot Camera Bird (Compact Form) -->
+  <g transform="translate(45, 30)">
+    <!-- Foliage / Canopy surrounding the left bird -->
+    <path d="M 120 50 C 90 20, 30 20, 10 50 C -10 80, 10 120, 50 130 C 90 140, 140 100, 120 50 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2.5"/>
+    <!-- Internal Gond Patterns for Left Canopy -->
+    <circle cx="40" cy="60" r="15" fill="#E09F24" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="80" cy="80" r="12" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="65" cy="40" r="10" fill="#EFE7D6" stroke="#1B1917" stroke-width="2"/>
+    
+    <!-- Bird Silhouette (Compact / Point-and-Shoot) -->
+    <!-- Tail -->
+    <path d="M 30 110 L 5 135 L 25 140 Z" fill="#1B1917" stroke="#1B1917" stroke-width="2"/>
+    <!-- Body -->
+    <ellipse cx="80" cy="115" rx="35" ry="25" fill="#1B1917" stroke="#1B1917" stroke-width="2"/>
+    <!-- Neck & Head -->
+    <path d="M 105 105 C 120 100, 130 80, 120 65 C 115 58, 105 60, 105 70 Z" fill="#1B1917" stroke="#1B1917" stroke-width="2"/>
+    <!-- Beak (Lens-like protruding shape) -->
+    <polygon points="120,68 140,73 120,78" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+    <!-- Wing (Camera Lens Symbolism) -->
+    <ellipse cx="85" cy="115" rx="20" ry="14" fill="#EFE7D6" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="85" cy="115" r="8" fill="#E09F24" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="85" cy="115" r="3" fill="#1B1917"/>
+
+    <!-- Interior Surface Textures -->
+    <path d="M 55 110 Q 60 120, 65 110" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="95" y1="110" x2="105" y2="110" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="95" y1="120" x2="105" y2="120" stroke="#EFE7D6" stroke-width="2"/>
+  </g>
+
+  <!-- Central Gond Tree Trunk & Branches -->
+  <path d="M 430 180 C 420 140, 420 100, 435 60 L 445 60 C 460 100, 460 140, 450 180 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2.5"/>
+  <!-- Tree Bark Details -->
+  <line x1="435" y1="160" x2="445" y2="150" stroke="#1B1917" stroke-width="2"/>
+  <line x1="435" y1="130" x2="445" y2="120" stroke="#1B1917" stroke-width="2"/>
+  <line x1="435" y1="100" x2="445" y2="90" stroke="#1B1917" stroke-width="2"/>
+  <line x1="435" y1="70" x2="445" y2="60" stroke="#1B1917" stroke-width="2"/>
+
+  <!-- Branch extensions -->
+  <path d="M 438 90 C 380 70, 320 80, 280 110" fill="none" stroke="#1B1917" stroke-width="4"/>
+  <path d="M 442 90 C 500 70, 560 80, 600 110" fill="none" stroke="#1B1917" stroke-width="4"/>
+
+  <!-- Right Motif: Mirrorless Camera Deer / Stag (Agile Form) -->
+  <g transform="translate(580, 35)">
+    <!-- Foliage / Canopy surrounding the right animal -->
+    <path d="M 40 40 C 80 10, 140 20, 160 50 C 180 80, 150 125, 110 135 C 70 145, 20 110, 25 70 C 27 50, 30 45, 40 40 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2.5"/>
+    <!-- Internal Gond Patterns for Right Canopy -->
+    <circle cx="90" cy="50" r="14" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="130" cy="85" r="12" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="60" cy="90" r="10" fill="#EFE7D6" stroke="#1B1917" stroke-width="2"/>
+
+    <!-- Stag / Deer Silhouette (Mirrorless - Sleek & Modular) -->
+    <!-- Legs -->
+    <polyline points="50,140 50,175 42,175" fill="none" stroke="#1B1917" stroke-width="3"/>
+    <polyline points="65,140 65,175 73,175" fill="none" stroke="#1B1917" stroke-width="3"/>
+    <polyline points="120,135 125,175 133,175" fill="none" stroke="#1B1917" stroke-width="3"/>
+    <polyline points="135,135 145,175 153,175" fill="none" stroke="#1B1917" stroke-width="3"/>
+    
+    <!-- Body -->
+    <ellipse cx="95" cy="115" rx="45" ry="25" fill="#1B1917" stroke="#1B1917" stroke-width="2"/>
+    
+    <!-- Neck and Head -->
+    <path d="M 125 105 L 150 75 L 140 65 L 120 90 Z" fill="#1B1917" stroke="#1B1917" stroke-width="2"/>
+    <!-- Snout -->
+    <polygon points="150,75 162,72 155,80" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+    <!-- Antlers (Symbolizing interchangeable viewfinder/hotshoe mounts) -->
+    <path d="M 135 68 C 130 45, 140 30, 155 20 M 142 50 C 155 40, 165 45, 175 35 M 138 60 C 120 45, 110 35, 105 20" fill="none" stroke="#1B1917" stroke-width="2.5"/>
+
+    <!-- Flank / Lens Sensor Symbolism (Large circular body pattern) -->
+    <circle cx="95" cy="115" r="16" fill="#EFE7D6" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="95" cy="115" r="9" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="95" cy="115" r="3" fill="#EFE7D6"/>
+
+    <!-- Interior Surface Patterns (Dots and Dashes on Body) -->
+    <line x1="60" y1="105" x2="70" y2="105" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="60" y1="112" x2="70" y2="112" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="60" y1="119" x2="70" y2="119" stroke="#EFE7D6" stroke-width="2"/>
+    <circle cx="125" cy="108" r="2" fill="#EFE7D6"/>
+    <circle cx="132" cy="112" r="2" fill="#EFE7D6"/>
+  </g>
+
+  <!-- Central Top Foliage (Connecting Canopy) -->
+  <path d="M 390 55 C 390 20, 490 20, 490 55 C 490 85, 390 85, 390 55 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2.5"/>
+  <circle cx="440" cy="55" r="15" fill="#E09F24" stroke="#1B1917" stroke-width="2"/>
+  <circle cx="440" cy="55" r="6" fill="#1B1917"/>
+
+  <!-- Additional Gond Tribal Fill Elements (Nature & Shading Symbols) -->
+  <!-- Left lower fillers -->
+  <path d="M 180 180 C 160 160, 200 140, 190 120" fill="none" stroke="#1B1917" stroke-width="2"/>
+  <circle cx="195" cy="115" r="5" fill="#C84B31" stroke="#1B1917" stroke-width="1.5"/>
+  <circle cx="175" cy="150" r="4" fill="#E09F24" stroke="#1B1917" stroke-width="1.5"/>
+  
+  <!-- Right lower fillers -->
+  <path d="M 700 180 C 720 160, 680 140, 690 120" fill="none" stroke="#1B1917" stroke-width="2"/>
+  <circle cx="685" cy="115" r="5" fill="#2D6A4F" stroke="#1B1917" stroke-width="1.5"/>
+  <circle cx="705" cy="150" r="4" fill="#C84B31" stroke="#1B1917" stroke-width="1.5"/>
+
+  <!-- Ground Line / Earth Symbol -->
+  <line x1="20" y1="210" x2="860" y2="210" stroke="#1B1917" stroke-width="2.5"/>
+  <line x1="20" y1="214" x2="860" y2="214" stroke="#1B1917" stroke-width="1"/>
+  <!-- Ground hatching triangles -->
+  <polygon points="40,210 50,198 60,210" fill="#2D6A4F" stroke="#1B1917" stroke-width="1"/>
+  <polygon points="120,210 130,198 140,210" fill="#C84B31" stroke="#1B1917" stroke-width="1"/>
+  <polygon points="200,210 210,198 220,210" fill="#E09F24" stroke="#1B1917" stroke-width="1"/>
+  <polygon points="280,210 290,198 300,210" fill="#2D6A4F" stroke="#1B1917" stroke-width="1"/>
+  <polygon points="580,210 590,198 600,210" fill="#C84B31" stroke="#1B1917" stroke-width="1"/>
+  <polygon points="660,210 670,198 680,210" fill="#E09F24" stroke="#1B1917" stroke-width="1"/>
+  <polygon points="740,210 750,198 760,210" fill="#2D6A4F" stroke="#1B1917" stroke-width="1"/>
+  <polygon points="820,210 830,198 840,210" fill="#C84B31" stroke="#1B1917" stroke-width="1"/>
+
+  <!-- Filling blank canopy areas with characteristic Gond dashes/dots via small overlay shapes -->
+  <line x1="60" y1="45" x2="70" y2="45" stroke="#1B1917" stroke-width="2"/>
+  <line x1="60" y1="52" x2="70" y2="52" stroke="#1B1917" stroke-width="2"/>
+  <line x1="95" y1="45" x2="105" y2="45" stroke="#1B1917" stroke-width="2"/>
+  <line x1="95" y1="52" x2="105" y2="52" stroke="#1B1917" stroke-width="2"/>
+
+  <line x1="770" y1="55" x2="780" y2="55" stroke="#1B1917" stroke-width="2"/>
+  <line x1="770" y1="62" x2="780" y2="62" stroke="#1B1917" stroke-width="2"/>
+  <line x1="805" y1="55" x2="815" y2="55" stroke="#1B1917" stroke-width="2"/>
+  <line x1="805" y1="62" x2="815" y2="62" stroke="#1B1917" stroke-width="2"/>
+</svg>

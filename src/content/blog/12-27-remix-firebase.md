@@ -1,4 +1,5 @@
 ---
+cover: /covers/12-27-remix-firebase.svg
 title: "Remix Tutorial: Firebase Authentication"
 date: 2021-12-27
 tags:

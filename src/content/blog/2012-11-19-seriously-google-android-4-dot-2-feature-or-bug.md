@@ -1,4 +1,5 @@
 ---
+cover: /covers/2012-11-19-seriously-google-android-4-dot-2-feature-or-bug.svg
 title: "Seriously Google? Android 4.2 feature or bug"
 date: 2012-11-19
 tags: 

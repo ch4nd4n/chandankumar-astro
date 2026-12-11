@@ -1,4 +1,5 @@
 ---
+cover: /covers/12-13-tailwind-html.svg
 title: "Tailwind CSS tutorial getting started"
 date: 2021-12-13
 tags:

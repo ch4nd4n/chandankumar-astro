@@ -1,4 +1,5 @@
 ---
+cover: /covers/gatsby-switch.svg
 title: Gatsby Switch
 date: 2020-05-16
 tags: []

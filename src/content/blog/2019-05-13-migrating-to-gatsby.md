@@ -1,4 +1,5 @@
 ---
+cover: /covers/2019-05-13-migrating-to-gatsby.svg
 title: 'Migrating to Gatbsy'
 date: 2019-05-13
 tags:

@@ -1,4 +1,5 @@
 ---
+cover: /covers/review-hyper-is-terminal.svg
 title: 'Review: Hyper.is terminal'
 date: 2020-07-02
 tags: []

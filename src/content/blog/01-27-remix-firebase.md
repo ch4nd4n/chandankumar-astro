@@ -1,4 +1,5 @@
 ---
+cover: /covers/01-27-remix-firebase.svg
 title: "Remix Firebase authentication on server side"
 date: 2022-01-27
 tags:

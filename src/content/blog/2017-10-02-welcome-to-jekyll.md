@@ -1,4 +1,5 @@
 ---
+cover: /covers/2017-10-02-welcome-to-jekyll.svg
 title: "Welcome to Jekyll"
 date:   2017-10-02
 tags: 

@@ -1,0 +1,142 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="880" height="230" fill="#EFE7D6"/>
+
+  <!-- Gond Double-Line Border -->
+  <rect x="10" y="10" width="860" height="210" fill="none" stroke="#1B1917" stroke-width="3"/>
+  <rect x="16" y="16" width="848" height="198" fill="none" stroke="#1B1917" stroke-width="1.5"/>
+
+  <!-- Border Corner Embellishments -->
+  <path d="M10 10 L30 10 L10 30 Z" fill="#C84B31"/>
+  <path d="M870 10 L850 10 L870 30 Z" fill="#C84B31"/>
+  <path d="M10 220 L30 220 L10 200 Z" fill="#C84B31"/>
+  <path d="M870 220 L850 220 L870 200 Z" fill="#C84B31"/>
+
+  <!-- Sacred Tree of Migration (Left) -->
+  <path d="M120 210 C115 170 90 140 70 110 C90 105 110 90 125 60 C140 90 160 105 180 110 C160 140 135 170 130 210 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+  <!-- Tree Trunk -->
+  <path d="M115 210 L135 210 L135 216 L115 216 Z" fill="#1B1917"/>
+  <!-- Tree Patterns: Waves and Dashes -->
+  <path d="M85 115 Q100 110 125 110 Q150 110 165 115" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+  <path d="M95 130 Q110 125 125 125 Q140 125 155 130" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+  <path d="M105 145 Q115 140 125 140 Q135 140 145 145" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+  <circle cx="125" cy="80" r="6" fill="#E09F24"/>
+  <circle cx="110" cy="95" r="4" fill="#EFE7D6"/>
+  <circle cx="140" cy="95" r="4" fill="#EFE7D6"/>
+
+  <!-- Source Beast (CockroachDB/Beetle Motif - Left-Center) -->
+  <g transform="translate(240, 90)">
+    <!-- Legs -->
+    <line x1="20" y1="40" x2="0" y2="70" stroke="#1B1917" stroke-width="3"/>
+    <line x1="40" y1="50" x2="25" y2="85" stroke="#1B1917" stroke-width="3"/>
+    <line x1="70" y1="50" x2="85" y2="85" stroke="#1B1917" stroke-width="3"/>
+    <line x1="90" y1="40" x2="110" y2="70" stroke="#1B1917" stroke-width="3"/>
+    <!-- Body Base -->
+    <ellipse cx="60" cy="40" rx="45" ry="30" fill="#1B1917" stroke="#1B1917" stroke-width="2"/>
+    <!-- Terracotta Fill Pattern Inside Body -->
+    <ellipse cx="60" cy="40" rx="37" ry="22" fill="#C84B31"/>
+    <!-- Internal Rhythmic Markings -->
+    <line x1="40" y1="25" x2="40" y2="55" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="50" y1="20" x2="50" y2="60" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="60" y1="18" x2="60" y2="62" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="70" y1="20" x2="70" y2="60" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="80" y1="25" x2="80" y2="55" stroke="#EFE7D6" stroke-width="2"/>
+    <!-- Head & Antennae -->
+    <circle cx="15" cy="40" r="10" fill="#1B1917"/>
+    <path d="M8 33 L-5 20" fill="none" stroke="#1B1917" stroke-width="2.5"/>
+    <path d="M8 47 L-5 60" fill="none" stroke="#1B1917" stroke-width="2.5"/>
+  </g>
+
+  <!-- Migration Stream (Path of Dots and Dashes - Center) -->
+  <g transform="translate(0, 10)">
+    <!-- Wave Flow Lines -->
+    <path d="M 370 100 C 410 60, 470 140, 510 100" fill="none" stroke="#C84B31" stroke-width="4"/>
+    <path d="M 370 115 C 410 75, 470 155, 510 115" fill="none" stroke="#2D6A4F" stroke-width="3"/>
+    <path d="M 370 130 C 410 90, 470 170, 510 130" fill="none" stroke="#E09F24" stroke-width="3"/>
+    
+    <!-- Migrating Data Pods (Tribal Seed/Bean motifs) -->
+    <ellipse cx="400" cy="90" rx="8" ry="5" fill="#E09F24" stroke="#1B1917" stroke-width="1.5"/>
+    <circle cx="400" cy="90" r="2" fill="#EFE7D6"/>
+    
+    <ellipse cx="440" cy="135" rx="9" ry="6" fill="#2D6A4F" stroke="#1B1917" stroke-width="1.5"/>
+    <circle cx="440" cy="135" r="2" fill="#EFE7D6"/>
+
+    <ellipse cx="480" cy="95" rx="8" ry="5" fill="#C84B31" stroke="#1B1917" stroke-width="1.5"/>
+    <circle cx="480" cy="95" r="2" fill="#EFE7D6"/>
+  </g>
+
+  <!-- Destination Beast (PostgreSQL/Elephant-Bull Motif - Right) -->
+  <g transform="translate(530, 60)">
+    <!-- Legs -->
+    <rect x="25" y="70" width="14" height="45" fill="#1B1917"/>
+    <rect x="30" y="75" width="4" height="35" fill="#E09F24"/>
+    <rect x="75" y="70" width="14" height="45" fill="#1B1917"/>
+    <rect x="80" y="75" width="4" height="35" fill="#E09F24"/>
+    
+    <!-- Heavy Body -->
+    <ellipse cx="65" cy="65" rx="50" ry="35" fill="#1B1917" stroke="#1B1917" stroke-width="2"/>
+    <!-- Forest Green Fill Pattern Inside Body -->
+    <ellipse cx="65" cy="65" rx="42" ry="27" fill="#2D6A4F"/>
+    
+    <!-- Internal Gond Motifs (Rows of Chevrons & Dots) -->
+    <circle cx="45" cy="55" r="3" fill="#EFE7D6"/>
+    <circle cx="55" cy="55" r="3" fill="#EFE7D6"/>
+    <circle cx="65" cy="55" r="3" fill="#EFE7D6"/>
+    <circle cx="75" cy="55" r="3" fill="#EFE7D6"/>
+    <circle cx="85" cy="55" r="3" fill="#EFE7D6"/>
+
+    <circle cx="45" cy="75" r="3" fill="#EFE7D6"/>
+    <circle cx="55" cy="75" r="3" fill="#EFE7D6"/>
+    <circle cx="65" cy="75" r="3" fill="#EFE7D6"/>
+    <circle cx="75" cy="75" r="3" fill="#EFE7D6"/>
+    <circle cx="85" cy="75" r="3" fill="#EFE7D6"/>
+
+    <path d="M40 65 L90 65" stroke="#EFE7D6" stroke-width="2" stroke-dasharray="4,4"/>
+
+    <!-- Head & Horns -->
+    <path d="M 15 55 C 5 55, 0 40, 10 25 C 20 40, 25 50, 25 55 Z" fill="#1B1917"/>
+    <path d="M 5 25 C -5 10, 10 0, 15 15 Z" fill="#C84B31" stroke="#1B1917" stroke-width="1.5"/>
+    <path d="M 15 25 C 20 10, 35 15, 30 28 Z" fill="#C84B31" stroke="#1B1917" stroke-width="1.5"/>
+    
+    <!-- Tail -->
+    <path d="M 112 55 C 125 50, 130 70, 135 80" fill="none" stroke="#1B1917" stroke-width="3"/>
+  </g>
+
+  <!-- Sacred Tree of Destination (Right) -->
+  <g transform="translate(720, 0)">
+    <path d="M 60 210 C 55 170 30 140 10 110 C 30 105 50 90 65 60 C 80 90 100 105 120 110 C 100 140 75 170 70 210 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+    <path d="M 55 210 L 75 210 L 75 216 L 55 216 Z" fill="#1B1917"/>
+    <!-- Tree Patterns -->
+    <circle cx="65" cy="80" r="6" fill="#E09F24"/>
+    <circle cx="50" cy="95" r="4" fill="#EFE7D6"/>
+    <circle cx="80" cy="95" r="4" fill="#EFE7D6"/>
+    <path d="M 30 130 Q 50 120 65 120 Q 80 120 100 130" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+    <path d="M 40 150 Q 55 140 65 140 Q 75 140 90 150" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+  </g>
+
+  <!-- Ground Line (Traditional Gond baseline) -->
+  <line x1="10" y1="210" x2="870" y2="210" stroke="#1B1917" stroke-width="3"/>
+  <line x1="10" y1="215" x2="870" y2="215" stroke="#1B1917" stroke-width="1"/>
+
+  <!-- Ground Geometric Infill (Alternating triangles and dots) -->
+  <polygon points="30,210 40,215 50,210" fill="#C84B31"/>
+  <polygon points="70,210 80,215 90,210" fill="#2D6A4F"/>
+  <polygon points="170,210 180,215 190,210" fill="#E09F24"/>
+  <polygon points="210,210 220,215 230,210" fill="#C84B31"/>
+  <polygon points="310,210 320,215 330,210" fill="#2D6A4F"/>
+  <polygon points="350,210 360,215 370,210" fill="#E09F24"/>
+  <polygon points="510,210 520,215 530,210" fill="#C84B31"/>
+  <polygon points="670,210 680,215 690,210" fill="#2D6A4F"/>
+  <polygon points="810,210 820,215 830,210" fill="#E09F24"/>
+  <polygon points="840,210 850,215 860,210" fill="#C84B31"/>
+
+  <!-- Canopy Flying Birds / Data Packets (Upper Sky) -->
+  <g transform="translate(340, 25)" stroke="#1B1917" stroke-width="2" fill="none">
+    <path d="M 0 10 Q 15 0 30 10 Q 45 0 60 10"/>
+    <circle cx="30" cy="15" r="3" fill="#C84B31"/>
+  </g>
+  <g transform="translate(480, 40)" stroke="#1B1917" stroke-width="2" fill="none">
+    <path d="M 0 10 Q 15 0 30 10 Q 45 0 60 10"/>
+    <circle cx="30" cy="15" r="3" fill="#2D6A4F"/>
+  </g>
+</svg>

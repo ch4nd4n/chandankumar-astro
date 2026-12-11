@@ -1,0 +1,124 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dot-pat" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.5" fill="#1B1917" />
+    </pattern>
+    <pattern id="turmeric-dots" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="2" fill="#E09F24" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="880" height="230" fill="#EFE7D6" />
+
+  <!-- Gond Double-Line Border -->
+  <rect x="8" y="8" width="864" height="214" fill="none" stroke="#1B1917" stroke-width="3" />
+  <rect x="14" y="14" width="852" height="202" fill="none" stroke="#1B1917" stroke-width="1.5" />
+
+  <!-- Corner Auspicious Gond Motifs (Triangles / Dots) -->
+  <polygon points="14,14 34,14 14,34" fill="#C84B31" />
+  <polygon points="866,14 846,14 866,34" fill="#C84B31" />
+  <polygon points="14,216 34,216 14,196" fill="#C84B31" />
+  <polygon points="866,216 846,216 866,196" fill="#C84B31" />
+
+  <!-- LEFT SIDE: Sacred Tree of Knowledge (representing Claude & Astro) -->
+  <g id="gond-tree">
+    <!-- Tree Trunk -->
+    <path d="M 120,210 Q 115,160 125,110 Q 135,160 130,210 Z" fill="#1B1917" />
+    <path d="M 122,205 Q 120,160 127,115" fill="none" stroke="#EFE7D6" stroke-width="2" />
+    
+    <!-- Tree Canopy / Leaf Body (Stylized Peacock/Bird Tree) -->
+    <path d="M 60,110 Q 125,10 190,110 Q 220,150 170,170 Q 125,130 80,170 Q 30,150 60,110 Z" fill="#2D6A4F" />
+    <!-- Inner Canopy Fill Patterns (Rhythmic dashes & waves) -->
+    <path d="M 80,90 Q 125,30 170,90" fill="none" stroke="#EFE7D6" stroke-width="3" />
+    <path d="M 90,110 Q 125,60 160,110" fill="none" stroke="#E09F24" stroke-width="3" />
+    <path d="M 100,130 Q 125,90 150,130" fill="none" stroke="#EFE7D6" stroke-width="2" />
+
+    <!-- Hanging Pods / Seeds -->
+    <circle cx="90" cy="150" r="6" fill="#C84B31" />
+    <circle cx="125" cy="155" r="8" fill="#E09F24" />
+    <circle cx="160" cy="150" r="6" fill="#C84B31" />
+    <circle cx="90" cy="150" r="2" fill="#1B1917" />
+    <circle cx="125" cy="155" r="2.5" fill="#1B1917" />
+    <circle cx="160" cy="150" r="2" fill="#1B1917" />
+  </g>
+
+  <!-- CENTER: Mythical Migration Bird (Astro / Workflow / Recovery) -->
+  <g id="gond-bird" transform="translate(330, 10)">
+    <!-- Bird Body Silhouette -->
+    <path d="M 70,80 Q 40,50 90,30 Q 140,10 180,50 Q 220,90 250,70 Q 280,50 270,90 Q 260,130 220,120 Q 180,110 150,130 Q 110,150 80,130 Q 50,110 70,80 Z" fill="#C84B31" />
+    
+    <!-- Interior Surface: Rhythmic Gond Stripes and Dots -->
+    <path d="M 90,50 Q 140,30 190,70" fill="none" stroke="#1B1917" stroke-width="4" />
+    <path d="M 100,70 Q 150,50 200,90" fill="none" stroke="#E09F24" stroke-width="4" />
+    <path d="M 110,90 Q 150,70 210,110" fill="none" stroke="#1B1917" stroke-width="3" />
+    
+    <!-- Bird Head & Beak -->
+    <path d="M 55,65 Q 35,50 20,60 Q 35,75 50,80 Z" fill="#1B1917" />
+    <circle cx="38" cy="62" r="3" fill="#EFE7D6" />
+
+    <!-- Tail Feathers (representing migration steps / CLI) -->
+    <path d="M 250,70 Q 290,60 310,80 Q 290,95 270,90 Z" fill="#2D6A4F" />
+    <path d="M 245,85 Q 285,95 300,115 Q 280,120 260,105 Z" fill="#E09F24" />
+
+    <!-- Wing Details (Concentric Gond Arcs) -->
+    <path d="M 130,60 Q 160,50 180,80 Q 160,110 130,90 Z" fill="#EFE7D6" />
+    <circle cx="155" cy="75" r="8" fill="#1B1917" />
+    <circle cx="155" cy="75" r="3" fill="#C84B31" />
+  </g>
+
+  <!-- RIGHT SIDE: Companion Forest Creature (Pi / Code / Recovery) -->
+  <g id="gond-deer" transform="translate(680, 40)">
+    <!-- Deer Silhouette -->
+    <path d="M 60,80 Q 50,40 65,20 Q 75,5 70,25 Q 90,40 100,70 Q 120,60 140,50 Q 150,40 145,60 Q 140,80 120,90 Q 110,130 115,160 Q 110,170 95,170 Q 90,140 95,100 Q 80,110 65,160 Q 55,160 55,140 Q 65,110 75,90 Q 50,90 60,80 Z" fill="#1B1917" />
+
+    <!-- Interior White/Ochre Fill Textures -->
+    <path d="M 90,60 Q 110,55 125,65" fill="none" stroke="#EFE7D6" stroke-width="3" />
+    <path d="M 85,75 Q 105,70 120,80" fill="none" stroke="#E09F24" stroke-width="3" />
+    <path d="M 90,90 Q 105,85 115,95" fill="none" stroke="#EFE7D6" stroke-width="2" />
+    
+    <!-- Forest Green Accent Spots on Body -->
+    <circle cx="100" cy="75" r="4" fill="#2D6A4F" />
+    <circle cx="115" cy="85" r="3" fill="#2D6A4F" />
+    <circle cx="105" cy="115" r="3.5" fill="#2D6A4F" />
+    <circle cx="70" cy="130" r="3" fill="#2D6A4F" />
+  </g>
+
+  <!-- GROUND LINE (Traditional Gond Floor Motif) -->
+  <path d="M 20,210 Q 220,205 440,210 Q 660,205 860,210" fill="none" stroke="#1B1917" stroke-width="4" />
+  <path d="M 20,215 Q 220,210 440,215 Q 660,210 860,215" fill="none" stroke="#C84B31" stroke-width="2" />
+  
+  <!-- Ground Dots (Nature details) -->
+  <circle cx="200" cy="210" r="2.5" fill="#E09F24" />
+  <circle cx="230" cy="210" r="2.5" fill="#E09F24" />
+  <circle cx="260" cy="210" r="2.5" fill="#E09F24" />
+  <circle cx="500" cy="210" r="2.5" fill="#E09F24" />
+  <circle cx="530" cy="210" r="2.5" fill="#E09F24" />
+  <circle cx="560" cy="210" r="2.5" fill="#E09F24" />
+
+  <!-- Floating Gond Leaf/Seedlets in Negative Space -->
+  <g fill="#2D6A4F">
+    <ellipse cx="280" cy="50" rx="4" ry="8" transform="rotate(30 280 50)" />
+    <ellipse cx="300" cy="40" rx="3" ry="6" transform="rotate(-20 300 40)" />
+    <ellipse cx="640" cy="60" rx="4" ry="8" transform="rotate(-40 640 60)" />
+    <ellipse cx="620" cy="45" rx="3" ry="6" transform="rotate(15 620 45)" />
+  </g>
+  <g fill="#C84B31">
+    <ellipse cx="265" cy="70" rx="3" ry="6" transform="rotate(45 265 70)" />
+    <ellipse cx="655" cy="80" rx="3" ry="6" transform="rotate(-15 655 80)" />
+  </g>
+
+  <!-- Additional Gond Border Infill Dashes -->
+  <line x1="25" y1="20" x2="35" y2="20" stroke="#1B1917" stroke-width="2" />
+  <line x1="45" y1="20" x2="55" y2="20" stroke="#1B1917" stroke-width="2" />
+  <line x1="65" y1="20" x2="75" y2="20" stroke="#1B1917" stroke-width="2" />
+  <line x1="805" y1="20" x2="815" y2="20" stroke="#1B1917" stroke-width="2" />
+  <line x1="825" y1="20" x2="835" y2="20" stroke="#1B1917" stroke-width="2" />
+
+  <line x1="25" y1="210" x2="35" y2="210" stroke="#1B1917" stroke-width="2" />
+  <line x1="45" y1="210" x2="55" y2="210" stroke="#1B1917" stroke-width="2" />
+  <line x1="65" y1="210" x2="75" y2="210" stroke="#1B1917" stroke-width="2" />
+  <line x1="805" y1="210" x2="815" y2="210" stroke="#1B1917" stroke-width="2" />
+  <line x1="825" y1="210" x2="835" y2="210" stroke="#1B1917" stroke-width="2" />
+
+</svg>

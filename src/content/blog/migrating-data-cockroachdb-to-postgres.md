@@ -1,4 +1,5 @@
 ---
+cover: /covers/migrating-data-cockroachdb-to-postgres.svg
 title: "Migrating Data from CockroachDB to PostgreSQL"
 date: 2024-12-10
 tags: ["database migration", "prisma", "cockroachdb", "postgresql"]

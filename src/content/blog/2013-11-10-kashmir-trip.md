@@ -1,4 +1,5 @@
 ---
+cover: /covers/2013-11-10-kashmir-trip.svg
 title: "Kashmir Trip"
 date: 2013-11-10
 tags: 

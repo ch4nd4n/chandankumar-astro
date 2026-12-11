@@ -1,4 +1,5 @@
 ---
+cover: /covers/nextjs-tailwind-emotion.svg
 title: "Styling React/Next.js using tailwind"
 date: 2021-11-24
 tags:

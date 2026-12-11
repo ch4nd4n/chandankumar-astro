@@ -1,0 +1,161 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dotGrid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.5" fill="#C84B31" />
+    </pattern>
+    <pattern id="dashPattern" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="16" stroke="#2D6A4F" stroke-width="3" />
+    </pattern>
+    <pattern id="wavePattern" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 0 10 Q 5 0, 10 10 T 20 10" fill="none" stroke="#E09F24" stroke-width="2.5" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="880" height="230" fill="#EFE7D6" />
+
+  <!-- Double-line border -->
+  <rect x="8" y="8" width="864" height="214" fill="none" stroke="#1B1917" stroke-width="3" />
+  <rect x="14" y="14" width="852" height="202" fill="none" stroke="#1B1917" stroke-width="1" />
+
+  <!-- Gond Tree Motif (Left) - Symbolizing the Gatsby Project Structure -->
+  <g id="gond-tree-left" stroke="#1B1917" stroke-width="2.5" fill="none">
+    <!-- Roots / Base -->
+    <path d="M 60 215 C 65 195, 75 195, 80 215" fill="#E09F24" />
+    <path d="M 80 215 C 85 195, 95 195, 100 215" fill="#2D6A4F" />
+    <path d="M 100 215 C 105 195, 115 195, 120 215" fill="#C84B31" />
+    
+    <!-- Trunk -->
+    <path d="M 70 200 L 70 120 C 70 110, 110 110, 110 120 L 110 200 Z" fill="#1B1917" />
+    <!-- Trunk interior patterns -->
+    <line x1="78" y1="130" x2="102" y2="130" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="78" y1="150" x2="102" y2="150" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="78" y1="170" x2="102" y2="170" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="78" y1="190" x2="102" y2="190" stroke="#EFE7D6" stroke-width="2" />
+
+    <!-- Canopy Branches & Leaves (Filled with Gond textures) -->
+    <path d="M 90 120 Q 50 80, 40 40 Q 90 60, 90 120" fill="url(#dotGrid)" />
+    <path d="M 90 120 Q 130 80, 140 40 Q 90 60, 90 120" fill="url(#dashPattern)" />
+    <path d="M 90 90 Q 90 30, 40 15 Q 70 60, 90 90" fill="url(#wavePattern)" />
+    <path d="M 90 90 Q 90 30, 140 15 Q 110 60, 90 90" fill="#E09F24" />
+
+    <!-- Outer boundary of tree canopy -->
+    <path d="M 40 40 Q 90 -10, 140 40 Q 160 90, 110 120 Q 70 120, 40 90 Z" fill="none" stroke="#1B1917" stroke-width="3" />
+    <!-- Internal tribal accents in canopy -->
+    <circle cx="90" cy="50" r="8" fill="#1B1917" />
+    <circle cx="70" cy="70" r="5" fill="#C84B31" />
+    <circle cx="110" cy="70" r="5" fill="#2D6A4F" />
+  </g>
+
+  <!-- Gond Bird Motif (Right) - Symbolizing Firebase / Cloud Sync -->
+  <g id="gond-bird-right" stroke="#1B1917" stroke-width="2.5">
+    <!-- Bird Body Silhouette -->
+    <path d="M 740 110 C 780 90, 830 110, 845 70 C 830 130, 770 150, 720 150 C 690 150, 680 130, 680 110 C 680 90, 710 90, 740 110 Z" fill="#1B1917" />
+    
+    <!-- Bird Wing (Textured) -->
+    <path d="M 720 115 C 750 95, 780 115, 770 145 C 740 155, 715 135, 720 115 Z" fill="url(#dotGrid)" />
+    <path d="M 720 115 C 750 95, 780 115, 770 145 C 740 155, 715 135, 720 115 Z" fill="none" stroke="#1B1917" stroke-width="2.5" />
+
+    <!-- Bird Head & Beak -->
+    <path d="M 830 75 C 840 70, 855 60, 865 65 C 855 75, 840 85, 830 80 Z" fill="#C84B31" />
+    <circle cx="838" cy="72" r="2.5" fill="#EFE7D6" />
+
+    <!-- Tail Feathers -->
+    <path d="M 680 110 L 650 90 L 670 115 L 640 120 L 680 125 Z" fill="#2D6A4F" />
+    
+    <!-- Decorative Gond Hatching beneath bird -->
+    <line x1="700" y1="165" x2="820" y2="165" stroke="#1B1917" stroke-width="2" />
+    <line x1="710" y1="172" x2="810" y2="172" stroke="#C84B31" stroke-width="2" />
+    <line x1="725" y1="179" x2="795" y2="179" stroke="#E09F24" stroke-width="2" />
+  </g>
+
+  <!-- Central Narrative Composition (Connecting Gatsby & Firebase via Local Environment) -->
+  <g id="central-motif">
+    <!-- Local Connection Path (Wave lines representing local socket/emulators) -->
+    <path d="M 160 140 Q 250 180, 360 140 T 560 140 T 670 140" fill="none" stroke="#2D6A4F" stroke-width="4" stroke-dasharray="8 8" />
+    <path d="M 160 160 Q 250 200, 360 160 T 560 160 T 670 160" fill="none" stroke="#C84B31" stroke-width="3" />
+
+    <!-- Central Tribal Sun/Node Motif (representing Firebase Firestore DB Instance) -->
+    <g transform="translate(420, 115)">
+      <!-- Outer rays -->
+      <circle cx="0" cy="0" r="35" fill="#E09F24" stroke="#1B1917" stroke-width="2.5" />
+      <!-- Internal sun geometry -->
+      <circle cx="0" cy="0" r="25" fill="url(#wavePattern)" stroke="#1B1917" stroke-width="2" />
+      <circle cx="0" cy="0" r="15" fill="#1B1917" />
+      <circle cx="0" cy="0" r="6" fill="#EFE7D6" />
+      
+      <!-- Tribal triangular spikes radiating -->
+      <polygon points="0,-48 6,-35 -6,-35" fill="#C84B31" stroke="#1B1917" stroke-width="1.5" />
+      <polygon points="0,48 6,35 -6,35" fill="#C84B31" stroke="#1B1917" stroke-width="1.5" />
+      <polygon points="-48,0 -35,6 -35,-6" fill="#C84B31" stroke="#1B1917" stroke-width="1.5" />
+      <polygon points="48,0 35,6 35,-6" fill="#C84B31" stroke="#1B1917" stroke-width="1.5" />
+    </g>
+
+    <!-- Secondary Node (Client Side Setup) -->
+    <g transform="translate(260, 80)">
+      <polygon points="0,-25 22,0 0,25 -22,0" fill="url(#dashPattern)" stroke="#1B1917" stroke-width="2.5" />
+      <circle cx="0" cy="0" r="8" fill="#1B1917" />
+      <circle cx="0" cy="0" r="3" fill="#EFE7D6" />
+    </g>
+
+    <!-- Secondary Node (Local Emulator) -->
+    <g transform="translate(580, 80)">
+      <polygon points="0,-25 22,0 0,25 -22,0" fill="url(#dotGrid)" stroke="#1B1917" stroke-width="2.5" />
+      <circle cx="0" cy="0" r="8" fill="#1B1917" />
+      <circle cx="0" cy="0" r="3" fill="#EFE7D6" />
+    </g>
+
+    <!-- Connecting geometric dashes (Tribal stitch lines) -->
+    <line x1="285" y1="80" x2="385" y2="100" stroke="#1B1917" stroke-width="2" stroke-dasharray="4 4" />
+    <line x1="455" y1="100" x2="555" y2="80" stroke="#1B1917" stroke-width="2" stroke-dasharray="4 4" />
+  </g>
+
+  <!-- Border Gond Leaf Flourishes (Top Corners & Edges) -->
+  <g id="border-flourishes" fill="#2D6A4F" stroke="#1B1917" stroke-width="2">
+    <!-- Top Left Corner leaf -->
+    <path d="M 25 25 Q 40 25, 45 40 Q 25 40, 25 25 Z" />
+    <!-- Top Right Corner leaf -->
+    <path d="M 855 25 Q 840 25, 835 40 Q 855 40, 855 25 Z" fill="#C84B31" />
+    <!-- Bottom Left Corner leaf -->
+    <path d="M 25 205 Q 40 205, 45 190 Q 25 190, 25 205 Z" fill="#E09F24" />
+    <!-- Bottom Right Corner leaf -->
+    <path d="M 855 205 Q 840 205, 835 190 Q 855 190, 855 205 Z" />
+  </g>
+
+  <!-- Gond Border Dots Rhythm -->
+  <g id="border-dots" fill="#1B1917">
+    <circle cx="50" cy="11" r="2" />
+    <circle cx="100" cy="11" r="2" />
+    <circle cx="150" cy="11" r="2" />
+    <circle cx="200" cy="11" r="2" />
+    <circle cx="250" cy="11" r="2" />
+    <circle cx="300" cy="11" r="2" />
+    <circle cx="350" cy="11" r="2" />
+    <circle cx="400" cy="11" r="2" />
+    <circle cx="480" cy="11" r="2" />
+    <circle cx="530" cy="11" r="2" />
+    <circle cx="580" cy="11" r="2" />
+    <circle cx="630" cy="11" r="2" />
+    <circle cx="680" cy="11" r="2" />
+    <circle cx="730" cy="11" r="2" />
+    <circle cx="780" cy="11" r="2" />
+    <circle cx="830" cy="11" r="2" />
+
+    <circle cx="50" cy="219" r="2" />
+    <circle cx="100" cy="219" r="2" />
+    <circle cx="150" cy="219" r="2" />
+    <circle cx="200" cy="219" r="2" />
+    <circle cx="250" cy="219" r="2" />
+    <circle cx="300" cy="219" r="2" />
+    <circle cx="350" cy="219" r="2" />
+    <circle cx="400" cy="219" r="2" />
+    <circle cx="480" cy="219" r="2" />
+    <circle cx="530" cy="219" r="2" />
+    <circle cx="580" cy="219" r="2" />
+    <circle cx="630" cy="219" r="2" />
+    <circle cx="680" cy="219" r="2" />
+    <circle cx="730" cy="219" r="2" />
+    <circle cx="780" cy="219" r="2" />
+    <circle cx="830" cy="219" r="2" />
+  </g>
+</svg>

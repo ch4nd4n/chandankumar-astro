@@ -1,0 +1,152 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="880" height="230" fill="#EFE7D6"/>
+  
+  <!-- Outer double-line border -->
+  <rect x="10" y="10" width="860" height="210" fill="none" stroke="#1B1917" stroke-width="3"/>
+  <rect x="16" y="16" width="848" height="198" fill="none" stroke="#1B1917" stroke-width="1"/>
+
+  <!-- Left Gond Motif: Tree of Life / Technical Root (representing Calendar/Domain logic) -->
+  <g fill="none" stroke="#1B1917" stroke-width="2">
+    <!-- Roots & Trunk -->
+    <path d="M 80 210 Q 80 150 110 130 T 110 80 Q 110 50 90 30" fill="#2D6A4F"/>
+    <path d="M 110 130 Q 140 150 160 210" fill="#C84B31"/>
+    <path d="M 110 100 Q 80 90 60 70" fill="#E09F24"/>
+    <path d="M 110 90 Q 140 80 160 60" fill="#2D6A4F"/>
+    
+    <!-- Canopy Leaves / Orbs -->
+    <circle cx="90" cy="30" r="22" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="60" cy="70" r="16" fill="#E09F24" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="160" cy="60" r="18" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+    
+    <!-- Interior textures for Left Motif -->
+    <!-- Center circle dots -->
+    <circle cx="90" cy="24" r="2" fill="#1B1917"/>
+    <circle cx="84" cy="30" r="2" fill="#1B1917"/>
+    <circle cx="96" cy="30" r="2" fill="#1B1917"/>
+    <circle cx="90" cy="36" r="2" fill="#1B1917"/>
+    <circle cx="90" cy="30" r="2" fill="#1B1917"/>
+    
+    <path d="M 52 70 H 68" stroke="#1B1917" stroke-width="1.5"/>
+    <path d="M 54 65 H 66" stroke="#1B1917" stroke-width="1.5"/>
+    <path d="M 54 75 H 66" stroke="#1B1917" stroke-width="1.5"/>
+
+    <path d="M 152 60 Q 160 54 168 60" stroke="#1B1917" stroke-width="1.5"/>
+    <path d="M 152 64 Q 160 58 168 64" stroke="#1B1917" stroke-width="1.5"/>
+  </g>
+
+  <!-- Central Motif: Bold Android-inspired Tribal Beast (Bug/Android hybrid) -->
+  <g id="gond-android-beast">
+    <!-- Legs -->
+    <path d="M 360 180 L 340 215 M 390 180 L 380 215 M 490 180 L 500 215 M 520 180 L 540 215" stroke="#1B1917" stroke-width="6" stroke-linecap="round"/>
+    
+    <!-- Antennae (representing time/error loops) -->
+    <path d="M 400 65 Q 370 30 350 40" fill="none" stroke="#1B1917" stroke-width="3"/>
+    <circle cx="345" cy="42" r="6" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+    
+    <path d="M 480 65 Q 510 30 530 40" fill="none" stroke="#1B1917" stroke-width="3"/>
+    <circle cx="535" cy="42" r="6" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+
+    <!-- Main Body & Head Silhouette -->
+    <path d="M 370 80 Q 440 50 510 80 Q 550 110 540 150 Q 530 190 440 190 Q 350 190 340 150 Q 330 110 370 80 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="3"/>
+    
+    <!-- Interior Gond Patterns: Torso filled with parallel dashes, waves, and dots -->
+    <!-- Wave lines across body -->
+    <path d="M 365 105 Q 440 90 515 105" fill="none" stroke="#1B1917" stroke-width="2"/>
+    <path d="M 355 125 Q 440 110 525 125" fill="none" stroke="#1B1917" stroke-width="2"/>
+    <path d="M 350 145 Q 440 130 530 145" fill="none" stroke="#1B1917" stroke-width="2"/>
+    <path d="M 360 165 Q 440 150 520 165" fill="none" stroke="#1B1917" stroke-width="2"/>
+
+    <!-- Turmeric Ochre geometric patch on chest -->
+    <path d="M 400 120 Q 440 100 480 120 Q 490 150 440 165 Q 390 150 400 120 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2"/>
+    
+    <!-- Inner dots inside ochre patch -->
+    <circle cx="430" cy="130" r="3" fill="#1B1917"/>
+    <circle cx="450" cy="130" r="3" fill="#1B1917"/>
+    <circle cx="440" cy="142" r="3" fill="#1B1917"/>
+    <circle cx="420" cy="140" r="2.5" fill="#1B1917"/>
+    <circle cx="460" cy="140" r="2.5" fill="#1B1917"/>
+
+    <!-- Terracotta accent zones on flanks -->
+    <circle cx="375" cy="135" r="10" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="505" cy="135" r="10" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+    
+    <!-- Dots in terracotta zones -->
+    <circle cx="375" cy="135" r="3" fill="#1B1917"/>
+    <circle cx="505" cy="135" r="3" fill="#1B1917"/>
+
+    <!-- Eyes (representing missing Dec / time glitch) -->
+    <circle cx="405" cy="85" r="7" fill="#EFE7D6" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="405" cy="85" r="2" fill="#1B1917"/>
+    
+    <circle cx="475" cy="85" r="7" fill="#EFE7D6" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="475" cy="85" r="2" fill="#1B1917"/>
+  </g>
+
+  <!-- Right Motif: Tribal Bird / Temporal Paradox (Flying backward/forward) -->
+  <g id="gond-bird">
+    <!-- Tail feathers -->
+    <path d="M 780 110 L 830 90 L 810 120 L 840 135 L 780 140" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+    
+    <!-- Body -->
+    <path d="M 670 120 Q 720 90 780 110 Q 770 150 710 150 Q 660 150 670 120 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2"/>
+    
+    <!-- Wing -->
+    <path d="M 700 120 Q 720 60 750 70 Q 760 110 720 130 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+    
+    <!-- Beak & Head -->
+    <path d="M 670 120 L 630 115 L 670 105 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="660" cy="112" r="3" fill="#1B1917"/>
+
+    <!-- Interior Bird Textures -->
+    <path d="M 685 125 H 755" stroke="#1B1917" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <path d="M 690 135 H 740" stroke="#1B1917" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <circle cx="725" cy="115" r="2" fill="#1B1917"/>
+    <circle cx="735" cy="115" r="2" fill="#1B1917"/>
+    <circle cx="715" cy="115" r="2" fill="#1B1917"/>
+  </g>
+
+  <!-- Ground Line and Flora/Funa Details (Connecting elements in Gond style) -->
+  <g id="gond-ground-and-flora">
+    <!-- Continuous rhythmic ground line -->
+    <path d="M 30 205 Q 220 215 440 205 Q 660 195 850 205" fill="none" stroke="#1B1917" stroke-width="3"/>
+    <path d="M 30 211 Q 220 221 440 211 Q 660 201 850 211" fill="none" stroke="#1B1917" stroke-width="1"/>
+
+    <!-- Small tribal plants/shrubbery rising from ground -->
+    <!-- Shrub 1 -->
+    <path d="M 230 205 Q 235 180 220 170" fill="none" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="218" cy="168" r="6" fill="#C84B31" stroke="#1B1917" stroke-width="1.5"/>
+    <path d="M 230 205 Q 240 185 250 175" fill="none" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="252" cy="173" r="5" fill="#2D6A4F" stroke="#1B1917" stroke-width="1.5"/>
+
+    <!-- Shrub 2 -->
+    <path d="M 610 205 Q 615 180 600 170" fill="none" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="598" cy="168" r="6" fill="#2D6A4F" stroke="#1B1917" stroke-width="1.5"/>
+    <path d="M 610 205 Q 625 185 635 175" fill="none" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="637" cy="173" r="5" fill="#E09F24" stroke="#1B1917" stroke-width="1.5"/>
+
+    <!-- Floating Gond dashes and dots filling atmospheric voids (representing broken calendar data / glitch) -->
+    <g fill="#1B1917">
+      <circle cx="280" cy="70" r="3"/>
+      <circle cx="295" cy="65" r="2"/>
+      <circle cx="310" cy="75" r="2.5"/>
+      <line x1="275" y1="85" x2="305" y2="85" stroke="#1B1917" stroke-width="2"/>
+      <line x1="285" y1="92" x2="295" y2="92" stroke="#1B1917" stroke-width="2"/>
+
+      <circle cx="590" cy="70" r="3"/>
+      <circle cx="605" cy="65" r="2"/>
+      <circle cx="575" cy="75" r="2.5"/>
+      <line x1="580" y1="85" x2="610" y2="85" stroke="#1B1917" stroke-width="2"/>
+      <line x1="590" y1="92" x2="600" y2="92" stroke="#1B1917" stroke-width="2"/>
+      
+      <!-- Upper border hanging motifs (Symmetrical triangular bunting/leaves) -->
+      <polygon points="180,16 190,30 200,16" fill="#C84B31" stroke="#1B1917" stroke-width="1.5"/>
+      <polygon points="260,16 270,30 280,16" fill="#2D6A4F" stroke="#1B1917" stroke-width="1.5"/>
+      <polygon points="340,16 350,30 360,16" fill="#E09F24" stroke="#1B1917" stroke-width="1.5"/>
+      
+      <polygon points="520,16 530,30 540,16" fill="#E09F24" stroke="#1B1917" stroke-width="1.5"/>
+      <polygon points="600,16 610,30 620,16" fill="#2D6A4F" stroke="#1B1917" stroke-width="1.5"/>
+      <polygon points="680,16 690,30 700,16" fill="#C84B31" stroke="#1B1917" stroke-width="1.5"/>
+    </g>
+  </g>
+</svg>

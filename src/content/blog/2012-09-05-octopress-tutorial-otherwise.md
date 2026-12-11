@@ -1,4 +1,5 @@
 ---
+cover: /covers/2012-09-05-octopress-tutorial-otherwise.svg
 title: "Octopress - Tutorial otherwise"
 date: 2012-09-05
 tags: 

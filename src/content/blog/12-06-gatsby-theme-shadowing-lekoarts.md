@@ -1,4 +1,5 @@
 ---
+cover: /covers/12-06-gatsby-theme-shadowing-lekoarts.svg
 title: "Gatsby Theme Shadowing Lekoarts"
 date: 2021-12-06
 tags:

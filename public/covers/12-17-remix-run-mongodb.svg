@@ -1,0 +1,156 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="880" height="230" fill="#EFE7D6"/>
+
+  <!-- Gond Double-Line Border -->
+  <rect x="6" y="6" width="868" height="218" fill="none" stroke="#1B1917" stroke-width="2"/>
+  <rect x="10" y="10" width="860" height="210" fill="none" stroke="#1B1917" stroke-width="1"/>
+
+  <!-- Left Motif: Tribal Tree of Connection (Mongoose/Database roots) -->
+  <g fill="#2D6A4F" stroke="#1B1917" stroke-width="2">
+    <!-- Roots / Data Streams -->
+    <path d="M120,200 Q140,160 110,130 Q80,100 120,70 Q150,40 120,20" fill="none" stroke-width="3"/>
+    <path d="M90,170 Q105,140 90,110" fill="none"/>
+    <path d="M150,170 Q135,140 150,110" fill="none"/>
+    
+    <!-- Tree Trunk / Silhouette -->
+    <path d="M95,212 C95,170 145,170 145,212 Z" fill="#2D6A4F"/>
+    
+    <!-- Canopy (Abstract Leaf/Cloud lobes filled with Gond patterns) -->
+    <path d="M120,35 C170,35 190,75 160,105 C190,135 150,170 120,150 C90,170 50,135 80,105 C50,75 70,35 120,35 Z" fill="#2D6A4F"/>
+  </g>
+
+  <!-- Interior Patterns for Left Canopy (Turmeric & Terracotta details) -->
+  <!-- Rhythmic dots and dashes inside left tree -->
+  <g fill="#E09F24">
+    <circle cx="100" cy="70" r="4"/>
+    <circle cx="120" cy="60" r="4"/>
+    <circle cx="140" cy="70" r="4"/>
+    <circle cx="90" cy="95" r="4"/>
+    <circle cx="150" cy="95" r="4"/>
+    <circle cx="110" cy="110" r="4"/>
+    <circle cx="130" cy="110" r="4"/>
+    <circle cx="120" cy="135" r="4"/>
+  </g>
+  <g fill="#C84B31">
+    <circle cx="120" cy="85" r="5"/>
+    <circle cx="100" cy="120" r="5"/>
+    <circle cx="140" cy="120" r="5"/>
+  </g>
+  <g stroke="#EFE7D6" stroke-width="2" fill="none">
+    <path d="M110,50 L130,50"/>
+    <path d="M100,60 L140,60"/>
+    <path d="M85,90 L95,90"/>
+    <path d="M145,90 L155,90"/>
+    <path d="M100,140 L140,140"/>
+  </g>
+
+  <!-- Right Motif: Bold Dark Animal Silhouette (Mongoose/Server Guardian) -->
+  <g fill="#1B1917" stroke="#1B1917" stroke-width="2">
+    <!-- Tail (Remix flow wave) -->
+    <path d="M780,180 Q820,150 830,100 Q840,50 800,40 Q760,30 740,70" fill="none" stroke-width="12" stroke-linecap="round"/>
+    
+    <!-- Body Silhouette -->
+    <ellipse cx="690" cy="160" rx="65" ry="35"/>
+    
+    <!-- Head -->
+    <path d="M635,150 L590,140 L630,175 Z"/>
+    
+    <!-- Legs -->
+    <rect x="645" y="185" width="10" height="25" rx="5"/>
+    <rect x="670" y="185" width="10" height="25" rx="5"/>
+    <rect x="710" y="185" width="10" height="25" rx="5"/>
+    <rect x="735" y="185" width="10" height="25" rx="5"/>
+  </g>
+
+  <!-- Interior Fill Patterns for Animal (Gond dashes, waves, dots in Terracotta and Turmeric) -->
+  <g fill="#C84B31">
+    <circle cx="670" cy="150" r="6"/>
+    <circle cx="700" cy="150" r="6"/>
+    <circle cx="730" cy="160" r="6"/>
+    <circle cx="650" cy="165" r="5"/>
+  </g>
+  <g fill="#E09F24">
+    <circle cx="685" cy="165" r="5"/>
+    <circle cx="715" cy="155" r="5"/>
+    <circle cx="660" cy="150" r="4"/>
+  </g>
+  <!-- Parallel dashes and wave lines inside animal body -->
+  <g stroke="#EFE7D6" stroke-width="2" fill="none">
+    <path d="M640,160 Q665,140 690,160 Q715,180 740,160"/>
+    <path d="M660,175 L680,175"/>
+    <path d="M700,175 L720,175"/>
+    <path d="M670,138 L710,138"/>
+  </g>
+  <!-- Extra contrasting dots on body -->
+  <g fill="#2D6A4F">
+    <circle cx="675" cy="175" r="3"/>
+    <circle cx="705" cy="175" r="3"/>
+    <circle cx="640" cy="158" r="3"/>
+  </g>
+
+  <!-- Central Tribal Border Accents & Ecosystem Elements (Connecting dots, leaf motifs, data nodes) -->
+  <g fill="#C84B31" stroke="#1B1917" stroke-width="2">
+    <!-- Central sun / core database node -->
+    <circle cx="440" cy="115" r="25" fill="#E09F24"/>
+    <circle cx="440" cy="115" r="10" fill="#C84B31"/>
+    <!-- Sun rays (Gond triangular spikes) -->
+    <polygon points="440,80 445,90 435,90"/>
+    <polygon points="440,150 445,140 435,140"/>
+    <polygon points="405,115 415,120 415,110"/>
+    <polygon points="475,115 465,120 465,110"/>
+    <polygon points="415,90 425,95 420,105"/>
+    <polygon points="465,140 455,135 460,125"/>
+    <polygon points="465,90 455,95 460,105"/>
+    <polygon points="415,140 425,135 420,125"/>
+  </g>
+
+  <!-- Connecting Stream Lines (Representing Remix <-> MongoDB pipeline) -->
+  <g stroke="#1B1917" stroke-width="3" fill="none">
+    <path d="M160,115 Q300,50 415,115"/>
+    <path d="M465,115 Q580,50 630,140"/>
+    <path d="M160,140 Q300,200 415,130"/>
+    <path d="M465,130 Q580,200 635,160"/>
+  </g>
+
+  <!-- Flow repeating chevrons and dots along the connection lines -->
+  <g fill="#C84B31">
+    <circle cx="230" cy="85" r="4"/>
+    <circle cx="280" cy="78" r="4"/>
+    <circle cx="340" cy="85" r="4"/>
+    <circle cx="510" cy="85" r="4"/>
+    <circle cx="560" cy="100" r="4"/>
+  </g>
+  <g fill="#2D6A4F">
+    <circle cx="255" cy="80" r="4"/>
+    <circle cx="310" cy="80" r="4"/>
+    <circle cx="535" cy="90" r="4"/>
+    <circle cx="260" cy="170" r="4"/>
+    <circle cx="320" cy="175" r="4"/>
+    <circle cx="520" cy="165" r="4"/>
+    <circle cx="570" cy="150" r="4"/>
+  </g>
+
+  <!-- Decorative Tribal Flora / Fauna framing the edges -->
+  <g fill="#2D6A4F" stroke="#1B1917" stroke-width="2">
+    <!-- Small Leaf/Seed pods top and bottom -->
+    <path d="M220,20 C230,40 210,50 220,70 C230,50 210,40 220,20 Z"/>
+    <path d="M350,15 C360,35 340,45 350,65 C360,45 340,35 350,15 Z"/>
+    <path d="M530,20 C540,40 520,50 530,70 C540,50 520,40 530,20 Z"/>
+    <path d="M660,15 C670,35 650,45 660,65 C670,45 650,35 660,15 Z"/>
+
+    <path d="M250,210 C260,190 240,180 250,160 C260,180 240,190 250,210 Z"/>
+    <path d="M580,210 C590,190 570,180 580,160 C590,180 570,190 580,210 Z"/>
+  </g>
+
+  <!-- Inner fill dots for tribal pods -->
+  <g fill="#E09F24">
+    <circle cx="220" cy="45" r="3"/>
+    <circle cx="350" cy="40" r="3"/>
+    <circle cx="530" cy="45" r="3"/>
+    <circle cx="660" cy="40" r="3"/>
+    <circle cx="250" cy="185" r="3"/>
+    <circle cx="580" cy="185" r="3"/>
+  </g>
+
+</svg>

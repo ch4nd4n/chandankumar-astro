@@ -1,4 +1,5 @@
 ---
+cover: /covers/2012-11-22-compare-point-and-shoot-and-mirrorless-camera.svg
 title: "Compare point and shoot and Mirrorless Camera"
 date: 2012-11-22
 tags: 

@@ -1,4 +1,5 @@
 ---
+cover: /covers/2026-06-28-migrating-from-gatsby-to-astro.svg
 title: Migrating from Gatsby to Astro
 date: 2026-06-28
 tags:

@@ -1,4 +1,5 @@
 ---
+cover: /covers/2021-10-20-azure-functions-node.svg
 title: "Issue with Microsoft Azure Functions connecting to CosmosDB"
 date: 2021-10-30
 tags:

@@ -1,0 +1,267 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="880" height="230" fill="#EFE7D6" />
+
+  <!-- Crisp Double-line Border -->
+  <rect x="6" y="6" width="868" height="218" fill="none" stroke="#1B1917" stroke-width="2.5" />
+  <rect x="11" y="11" width="858" height="208" fill="none" stroke="#1B1917" stroke-width="1" />
+
+  <!-- Corner decorative tribal motifs -->
+  <g fill="#C84B31">
+    <circle cx="18" cy="18" r="3" />
+    <circle cx="862" cy="18" r="3" />
+    <circle cx="18" cy="212" r="3" />
+    <circle cx="862" cy="212" r="3" />
+  </g>
+
+  <!-- Definitions for repeated patterns -->
+  <defs>
+    <!-- Rhythmic dash pattern for stems/leaves -->
+    <pattern id="dash-fill" width="10" height="10" patternUnits="userSpaceOnUse">
+      <line x1="2" y1="5" x2="8" y2="5" stroke="#EFE7D6" stroke-width="1.5" />
+    </pattern>
+    <!-- Wave line pattern -->
+    <pattern id="wave-fill" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0,3 Q3,0 6,3 T12,3" fill="none" stroke="#EFE7D6" stroke-width="1.5" />
+    </pattern>
+  </defs>
+
+  <!-- ==================== LEFT SIDE: NIKON DSLR SILHOUETTE ==================== -->
+  <g id="nikon-dslr">
+    <!-- Camera Body Silhouette -->
+    <path d="M 60,140 
+             L 60,115 
+             Q 60,105 70,105 
+             L 90,105 
+             L 100,85 
+             L 130,85 
+             L 140,105 
+             L 165,105 
+             Q 175,105 175,115 
+             L 175,190 
+             Q 175,195 170,195 
+             L 65,195 
+             Q 60,195 60,190 Z" 
+          fill="#1B1917" stroke="#1B1917" stroke-width="2" />
+
+    <!-- Camera Lens (Central Circle) -->
+    <circle cx="117" cy="150" r="28" fill="#1B1917" stroke="#EFE7D6" stroke-width="2" />
+    <circle cx="117" cy="150" r="18" fill="#2D6A4F" />
+    <circle cx="117" cy="150" r="8" fill="#1B1917" />
+    <!-- Lens interior Gond dots -->
+    <circle cx="117" cy="144" r="1.5" fill="#EFE7D6" />
+    <circle cx="111" cy="153" r="1.5" fill="#EFE7D6" />
+    <circle cx="123" cy="153" r="1.5" fill="#EFE7D6" />
+
+    <!-- Camera Body Interior Fill (Gond Art patterns) -->
+    <!-- Top prism area (Turmeric Ochre block) -->
+    <path d="M 98,108 L 132,108 L 138,122 L 92,122 Z" fill="#E09F24" />
+    <!-- Dots inside top prism -->
+    <circle cx="103" cy="115" r="1.5" fill="#1B1917" />
+    <circle cx="110" cy="115" r="1.5" fill="#1B1917" />
+    <circle cx="117" cy="115" r="1.5" fill="#1B1917" />
+    <circle cx="124" cy="115" r="1.5" fill="#1B1917" />
+
+    <!-- Left grip area (Terracotta block with dashes) -->
+    <path d="M 64,120 L 78,120 L 78,185 L 64,185 Z" fill="#C84B31" />
+    <line x1="68" y1="128" x2="74" y2="128" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="68" y1="138" x2="74" y2="138" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="68" y1="148" x2="74" y2="148" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="68" y1="158" x2="74" y2="158" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="68" y1="168" x2="74" y2="168" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="68" y1="178" x2="74" y2="178" stroke="#EFE7D6" stroke-width="2" />
+
+    <!-- Right body area (Forest Green block with wave/dots) -->
+    <path d="M 150,125 L 171,125 L 171,188 L 150,188 Z" fill="#2D6A4F" />
+    <circle cx="160" cy="135" r="2" fill="#EFE7D6" />
+    <circle cx="160" cy="147" r="2" fill="#EFE7D6" />
+    <circle cx="160" cy="159" r="2" fill="#EFE7D6" />
+    <circle cx="160" cy="171" r="2" fill="#EFE7D6" />
+    <circle cx="160" cy="183" r="2" fill="#EFE7D6" />
+
+    <!-- Shutter button & dial -->
+    <rect x="145" y="94" width="12" height="11" fill="#C84B31" stroke="#1B1917" stroke-width="1.5" />
+    <rect x="75" y="96" width="15" height="9" fill="#E09F24" stroke="#1B1917" stroke-width="1.5" />
+
+    <!-- Connecting cable/wave looping from camera to nature -->
+    <path d="M 175,170 Q 210,210 240,170 T 305,170" fill="none" stroke="#1B1917" stroke-width="3" stroke-dasharray="6,4" />
+  </g>
+
+  <!-- ==================== CENTER & RIGHT: TIMELAPSE NATURE SCENE ==================== -->
+  <g id="nature-scene">
+    <!-- Tribal Earth Mound / Ground Line -->
+    <path d="M 280,200 Q 400,185 550,200 Q 700,215 840,200 L 840,212 L 280,212 Z" fill="#1B1917" />
+    <!-- Ground pattern dashes -->
+    <line x1="300" y1="206" x2="310" y2="206" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="330" y1="206" x2="340" y2="206" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="360" y1="206" x2="370" y2="206" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="390" y1="206" x2="400" y2="206" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="420" y1="206" x2="430" y2="206" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="450" y1="206" x2="460" y2="206" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="480" y1="206" x2="490" y2="206" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="510" y1="206" x2="520" y2="206" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="540" y1="206" x2="550" y2="206" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="570" y1="206" x2="580" y2="206" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="600" y1="206" x2="610" y2="206" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="630" y1="206" x2="640" y2="206" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="660" y1="206" x2="670" y2="206" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="690" y1="206" x2="700" y2="206" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="720" y1="206" x2="730" y2="206" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="750" y1="206" x2="760" y2="206" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="780" y1="206" x2="790" y2="206" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="810" y1="206" x2="820" y2="206" stroke="#EFE7D6" stroke-width="2" />
+
+    <!-- ==================== STAGE 1: CLOSED BUD (Left) ==================== -->
+    <g transform="translate(320, 0)">
+      <!-- Stem -->
+      <path d="M 40,200 Q 38,150 45,110" fill="none" stroke="#1B1917" stroke-width="4" />
+      <path d="M 40,200 Q 38,150 45,110" fill="none" stroke="#2D6A4F" stroke-width="2" stroke-dasharray="4,4" />
+      
+      <!-- Leaves -->
+      <path d="M 42,160 Q 20,150 15,130 Q 30,145 40,155 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2" />
+      <path d="M 43,175 Q 65,165 70,145 Q 55,160 41,170 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2" />
+      
+      <!-- Closed Bud Silhouette -->
+      <path d="M 45,110 Q 30,90 35,70 Q 55,75 55,95 Q 55,105 45,110 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2.5" />
+      <!-- Gond dot/dash fills on bud -->
+      <circle cx="43" cy="85" r="1.5" fill="#EFE7D6" />
+      <circle cx="48" cy="92" r="1.5" fill="#EFE7D6" />
+      <circle cx="39" cy="95" r="1.5" fill="#EFE7D6" />
+    </g>
+
+    <!-- ==================== STAGE 2: UNFURLING FLOWER (Middle) ==================== -->
+    <g transform="translate(480, 0)">
+      <!-- Stem -->
+      <path d="M 40,200 Q 42,140 40,90" fill="none" stroke="#1B1917" stroke-width="4" />
+      <path d="M 40,200 Q 42,140 40,90" fill="none" stroke="#2D6A4F" stroke-width="2" stroke-dasharray="4,4" />
+
+      <!-- Leaves -->
+      <path d="M 41,150 Q 15,140 10,115 Q 30,130 41,145 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2" />
+      <line x1="20" y1="133" x2="28" y2="138" stroke="#EFE7D6" stroke-width="1.5" />
+      <line x1="23" y1="126" x2="31" y2="131" stroke="#EFE7D6" stroke-width="1.5" />
+
+      <!-- Unfurl Petals (Turmeric Ochre & Terracotta) -->
+      <!-- Center disc -->
+      <circle cx="40" cy="90" r="12" fill="#1B1917" stroke="#1B1917" stroke-width="2" />
+      <circle cx="40" cy="90" r="7" fill="#E09F24" />
+
+      <!-- Petal 1 (Top) -->
+      <path d="M 34,80 Q 40,50 46,80 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+      <circle cx="40" cy="68" r="1.5" fill="#1B1917" />
+      <circle cx="40" cy="74" r="1.5" fill="#1B1917" />
+
+      <!-- Petal 2 (Left) -->
+      <path d="M 30,86 Q 5,75 22,98 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2" />
+      <line x1="16" y1="85" x2="22" y2="90" stroke="#EFE7D6" stroke-width="1.5" />
+      <line x1="19" y1="91" x2="25" y2="96" stroke="#EFE7D6" stroke-width="1.5" />
+
+      <!-- Petal 3 (Right) -->
+      <path d="M 50,86 Q 75,75 58,98 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2" />
+      <line x1="64" y1="85" x2="58" y2="90" stroke="#EFE7D6" stroke-width="1.5" />
+      <line x1="61" y1="91" x2="55" y2="96" stroke="#EFE7D6" stroke-width="1.5" />
+
+      <!-- Petal 4 (Bottom-Left) -->
+      <path d="M 34,96 Q 15,115 30,105 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+
+      <!-- Petal 5 (Bottom-Right) -->
+      <path d="M 46,96 Q 65,115 50,105 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+    </g>
+
+    <!-- ==================== STAGE 3: FULLY BLOOMED LIVINGSTONE DAISY (Right) ==================== -->
+    <g transform="translate(680, 0)">
+      <!-- Stem -->
+      <path d="M 50,200 Q 52,130 50,85" fill="none" stroke="#1B1917" stroke-width="4" />
+      <path d="M 50,200 Q 52,130 50,85" fill="none" stroke="#2D6A4F" stroke-width="2" stroke-dasharray="4,4" />
+
+      <!-- Large Leaves -->
+      <path d="M 51,145 Q 85,140 90,110 Q 70,125 51,135 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2" />
+      <path d="M 49,165 Q 15,160 10,130 Q 30,145 49,155 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2" />
+      <!-- Leaf internal dashes -->
+      <line x1="20" y1="145" x2="28" y2="150" stroke="#EFE7D6" stroke-width="1.5" />
+      <line x1="25" y1="138" x2="33" y2="143" stroke="#EFE7D6" stroke-width="1.5" />
+      <line x1="75" y1="130" x2="68" y2="135" stroke="#EFE7D6" stroke-width="1.5" />
+      <line x1="80" y1="123" x2="73" y2="128" stroke="#EFE7D6" stroke-width="1.5" />
+
+      <!-- Full Bloom (Radiating Petals) -->
+      <!-- Center disc -->
+      <circle cx="50" cy="80" r="16" fill="#1B1917" stroke="#1B1917" stroke-width="2" />
+      <circle cx="50" cy="80" r="11" fill="#E09F24" />
+      <!-- Disc dots -->
+      <circle cx="46" cy="76" r="1.5" fill="#1B1917" />
+      <circle cx="54" cy="76" r="1.5" fill="#1B1917" />
+      <circle cx="50" cy="84" r="1.5" fill="#1B1917" />
+      <circle cx="46" cy="82" r="1.5" fill="#1B1917" />
+      <circle cx="54" cy="82" r="1.5" fill="#1B1917" />
+
+      <!-- Ring of Petals - Terracotta & Turmeric Ochre Alternating -->
+      <!-- 1. Top -->
+      <path d="M 43,65 Q 50,30 57,65 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2" />
+      <circle cx="50" cy="45" r="1.5" fill="#EFE7D6" /><circle cx="50" cy="53" r="1.5" fill="#EFE7D6" />
+
+      <!-- 2. Top-Right -->
+      <path d="M 58,68 Q 85,45 70,75 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+      <line x1="66" y1="58" x2="62" y2="65" stroke="#1B1917" stroke-width="1.5" />
+      <line x1="72" y1="64" x2="68" y2="71" stroke="#1B1917" stroke-width="1.5" />
+
+      <!-- 3. Right -->
+      <path d="M 62,74 Q 95,80 65,88 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2" />
+      <circle cx="78" cy="81" r="1.5" fill="#EFE7D6" /><circle cx="70" cy="81" r="1.5" fill="#EFE7D6" />
+
+      <!-- 4. Bottom-Right -->
+      <path d="M 58,90 Q 85,110 70,85 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+      <line x1="68" y1="94" x2="64" y2="89" stroke="#1B1917" stroke-width="1.5" />
+      <line x1="74" y1="100" x2="70" y2="95" stroke="#1B1917" stroke-width="1.5" />
+
+      <!-- 5. Bottom -->
+      <path d="M 43,93 Q 50,125 57,93 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2" />
+      <circle cx="50" cy="110" r="1.5" fill="#EFE7D6" /><circle cx="50" cy="102" r="1.5" fill="#EFE7D6" />
+
+      <!-- 6. Bottom-Left -->
+      <path d="M 42,90 Q 15,110 30,85 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+      <line x1="32" y1="94" x2="36" y2="89" stroke="#1B1917" stroke-width="1.5" />
+      <line x1="26" y1="100" x2="30" y2="95" stroke="#1B1917" stroke-width="1.5" />
+
+      <!-- 7. Left -->
+      <path d="M 38,74 Q 5,80 35,88 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2" />
+      <circle cx="22" cy="81" r="1.5" fill="#EFE7D6" /><circle cx="30" cy="81" r="1.5" fill="#EFE7D6" />
+
+      <!-- 8. Top-Left -->
+      <path d="M 42,68 Q 15,45 30,75 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+      <line x1="34" y1="58" x2="38" y2="65" stroke="#1B1917" stroke-width="1.5" />
+      <line x1="28" y1="64" x2="32" y2="71" stroke="#1B1917" stroke-width="1.5" />
+    </g>
+
+    <!-- ==================== TIMELAPSE ARROWS / DRAFTING MOTIFS ==================== -->
+    <g stroke="#1B1917" stroke-width="1.5" fill="none">
+      <!-- Motion arc 1 (Bud to unfurl) -->
+      <path d="M 390,55 Q 435,40 480,55" stroke-dasharray="4,4" />
+      <polygon points="480,55 473,51 475,58" fill="#1B1917" />
+
+      <!-- Motion arc 2 (Unfurl to full bloom) -->
+      <path d="M 550,55 Q 640,35 730,55" stroke-dasharray="4,4" />
+      <polygon points="730,55 723,51 725,58" fill="#1B1917" />
+    </g>
+
+    <!-- Gond aesthetic floating accent dots in background space -->
+    <g fill="#C84B31">
+      <circle cx="410" cy="90" r="2" />
+      <circle cx="430" cy="110" r="1.5" />
+      <circle cx="420" cy="130" r="2" />
+      <circle cx="610" cy="90" r="2" />
+      <circle cx="625" cy="115" r="1.5" />
+      <circle cx="605" cy="130" r="2" />
+    </g>
+    <g fill="#2D6A4F">
+      <circle cx="395" cy="115" r="1.5" />
+      <circle cx="415" cy="140" r="2" />
+      <circle cx="615" cy="105" r="2" />
+      <circle cx="630" cy="135" r="1.5" />
+    </g>
+    <g fill="#E09F24">
+      <circle cx="430" cy="80" r="2" />
+      <circle cx="395" cy="140" r="1.5" />
+      <circle cx="600" cy="115" r="2" />
+      <circle cx="620" cy="75" r="1.5" />
+    </g>
+  </g>
+</svg>

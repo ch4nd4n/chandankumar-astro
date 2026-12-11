@@ -75,7 +75,8 @@ const active = (href: string) =>
     padding: 18px 0;
     border-top: 3px solid var(--text-primary);
     border-bottom: 1px solid var(--border);
-    gap: 24px;
+    gap: 12px 24px;
+    flex-wrap: wrap;
   }
 
   .wordmark {
@@ -84,6 +85,12 @@ const active = (href: string) =>
     letter-spacing: -0.02em;
     color: var(--text-primary);
     text-decoration: none;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 480px) {
+    .nav { padding: 14px 0; }
+    .links { flex-wrap: wrap; gap: 12px 16px; }
   }
 
   .accent { color: var(--accent); }

@@ -1,4 +1,5 @@
 ---
+cover: /covers/2026-06-28-claude-design-workflow-for-astro-refresh.svg
 title: How I used Claude + Pi for this blog refresh
 date: 2026-06-28
 tags:

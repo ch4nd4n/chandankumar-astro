@@ -1,0 +1,143 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="880" height="230" fill="#EFE7D6"/>
+
+  <!-- Border Frames -->
+  <rect x="10" y="10" width="860" height="210" fill="none" stroke="#1B1917" stroke-width="3"/>
+  <rect x="16" y="16" width="848" height="198" fill="none" stroke="#1B1917" stroke-width="1"/>
+
+  <!-- Corner Gond Motifs -->
+  <path d="M 16,36 L 36,16 M 16,42 L 42,16" stroke="#1B1917" stroke-width="1.5"/>
+  <path d="M 864,36 L 844,16 M 864,42 L 838,16" stroke="#1B1917" stroke-width="1.5"/>
+  <path d="M 16,194 L 36,214 M 16,188 L 42,214" stroke="#1B1917" stroke-width="1.5"/>
+  <path d="M 864,194 L 844,214 M 864,188 L 838,214" stroke="#1B1917" stroke-width="1.5"/>
+
+  <!-- Gond Tree Left (Sinatra Root) -->
+  <g fill="none" stroke="#1B1917" stroke-width="2">
+    <!-- Roots & Trunk -->
+    <path d="M 70,210 C 70,180 85,150 85,130 C 85,110 70,90 70,70" stroke-width="6"/>
+    <path d="M 50,210 Q 70,190 70,210"/>
+    <path d="M 90,210 Q 75,190 60,210"/>
+    <!-- Branches -->
+    <path d="M 77,100 C 50,90 40,60 30,40"/>
+    <path d="M 80,80 C 110,75 125,50 135,35"/>
+    <path d="M 73,60 C 55,45 50,30 45,25"/>
+    <path d="M 75,50 C 95,40 100,25 110,20"/>
+  </g>
+
+  <!-- Foliage Elements Left -->
+  <circle cx="30" cy="40" r="14" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+  <circle cx="135" cy="35" r="16" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+  <circle cx="45" cy="25" r="10" fill="#E09F24" stroke="#1B1917" stroke-width="2"/>
+  <circle cx="110" cy="20" r="12" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+  <circle cx="70" cy="30" r="18" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+
+  <!-- Gond Tree Right (OmniAuth Twin) -->
+  <g fill="none" stroke="#1B1917" stroke-width="2">
+    <!-- Roots & Trunk -->
+    <path d="M 810,210 C 810,180 795,150 795,130 C 795,110 810,90 810,70" stroke-width="6"/>
+    <path d="M 830,210 Q 810,190 810,210"/>
+    <path d="M 790,210 Q 805,190 820,210"/>
+    <!-- Branches -->
+    <path d="M 803,100 C 830,90 840,60 850,40"/>
+    <path d="M 800,80 C 770,75 755,50 745,35"/>
+    <path d="M 807,60 C 825,45 830,30 835,25"/>
+    <path d="M 805,50 C 785,40 780,25 770,20"/>
+  </g>
+
+  <!-- Foliage Elements Right -->
+  <circle cx="850" cy="40" r="14" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+  <circle cx="745" cy="35" r="16" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+  <circle cx="835" cy="25" r="10" fill="#E09F24" stroke="#1B1917" stroke-width="2"/>
+  <circle cx="770" cy="20" r="12" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+  <circle cx="810" cy="30" r="18" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+
+  <!-- Central Motif: Tribal Ruby Bird (representing Ruby/OmniAuth core) -->
+  <!-- Tail & Body Base -->
+  <path d="M 440,190 C 370,190 330,140 330,115 C 330,75 380,45 440,45 C 500,45 550,75 550,115 C 550,140 510,190 440,190 Z" fill="#1B1917" stroke="#1B1917" stroke-width="2"/>
+
+  <!-- Inner Body Fill Shapes (Natural Pigments) -->
+  <path d="M 440,55 C 490,55 535,80 535,115 C 535,150 490,180 440,180 C 390,180 345,150 345,115 C 345,80 390,55 440,55 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+
+  <!-- Wings Left & Right -->
+  <path d="M 390,100 C 340,90 300,120 280,150 C 310,165 350,160 390,130 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+  <path d="M 490,100 C 540,90 580,120 600,150 C 570,165 530,160 490,130 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+
+  <!-- Heads (Dual birds facing outward, symbolizing authentication handshake) -->
+  <!-- Left Head -->
+  <path d="M 350,75 C 330,65 315,45 320,30 C 335,25 350,45 355,60 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2"/>
+  <!-- Right Head -->
+  <path d="M 530,75 C 550,65 565,45 560,30 C 545,25 530,45 525,60 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2"/>
+
+  <!-- Gond Texturing: Parallel Dashes and Waves on Central Body -->
+  <g stroke="#EFE7D6" stroke-width="2" stroke-linecap="round">
+    <!-- Center Wave Lines -->
+    <path d="M 420,75 Q 440,85 460,75" fill="none"/>
+    <path d="M 410,95 Q 440,105 470,95" fill="none"/>
+    <path d="M 400,115 Q 440,125 480,115" fill="none"/>
+    <path d="M 410,135 Q 440,145 470,135" fill="none"/>
+    <path d="M 420,155 Q 440,165 460,155" fill="none"/>
+  </g>
+
+  <!-- Wing Texturing (Turmeric Ochre Dashes & Dots) -->
+  <g stroke="#E09F24" stroke-width="2" stroke-linecap="round">
+    <line x1="310" y1="130" x2="330" y2="135"/>
+    <line x1="330" y1="120" x2="350" y2="125"/>
+    <line x1="350" y1="110" x2="370" y2="115"/>
+    <line x1="570" y1="130" x2="550" y2="135"/>
+    <line x1="550" y1="120" x2="530" y2="125"/>
+    <line x1="530" y1="110" x2="510" y2="115"/>
+  </g>
+
+  <!-- Gond Dot Patterns (White/Khadi & Charcoal Dots) -->
+  <!-- Left Wing Dots -->
+  <circle cx="320" cy="145" r="2.5" fill="#EFE7D6"/>
+  <circle cx="340" cy="135" r="2.5" fill="#EFE7D6"/>
+  <circle cx="360" cy="125" r="2.5" fill="#EFE7D6"/>
+  <circle cx="380" cy="115" r="2.5" fill="#EFE7D6"/>
+  <!-- Right Wing Dots -->
+  <circle cx="560" cy="145" r="2.5" fill="#EFE7D6"/>
+  <circle cx="540" cy="135" r="2.5" fill="#EFE7D6"/>
+  <circle cx="520" cy="125" r="2.5" fill="#EFE7D6"/>
+  <circle cx="500" cy="115" r="2.5" fill="#EFE7D6"/>
+
+  <!-- Outer Connecting Elements / Border Embellishments (Tribal Flora) -->
+  <g fill="#E09F24" stroke="#1B1917" stroke-width="1.5">
+    <!-- Left side flora bridge -->
+    <circle cx="210" cy="115" r="15"/>
+    <circle cx="260" cy="85" r="10"/>
+    <circle cx="260" cy="145" r="10"/>
+  </g>
+  <g fill="#C84B31" stroke="#1B1917" stroke-width="1.5">
+    <!-- Right side flora bridge -->
+    <circle cx="670" cy="115" r="15"/>
+    <circle cx="620" cy="85" r="10"/>
+    <circle cx="620" cy="145" r="10"/>
+  </g>
+
+  <!-- Connecting Stems -->
+  <g stroke="#1B1917" stroke-width="2" fill="none">
+    <path d="M 135,115 C 160,115 180,115 195,115"/>
+    <path d="M 225,115 C 240,115 255,100 270,115"/>
+    <path d="M 605,115 C 630,115 645,100 655,115"/>
+    <path d="M 685,115 C 710,115 730,115 745,115"/>
+  </g>
+
+  <!-- Tiny Filler Dots (Signature Gond Style Ground/Sky Accents) -->
+  <g fill="#1B1917">
+    <circle cx="210" cy="115" r="3"/>
+    <circle cx="670" cy="115" r="3"/>
+    <circle cx="440" cy="30" r="3"/>
+    <circle cx="440" cy="200" r="3"/>
+    <circle cx="170" cy="70" r="2"/>
+    <circle cx="170" cy="160" r="2"/>
+    <circle cx="710" cy="70" r="2"/>
+    <circle cx="710" cy="160" r="2"/>
+  </g>
+  <g fill="#C84B31">
+    <circle cx="210" cy="108" r="1.5"/>
+    <circle cx="210" cy="122" r="1.5"/>
+    <circle cx="670" cy="108" r="1.5"/>
+    <circle cx="670" cy="122" r="1.5"/>
+  </g>
+</svg>

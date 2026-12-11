@@ -1,4 +1,5 @@
 ---
+cover: /covers/postgres-getting-started-docker.svg
 title: "Postgres Installation Guide and Uncommon SQL Reference for Developers"
 date: 2023-05-06
 tags:

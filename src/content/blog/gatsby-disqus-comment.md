@@ -1,4 +1,5 @@
 ---
+cover: /covers/gatsby-disqus-comment.svg
 title: "Adding comments to a Gatsby Blog"
 date: 2021-11-30
 tags:

@@ -1,4 +1,5 @@
 ---
+cover: /covers/apple-m1-fly-docker-issue.svg
 title: 'fly.io on Apple M1 deployment'
 date: 2021-10-17
 tags:

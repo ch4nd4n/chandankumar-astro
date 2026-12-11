@@ -1,0 +1,231 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gond Leaf Pattern -->
+    <g id="gond-leaf">
+      <path d="M0,0 C15,-10 25,-30 0,-45 C-25,-30 -15,-10 0,0" fill="#2D6A4F" />
+      <line x1="0" y1="-5" x2="0" y2="-40" stroke="#EFE7D6" stroke-width="2" />
+      <line x1="-5" y1="-15" x2="0" y2="-20" stroke="#EFE7D6" stroke-width="1.5" />
+      <line x1="5" y1="-15" x2="0" y2="-20" stroke="#EFE7D6" stroke-width="1.5" />
+      <line x1="-8" y1="-25" x2="0" y2="-30" stroke="#EFE7D6" stroke-width="1.5" />
+      <line x1="8" y1="-25" x2="0" y2="-30" stroke="#EFE7D6" stroke-width="1.5" />
+    </g>
+    
+    <!-- Gond Flower -->
+    <g id="gond-flower">
+      <circle cx="0" cy="0" r="18" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+      <circle cx="0" cy="0" r="12" fill="#E09F24" />
+      <circle cx="0" cy="0" r="5" fill="#1B1917" />
+      <circle cx="0" cy="0" r="2" fill="#EFE7D6" />
+      <circle cx="0" cy="-18" r="3" fill="#EFE7D6" />
+      <circle cx="0" cy="18" r="3" fill="#EFE7D6" />
+      <circle cx="-18" cy="0" r="3" fill="#EFE7D6" />
+      <circle cx="18" cy="0" r="3" fill="#EFE7D6" />
+    </g>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="880" height="230" fill="#EFE7D6" />
+
+  <!-- Borders -->
+  <rect x="8" y="8" width="864" height="214" fill="none" stroke="#1B1917" stroke-width="3" />
+  <rect x="14" y="14" width="852" height="202" fill="none" stroke="#1B1917" stroke-width="1" />
+
+  <!-- CORNER MOTIFS -->
+  <!-- Top-Left -->
+  <g transform="translate(14, 14)">
+    <path d="M0,0 L0,50 L50,0 Z" fill="#2D6A4F" />
+    <circle cx="10" cy="10" r="4" fill="#EFE7D6" />
+    <circle cx="25" cy="10" r="2" fill="#E09F24" />
+    <circle cx="10" cy="25" r="2" fill="#E09F24" />
+  </g>
+  <!-- Top-Right -->
+  <g transform="translate(866, 14) scale(-1, 1)">
+    <path d="M0,0 L0,50 L50,0 Z" fill="#2D6A4F" />
+    <circle cx="10" cy="10" r="4" fill="#EFE7D6" />
+    <circle cx="25" cy="10" r="2" fill="#E09F24" />
+    <circle cx="10" cy="25" r="2" fill="#E09F24" />
+  </g>
+  <!-- Bottom-Left -->
+  <g transform="translate(14, 216) scale(1, -1)">
+    <path d="M0,0 L0,50 L50,0 Z" fill="#2D6A4F" />
+    <circle cx="10" cy="10" r="4" fill="#EFE7D6" />
+    <circle cx="25" cy="10" r="2" fill="#E09F24" />
+    <circle cx="10" cy="25" r="2" fill="#E09F24" />
+  </g>
+  <!-- Bottom-Right -->
+  <g transform="translate(866, 216) scale(-1, -1)">
+    <path d="M0,0 L0,50 L50,0 Z" fill="#2D6A4F" />
+    <circle cx="10" cy="10" r="4" fill="#EFE7D6" />
+    <circle cx="25" cy="10" r="2" fill="#E09F24" />
+    <circle cx="10" cy="25" r="2" fill="#E09F24" />
+  </g>
+
+  <!-- LEFT SIDE: SACRED TREE OF TECHNOLOGY -->
+  <!-- Tree Trunk -->
+  <path d="M 120,216 C 115,170 140,140 130,90 C 120,50 100,30 110,16" fill="none" stroke="#1B1917" stroke-width="16" />
+  <path d="M 120,216 C 115,170 140,140 130,90 C 120,50 100,30 110,16" fill="none" stroke="#C84B31" stroke-width="10" stroke-dasharray="8 6" />
+  
+  <!-- Tree Branches & Foliage -->
+  <path d="M 130,120 Q 80,100 60,60" fill="none" stroke="#1B1917" stroke-width="6" />
+  <path d="M 130,90 Q 180,70 210,50" fill="none" stroke="#1B1917" stroke-width="6" />
+  <path d="M 120,60 Q 90,40 70,25" fill="none" stroke="#1B1917" stroke-width="5" />
+
+  <!-- Hanging Leaves and Pods on Tree -->
+  <use href="#gond-leaf" x="70" y="65" transform="rotate(45)" />
+  <use href="#gond-leaf" x="190" y="60" transform="rotate(-30)" />
+  <use href="#gond-leaf" x="80" y="30" transform="rotate(15)" />
+  <use href="#gond-flower" x="110" y="35" />
+  <use href="#gond-flower" x="55" y="80" />
+  <use href="#gond-flower" x="225" y="45" />
+
+  <!-- RIGHT SIDE: THE GOND HORNBILL (Symbolizing Voice/Publishing) -->
+  <g transform="translate(680, 115)">
+    <!-- Tail Feathers -->
+    <path d="M 20,40 L 110,70 L 95,95 L 10,60 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="3" />
+    <path d="M 30,50 L 100,75" stroke="#EFE7D6" stroke-width="2" stroke-dasharray="4 4" />
+    <path d="M 40,55 L 90,80" stroke="#EFE7D6" stroke-width="2" stroke-dasharray="4 4" />
+    
+    <path d="M 10,55 L 95,95 L 80,110 L -5,70 Z" fill="#C84B31" stroke="#1B1917" stroke-width="3" />
+    <line x1="10" y1="65" x2="80" y2="100" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="20" y1="75" x2="70" y2="105" stroke="#EFE7D6" stroke-width="2" />
+
+    <!-- Bird Body (Filled with Gond textures: dots & dashes) -->
+    <ellipse cx="-20" cy="15" rx="45" ry="35" fill="#1B1917" />
+    <!-- Body interior pattern elements -->
+    <path d="M -45,15 Q -20,-5 5,15 Q -20,35 -45,15" fill="#E09F24" />
+    <circle cx="-35" cy="15" r="4" fill="#1B1917" />
+    <circle cx="-25" cy="15" r="4" fill="#1B1917" />
+    <circle cx="-15" cy="15" r="4" fill="#1B1917" />
+    <circle cx="-5" cy="15" r="4" fill="#1B1917" />
+    <line x1="-40" y1="5" x2="-5" y2="5" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="-40" y1="25" x2="-5" y2="25" stroke="#EFE7D6" stroke-width="2" />
+
+    <!-- Wings (Layered curved shapes) -->
+    <path d="M -50,-10 C -10,-40 20,-10 0,30 C -20,10 -40,0 -50,-10 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="3" />
+    <!-- Wing Inner Hatching -->
+    <line x1="-35" y1="-10" x2="-10" y2="15" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="-25" y1="-20" x2="0" y2="5" stroke="#EFE7D6" stroke-width="2" />
+    <line x1="-15" y1="-25" x2="-5" y2="-5" stroke="#EFE7D6" stroke-width="2" />
+    <circle cx="-28" cy="-5" r="2" fill="#E09F24" />
+    <circle cx="-18" cy="-12" r="2" fill="#E09F24" />
+
+    <!-- Bird Neck & Head -->
+    <path d="M -45,-5 C -55,-30 -30,-60 -5,-55 C 5,-53 10,-45 0,-30" fill="#1B1917" stroke="#1B1917" stroke-width="2" />
+    <!-- Neck dots -->
+    <circle cx="-42" cy="-20" r="2" stroke="#EFE7D6" stroke-width="2" fill="#C84B31" />
+    <circle cx="-35" cy="-30" r="2" stroke="#EFE7D6" stroke-width="2" fill="#C84B31" />
+    <circle cx="-25" cy="-40" r="2" stroke="#EFE7D6" stroke-width="2" fill="#C84B31" />
+
+    <!-- Distinctive Curved Hornbill Beak -->
+    <path d="M -5,-55 C 35,-65 70,-40 90,-5 C 75,-25 45,-35 0,-30 Z" fill="#E09F24" stroke="#1B1917" stroke-width="3" />
+    <!-- Beak Stripes -->
+    <line x1="20" y1="-45" x2="30" y2="-30" stroke="#1B1917" stroke-width="3" />
+    <line x1="40" y1="-38" x2="50" y2="-22" stroke="#1B1917" stroke-width="3" />
+    <line x1="60" y1="-28" x2="70" y2="-12" stroke="#1B1917" stroke-width="3" />
+
+    <!-- Eye -->
+    <circle cx="-20" cy="-42" r="7" fill="#C84B31" stroke="#1B1917" stroke-width="2" />
+    <circle cx="-20" cy="-42" r="3" fill="#1B1917" />
+    <circle cx="-22" cy="-44" r="1" fill="#EFE7D6" />
+
+    <!-- Feet -->
+    <path d="M -25,50 L -25,75 M -30,75 L -20,75" stroke="#1B1917" stroke-width="4" />
+    <path d="M -10,48 L -10,70 M -15,70 L -5,70" stroke="#1B1917" stroke-width="4" />
+  </g>
+
+  <!-- CENTER: CENTRAL FOREST & GEOMETRIC MANDALA MOTIF (Represents "Simple & Modular") -->
+  <g transform="translate(440, 115)">
+    <!-- Outer radiating sun/flower spikes -->
+    <g stroke="#1B1917" stroke-width="3">
+      <line x1="0" y1="-90" x2="0" y2="-110" />
+      <line x1="63" y1="-63" x2="77" y2="-77" />
+      <line x1="90" y1="0" x2="110" y2="0" />
+      <line x1="63" y1="63" x2="77" y2="77" />
+      <line x1="0" y1="90" x2="0" y2="110" />
+      <line x1="-63" y1="63" x2="-77" y2="77" />
+      <line x1="-90" y1="0" x2="-110" y2="0" />
+      <line x1="-63" y1="-63" x2="-77" y2="-77" />
+    </g>
+
+    <!-- Concentric Mandala Circles -->
+    <circle cx="0" cy="0" r="85" fill="#C84B31" stroke="#1B1917" stroke-width="4" />
+    <circle cx="0" cy="0" r="70" fill="#EFE7D6" stroke="#1B1917" stroke-width="2" />
+    <circle cx="0" cy="0" r="55" fill="#2D6A4F" stroke="#1B1917" stroke-width="3" />
+    <circle cx="0" cy="0" r="40" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+    <circle cx="0" cy="0" r="22" fill="#1B1917" />
+
+    <!-- Pattern elements inside mandala rings -->
+    <!-- Ring 1 (Green) dash marks -->
+    <g stroke="#EFE7D6" stroke-width="2">
+      <line x1="0" y1="-55" x2="0" y2="-40" />
+      <line x1="38" y1="-38" x2="28" y2="-28" />
+      <line x1="55" y1="0" x2="40" y2="0" />
+      <line x1="38" y1="38" x2="28" y2="28" />
+      <line x1="0" y1="55" x2="0" y2="40" />
+      <line x1="-38" y1="38" x2="-28" y2="28" />
+      <line x1="-55" y1="0" x2="-40" y2="0" />
+      <line x1="-38" y1="-38" x2="-28" y2="-28" />
+    </g>
+
+    <!-- Center Dot -->
+    <circle cx="0" cy="0" r="8" fill="#EFE7D6" />
+    <circle cx="0" cy="0" r="3" fill="#C84B31" />
+  </g>
+
+  <!-- GROUND LINE & LOWER BORDER DECORATIONS (Traditional Gond floor/earth representation) -->
+  <path d="M 14,200 L 866,200" stroke="#1B1917" stroke-width="3" />
+  <path d="M 14,206 L 866,206" stroke="#1B1917" stroke-width="1" />
+
+  <!-- Repeating Earth Chevrons / Triangles (Gond Ground Motif) -->
+  <polygon points="30,200 45,185 60,200" fill="#C84B31" />
+  <polygon points="60,200 75,185 90,200" fill="#2D6A4F" />
+  <polygon points="90,200 105,185 120,200" fill="#E09F24" />
+  
+  <polygon points="150,200 165,185 180,200" fill="#2D6A4F" />
+  <polygon points="180,200 195,185 210,200" fill="#E09F24" />
+  <polygon points="210,200 225,185 240,200" fill="#C84B31" />
+
+  <polygon points="270,200 285,185 300,200" fill="#E09F24" />
+  <polygon points="300,200 315,185 330,200" fill="#C84B31" />
+  <polygon points="330,200 345,185 360,200" fill="#2D6A4F" />
+
+  <!-- Right side ground chevrons -->
+  <polygon points="520,200 535,185 550,200" fill="#C84B31" />
+  <polygon points="550,200 565,185 580,200" fill="#2D6A4F" />
+  <polygon points="580,200 595,185 610,200" fill="#E09F24" />
+
+  <polygon points="640,200 655,185 670,200" fill="#2D6A4F" />
+  <polygon points="670,200 685,185 700,200" fill="#E09F24" />
+  <polygon points="700,200 715,185 730,200" fill="#C84B31" />
+
+  <polygon points="760,200 775,185 790,200" fill="#E09F24" />
+  <polygon points="790,200 805,185 820,200" fill="#C84B31" />
+  <polygon points="820,200 835,185 850,200" fill="#2D6A4F" />
+
+  <!-- Floating Gond Seed/Rain Dots for Atmosphere (Organic Rhythm) -->
+  <g fill="#C84B31">
+    <circle cx="280" cy="50" r="3" />
+    <circle cx="310" cy="70" r="2" />
+    <circle cx="295" cy="90" r="3.5" />
+    <circle cx="330" cy="40" r="2" />
+    <circle cx="360" cy="65" r="3" />
+    <circle cx="580" cy="45" r="3" />
+    <circle cx="610" cy="75" r="2.5" />
+    <circle cx="595" cy="95" r="2" />
+    <circle cx="560" cy="60" r="3.5" />
+  </g>
+  <g fill="#2D6A4F">
+    <circle cx="265" cy="70" r="2" />
+    <circle cx="345" cy="85" r="3" />
+    <circle cx="320" cy="110" r="2" />
+    <circle cx="550" cy="80" r="2.5" />
+    <circle cx="625" cy="50" r="3" />
+    <circle cx="575" cy="115" r="2" />
+  </g>
+  <g fill="#E09F24">
+    <circle cx="290" cy="30" r="2.5" />
+    <circle cx="330" cy="70" r="3" />
+    <circle cx="600" cy="30" r="2" />
+    <circle cx="560" cy="40" r="3" />
+  </g>
+</svg>

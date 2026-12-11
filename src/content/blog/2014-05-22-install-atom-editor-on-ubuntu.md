@@ -1,4 +1,5 @@
 ---
+cover: /covers/2014-05-22-install-atom-editor-on-ubuntu.svg
 title: "Install Atom editor on Ubuntu"
 date: 2014-05-22
 tags: 

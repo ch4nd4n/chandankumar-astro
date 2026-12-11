@@ -1,0 +1,160 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="880" height="230" fill="#EFE7D6"/>
+
+  <!-- Gond Double-Line Border -->
+  <rect x="6" y="6" width="868" height="218" fill="none" stroke="#1B1917" stroke-width="3"/>
+  <rect x="12" y="12" width="856" height="206" fill="none" stroke="#1B1917" stroke-width="1.5"/>
+
+  <!-- Border Corner Embellishments -->
+  <g fill="#C84B31">
+    <circle cx="16" cy="16" r="3"/>
+    <circle cx="864" cy="16" r="3"/>
+    <circle cx="16" cy="214" r="3"/>
+    <circle cx="864" cy="214" r="3"/>
+  </g>
+
+  <!-- Left Motif: Gond Sacred Tree (representing Ubuntu/Roots) -->
+  <g transform="translate(150, 115)">
+    <!-- Roots -->
+    <path d="M-20,95 Q0,110 20,95 Q40,105 60,95 L40,80 Q20,90 0,80 Q-20,90 -40,80 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+    
+    <!-- Tree Trunk -->
+    <path d="M-25,80 C-30,40 -20,0 -35,-40 C-45,-70 -30,-90 -15,-105 L15,-105 C30,-90 45,-70 35,-40 C20,0 30,40 25,80 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2.5"/>
+    
+    <!-- Trunk Interior Pattern: Rhythmic Dashes & Waves -->
+    <g stroke="#1B1917" stroke-width="1.5" fill="none">
+      <path d="M-15,60 Q0,50 15,60" />
+      <path d="M-18,30 Q0,20 18,30" />
+      <path d="M-22,0 Q0,-10 22,0" />
+      <path d="M-25,-30 Q0,-40 25,-30" />
+      <path d="M-20,-70 Q0,-65 20,-70" />
+    </g>
+    <g fill="#C84B31">
+      <circle cx="0" cy="45" r="2.5"/>
+      <circle cx="0" cy="15" r="2.5"/>
+      <circle cx="0" cy="-15" r="2.5"/>
+      <circle cx="0" cy="-50" r="2.5"/>
+      <circle cx="0" cy="-85" r="2.5"/>
+    </g>
+
+    <!-- Canopy: Central Sacred Circular Foliage (Editor/Universe) -->
+    <circle cx="0" cy="-115" r="40" fill="#2D6A4F" stroke="#1B1917" stroke-width="2.5"/>
+    
+    <!-- Foliage Interior Patterns: Concentric Gond Dots & Dashes -->
+    <circle cx="0" cy="-115" r="30" fill="none" stroke="#EFE7D6" stroke-width="2" stroke-dasharray="4,4"/>
+    <circle cx="0" cy="-115" r="20" fill="none" stroke="#EFE7D6" stroke-width="1.5"/>
+    <circle cx="0" cy="-115" r="8" fill="#C84B31" stroke="#1B1917" stroke-width="1.5"/>
+    
+    <!-- Canopy Outer Leaflets/Petals -->
+    <path d="M-45,-140 Q-60,-115 -45,-90" fill="none" stroke="#1B1917" stroke-width="2"/>
+    <path d="M45,-140 Q60,-115 45,-90" fill="none" stroke="#1B1917" stroke-width="2"/>
+    <path d="M0,-160 Q-25,-145 0,-155" fill="none" stroke="#1B1917" stroke-width="2"/>
+    
+    <circle cx="-42" cy="-115" r="3" fill="#E09F24"/>
+    <circle cx="42" cy="-115" r="3" fill="#E09F24"/>
+    <circle cx="0" cy="-150" r="3" fill="#E09F24"/>
+  </g>
+
+  <!-- Center Motif: Sacred Gond Bird (representing the Atom/Startup flight) -->
+  <g transform="translate(440, 115)">
+    <!-- Tail Feathers -->
+    <path d="M-60,30 L-100,60 L-70,20 L-100,0 L-60,10 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+    <g stroke="#1B1917" stroke-width="1.5">
+      <line x1="-70" y1="30" x2="-90" y2="45"/>
+      <line x1="-65" y1="20" x2="-85" y2="15"/>
+    </g>
+
+    <!-- Bird Body (Bold Silhouette) -->
+    <path d="M-60,20 C-40,-30 0,-40 50,-10 C70,0 80,20 60,40 C30,50 -20,60 -60,20 Z" fill="#1B1917" stroke="#1B1917" stroke-width="2"/>
+
+    <!-- Interior Surface Patterns on Body (White/Khadi & Ochre markings) -->
+    <path d="M-30,10 Q10,-10 40,10" fill="none" stroke="#EFE7D6" stroke-width="2.5"/>
+    <path d="M-20,25 Q10,5 30,25" fill="none" stroke="#E09F24" stroke-width="2"/>
+    <path d="M-10,40 Q10,20 20,35" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+    
+    <!-- Gond Dots within Body -->
+    <circle cx="-15" cy="18" r="3" fill="#EFE7D6"/>
+    <circle cx="5" cy="8" r="3" fill="#C84B31"/>
+    <circle cx="25" cy="18" r="3" fill="#EFE7D6"/>
+
+    <!-- Wing (Upraised, patterned) -->
+    <path d="M-20,0 C-10,-60 30,-70 50,-30 C30,-40 0,-30 -10,0 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+    <!-- Wing Inner Rhythms -->
+    <path d="M5,-35 Q20,-45 35,-25" fill="none" stroke="#EFE7D6" stroke-width="1.5"/>
+    <path d="M0,-25 Q15,-35 25,-15" fill="none" stroke="#E09F24" stroke-width="1.5"/>
+    <circle cx="18" cy="-28" r="2" fill="#EFE7D6"/>
+    <circle cx="10" cy="-18" r="2" fill="#EFE7D6"/>
+
+    <!-- Head & Beak -->
+    <path d="M50,-10 C65,-20 80,-15 85,-5 C75,0 60,5 50,0 Z" fill="#E09F24" stroke="#1B1917" stroke-width="1.5"/>
+    <circle cx="68" cy="-8" r="2" fill="#1B1917"/> <!-- Eye -->
+
+    <!-- Feet/Claws perched -->
+    <path d="M10,48 L5,70 M25,46 L30,68" fill="none" stroke="#1B1917" stroke-width="2.5"/>
+  </g>
+
+  <!-- Right Motif: Gond Wildlife/Animal (representing Ubuntu System / Sturdiness) -->
+  <g transform="translate(730, 115)">
+    <!-- Deer/Ibex Silhouette -->
+    <path d="M-40,20 C-40,-10 -20,-40 -10,-70 L-5,-65 C-12,-40 -5,-20 10,-30 C25,-40 35,-60 40,-80 L48,-75 C40,-50 30,-30 45,-15 C55,-5 70,0 80,10 L75,25 C60,20 40,15 30,30 C20,50 10,80 5,95 L-5,90 C0,75 10,45 15,30 C5,30 -20,40 -40,20 Z" fill="#1B1917" stroke="#1B1917" stroke-width="1.5"/>
+
+    <!-- Interior Surface Patterns (Parallel dashes & waves matching Gond grammar) -->
+    <g fill="none">
+      <path d="M-20,10 Q-5,0 10,15" stroke="#EFE7D6" stroke-width="2"/>
+      <path d="M-15,25 Q0,15 15,30" stroke="#E09F24" stroke-width="2"/>
+      <path d="M-5,40 Q5,30 20,45" stroke="#C84B31" stroke-width="2"/>
+    </g>
+
+    <!-- Rhythmic Tribal Dots on Animal Body -->
+    <circle cx="-15" cy="-5" r="2.5" fill="#EFE7D6"/>
+    <circle cx="-5" cy="5" r="2.5" fill="#E09F24"/>
+    <circle cx="5" cy="20" r="2.5" fill="#EFE7D6"/>
+    <circle cx="20" cy="10" r="2.5" fill="#C84B31"/>
+    <circle cx="35" cy="0" r="2.5" fill="#EFE7D6"/>
+
+    <!-- Antlers (Branching nature motifs) -->
+    <path d="M-10,-70 C-20,-90 -40,-95 -55,-100 M-10,-70 C-15,-95 0,-105 10,-110 M-5,-65 C0,-85 15,-90 25,-100" fill="none" stroke="#2D6A4F" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="-55" cy="-100" r="2.5" fill="#C84B31"/>
+    <circle cx="10" cy="-110" r="2.5" fill="#C84B31"/>
+    <circle cx="25" cy="-100" r="2.5" fill="#C84B31"/>
+  </g>
+
+  <!-- Ground Line / Ecosystem Baseline -->
+  <path d="M20,200 L860,200" fill="none" stroke="#1B1917" stroke-width="3"/>
+  <path d="M20,206 L860,206" fill="none" stroke="#1B1917" stroke-width="1"/>
+  
+  <!-- Ground Fill Elements: Grass & Earth Pods (Gond style) -->
+  <g fill="#2D6A4F" stroke="#1B1917" stroke-width="1.5">
+    <path d="M80,200 L85,175 L90,200 Z"/>
+    <path d="M250,200 L255,170 L260,200 Z"/>
+    <path d="M600,200 L605,178 L610,200 Z"/>
+    <path d="M800,200 L805,172 L810,200 Z"/>
+  </g>
+  <g fill="#C84B31" stroke="#1B1917" stroke-width="1.5">
+    <path d="M200,200 Q205,180 210,200 Z"/>
+    <path d="M520,200 Q525,175 530,200 Z"/>
+    <path d="M680,200 Q685,182 690,200 Z"/>
+  </g>
+  <g fill="#E09F24" stroke="#1B1917" stroke-width="1.5">
+    <circle cx="140" cy="195" r="4"/>
+    <circle cx="350" cy="195" r="4"/>
+    <circle cx="560" cy="195" r="4"/>
+    <circle cx="750" cy="195" r="4"/>
+  </g>
+
+  <!-- Floating Gond Seed/Spore Accents (representing digital distribution/code units) -->
+  <g fill="#C84B31">
+    <circle cx="280" cy="80" r="3"/>
+    <circle cx="270" cy="70" r="2"/>
+    <circle cx="295" cy="65" r="2.5"/>
+    
+    <circle cx="580" cy="70" r="3"/>
+    <circle cx="595" cy="85" r="2"/>
+    <circle cx="570" cy="90" r="2.5"/>
+  </g>
+  <g fill="#E09F24">
+    <circle cx="310" cy="50" r="3.5"/>
+    <circle cx="560" cy="55" r="3"/>
+  </g>
+</svg>

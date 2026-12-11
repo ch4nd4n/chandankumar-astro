@@ -1,4 +1,5 @@
 ---
+cover: /covers/12-06-focus-stacking-nikon-d5000.svg
 title: "Focus stacking on Nikon D5000"
 date: 2021-12-06
 tags:

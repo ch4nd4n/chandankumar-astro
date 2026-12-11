@@ -1,0 +1,130 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Reusable Gond patterns -->
+    <pattern id="dot-fill" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="2" fill="#E09F24"/>
+    </pattern>
+    <pattern id="dash-fill" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#C84B31" stroke-width="2.5"/>
+    </pattern>
+    <pattern id="wave-fill" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 8 Q4 2, 8 8 T16 8" fill="none" stroke="#2D6A4F" stroke-width="2"/>
+    </pattern>
+  </defs>
+
+  <!-- Background: Unbleached khadi paper -->
+  <rect width="880" height="230" fill="#EFE7D6"/>
+
+  <!-- Crispy Double-Line Border -->
+  <rect x="8" y="8" width="864" height="214" fill="none" stroke="#1B1917" stroke-width="3"/>
+  <rect x="14" y="14" width="852" height="202" fill="none" stroke="#1B1917" stroke-width="1"/>
+
+  <!-- Left Motif: Sacred Tree of Code (Jekyll roots growing into Gatsby branches) -->
+  <g transform="translate(110, 15)">
+    <!-- Roots / Ground -->
+    <path d="M-60 190 L60 190 L40 200 L-40 200 Z" fill="#1B1917"/>
+    <line x1="-30" y1="195" x2="30" y2="195" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="-20" y1="190" x2="-20" y2="200" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="0" y1="190" x2="0" y2="200" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="20" y1="190" x2="20" y2="200" stroke="#EFE7D6" stroke-width="2"/>
+
+    <!-- Main Tree Trunk & Branches (Solid Silhouettes with Pattern Fills) -->
+    <path d="M-15 190 C-15 120, -25 90, -45 60 C-55 45, -75 35, -90 30 C-75 40, -60 55, -50 75 C-30 110, -10 140, -5 190 Z" fill="#C84B31"/>
+    <path d="M15 190 C15 120, 25 90, 45 60 C55 45, 75 35, 90 30 C75 40, 60 55, 50 75 C30 110, 10 140, 5 190 Z" fill="#2D6A4F"/>
+    <path d="M-8 190 C-5 130, -5 90, 0 40 C5 90, 5 130, 8 190 Z" fill="#1B1917"/>
+
+    <!-- Foliage / Canopy Orbs (Gond Motif: Filled Circles & Leaf shapes) -->
+    <circle cx="0" cy="25" r="22" fill="#E09F24" stroke="#1B1917" stroke-width="3"/>
+    <circle cx="0" cy="25" r="16" fill="url(#dot-fill)"/>
+    
+    <circle cx="-55" cy="35" r="20" fill="#2D6A4F" stroke="#1B1917" stroke-width="3"/>
+    <circle cx="-55" cy="35" r="14" fill="url(#wave-fill)"/>
+
+    <circle cx="55" cy="35" r="20" fill="#C84B31" stroke="#1B1917" stroke-width="3"/>
+    <circle cx="55" cy="35" r="14" fill="url(#dash-fill)"/>
+
+    <circle cx="-95" cy="45" r="15" fill="#E09F24" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="95" cy="45" r="15" fill="#E09F24" stroke="#1B1917" stroke-width="2"/>
+
+    <!-- Tribal Hatching & Accents on Trunk -->
+    <line x1="-3" y1="170" x2="3" y2="165" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="-4" y1="150" x2="4" y2="145" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="-5" y1="130" x2="5" y2="125" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="-4" y1="110" x2="4" y2="105" stroke="#EFE7D6" stroke-width="2"/>
+  </g>
+
+  <!-- Central Motif: The Sacred Switch Bird (Gond mythical bird representing transition/flight) -->
+  <g transform="translate(440, 115)">
+    <!-- Tail Feathers (Parallel Dashes & Waves) -->
+    <path d="M-130 10 C-110 30, -80 40, -60 20 C-80 5, -100 -10, -130 10 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="3"/>
+    <path d="M-120 25 C-100 45, -70 55, -50 35 Z" fill="url(#dash-fill)"/>
+
+    <!-- Main Body Silhouette -->
+    <path d="M-70 10 C-50 -40, 0 -60, 50 -30 C80 -10, 90 20, 70 50 C40 80, -20 80, -50 40 C-65 25, -75 15, -70 10 Z" fill="#1B1917"/>
+
+    <!-- Interior Surface Textures (Gond Patterns) -->
+    <path d="M-40 0 C-20 -30, 20 -40, 40 -20 C55 -5, 55 15, 40 30 C25 45, -10 45, -30 20 Z" fill="#EFE7D6" stroke="#1B1917" stroke-width="2"/>
+    <path d="M-30 -5 C-15 -25, 15 -30, 30 -15 C40 -2, 40 12, 30 20 C15 30, -10 30, -20 15 Z" fill="url(#dot-fill)"/>
+
+    <!-- Wing (Layered motif) -->
+    <path d="M-10 -25 C20 -55, 60 -35, 40 10 C20 40, -10 20, -10 -25 Z" fill="#C84B31" stroke="#1B1917" stroke-width="3"/>
+    <path d="M0 -15 C20 -35, 45 -25, 30 -2 C15 20, -2 10, 0 -15 Z" fill="url(#wave-fill)"/>
+
+    <!-- Head and Beak -->
+    <path d="M50 -30 C65 -45, 80 -45, 90 -30 C85 -15, 70 -10, 50 -20 Z" fill="#1B1917"/>
+    <polygon points="90,-30 110,-22 88,-15" fill="#E09F24" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="75" cy="-28" r="3" fill="#EFE7D6"/>
+
+    <!-- Crest / Crown Feathers -->
+    <path d="M60 -45 L70 -70 L75 -42 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+    <path d="M70 -47 L85 -65 L82 -38 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+
+    <!-- Legs / Perch Base -->
+    <line x1="-10" y1="75" x2="-20" y2="95" stroke="#1B1917" stroke-width="4"/>
+    <line x1="10" y1="75" x2="20" y2="95" stroke="#1B1917" stroke-width="4"/>
+    <line x1="-30" y1="95" x2="0" y2="95" stroke="#1B1917" stroke-width="4"/>
+    <line x1="0" y1="95" x2="30" y2="95" stroke="#1B1917" stroke-width="4"/>
+  </g>
+
+  <!-- Right Motif: Sacred Stacking Deer/Antelope (Gond fauna symbol representing swift movement/speed) -->
+  <g transform="translate(770, 15)">
+    <!-- Ground Line -->
+    <line x1="-60" y1="190" x2="60" y2="190" stroke="#1B1917" stroke-width="4"/>
+
+    <!-- Body Silhouette -->
+    <path d="M-40 180 C-40 140, -50 110, -30 90 C-10 70, 20 80, 30 110 C40 140, 40 160, 45 190 L25 190 C20 160, 25 140, 10 120 C-5 100, -20 110, -20 140 L-20 190 Z" fill="#2D6A4F"/>
+    
+    <!-- Torso (Filled with Turmeric Ochre & Dots) -->
+    <path d="M-35 110 C-35 85, 15 80, 25 105 C35 130, -15 140, -35 110 Z" fill="#E09F24" stroke="#1B1917" stroke-width="3"/>
+    <path d="M-25 110 C-25 95, 5 90, 15 105 C25 120, -5 125, -25 110 Z" fill="url(#dot-fill)"/>
+
+    <!-- Neck and Head -->
+    <path d="M-30 95 C-40 60, -50 40, -65 25 C-55 20, -40 30, -30 55 C-20 70, -10 85, -15 95 Z" fill="#C84B31" stroke="#1B1917" stroke-width="3"/>
+    
+    <!-- Antlers (Rhythmic branching lines) -->
+    <path d="M-60 30 C-70 10, -85 -5, -100 -10 C-85 5, -80 15, -75 20 C-80 -5, -95 -20, -110 -25 C-95 -5, -85 10, -65 25 Z" fill="#1B1917"/>
+
+    <!-- Legs (Solid with parallel dashes) -->
+    <path d="M-25 130 L-45 190 L-35 190 L-15 145 Z" fill="#1B1917"/>
+    <path d="M15 120 L35 190 L25 190 L5 130 Z" fill="#1B1917"/>
+  </g>
+
+  <!-- Connecting Tribal Border Elements (Ground & Sky Accents) -->
+  <g fill="#1B1917">
+    <!-- Bottom Gond border chevrons -->
+    <polygon points="220,208 230,218 240,208"/>
+    <polygon points="240,208 250,218 260,208"/>
+    <polygon points="260,208 270,218 280,208"/>
+    <polygon points="600,208 610,218 620,208"/>
+    <polygon points="620,208 630,218 640,208"/>
+    <polygon points="640,208 650,218 660,208"/>
+
+    <!-- Top Floating Gond Seeds / Stars -->
+    <circle cx="300" cy="30" r="4" fill="#C84B31"/>
+    <circle cx="320" cy="25" r="3" fill="#2D6A4F"/>
+    <circle cx="340" cy="35" r="5" fill="#E09F24"/>
+    <circle cx="540" cy="35" r="4" fill="#E09F24"/>
+    <circle cx="560" cy="25" r="5" fill="#C84B31"/>
+    <circle cx="580" cy="30" r="3" fill="#2D6A4F"/>
+  </g>
+</svg>

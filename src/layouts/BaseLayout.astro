@@ -39,6 +39,7 @@ const siteTitle = title === 'Chandan Kumar'
   <link rel="canonical" href={canonical} />
   <link rel="icon" href="/favicon.svg" />
   {noindex && <meta name="robots" content="noindex, nofollow" />}
+  <slot name="head" />
 
   <!-- Open Graph -->
   <meta property="og:title"       content={siteTitle} />

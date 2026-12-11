@@ -1,4 +1,5 @@
 ---
+cover: /covers/01-14-remix-fly-deployment.svg
 title: "Remix: Fly.io deployment"
 date: 2022-01-14
 tags:

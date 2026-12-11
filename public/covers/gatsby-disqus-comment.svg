@@ -1,0 +1,157 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gond Pattern Definitions -->
+    <pattern id="dot-grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="2" fill="#1B1917"/>
+    </pattern>
+    <pattern id="dash-wave" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="10" x2="20" y2="10" stroke="#EFE7D6" stroke-width="3"/>
+    </pattern>
+    <pattern id="turmeric-dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.5" fill="#EFE7D6"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="880" height="230" fill="#EFE7D6"/>
+
+  <!-- Outer Double Border -->
+  <rect x="8" y="8" width="864" height="214" fill="none" stroke="#1B1917" stroke-width="3"/>
+  <rect x="14" y="14" width="852" height="202" fill="none" stroke="#1B1917" stroke-width="1"/>
+
+  <!-- Left Motif: The Sacred Tree of Knowledge (Gatsby Source/Tree) -->
+  <g id="gond-tree" stroke="#1B1917" stroke-width="2.5">
+    <!-- Roots / Base -->
+    <path d="M 120,214 Q 120,180 100,165 M 120,214 Q 140,180 160,165 M 120,214 L 120,165" fill="none"/>
+    
+    <!-- Trunk filled with turmeric ochre and dashes -->
+    <path d="M 105,165 Q 120,130 110,90 L 130,90 Q 120,130 135,165 Z" fill="#E09F24"/>
+    <path d="M 112,150 L 128,150 M 110,130 L 130,130 M 112,110 L 128,110" stroke="#1B1917" stroke-width="2"/>
+
+    <!-- Foliage Canopies (Concentric Gond Leaf/Cloud Shapes) -->
+    <!-- Outer Canopy: Forest Green -->
+    <path d="M 120,40 Q 170,40 190,80 Q 210,120 160,130 Q 120,140 80,130 Q 30,120 50,80 Q 70,40 120,40 Z" fill="#2D6A4F"/>
+    
+    <!-- Inner Canopy: Terracotta Layer -->
+    <path d="M 120,55 Q 155,55 170,85 Q 185,115 150,120 Q 120,125 90,120 Q 55,115 70,85 Q 85,55 120,55 Z" fill="#C84B31"/>
+
+    <!-- Core Tribal Patterns Inside Canopy -->
+    <circle cx="120" cy="88" r="18" fill="#E09F24"/>
+    <circle cx="120" cy="88" r="8" fill="#1B1917"/>
+    <circle cx="90" cy="90" r="6" fill="#EFE7D6"/>
+    <circle cx="150" cy="90" r="6" fill="#EFE7D6"/>
+    <circle cx="120" cy="65" r="6" fill="#EFE7D6"/>
+    <circle cx="120" cy="110" r="6" fill="#EFE7D6"/>
+
+    <!-- Radiating dashes from tree -->
+    <line x1="60" y1="70" x2="45" y2="60" stroke="#1B1917" stroke-width="2"/>
+    <line x1="180" y1="70" x2="195" y2="60" stroke="#1B1917" stroke-width="2"/>
+    <line x1="50" y1="105" x2="35" y2="105" stroke="#1B1917" stroke-width="2"/>
+    <line x1="190" y1="105" x2="205" y2="105" stroke="#1B1917" stroke-width="2"/>
+  </g>
+
+  <!-- Central Motif: The Talking Bird (Symbolizing Comments / Communication) -->
+  <g id="gond-bird" stroke="#1B1917" stroke-width="2.5">
+    <!-- Tail Feathers extending left towards the tree -->
+    <path d="M 330,110 L 260,80 L 290,110 L 260,140 L 330,120 Z" fill="#C84B31"/>
+    <line x1="280" y1="95" x2="310" y2="110" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="280" y1="125" x2="310" y2="115" stroke="#EFE7D6" stroke-width="2"/>
+
+    <!-- Bird Body (Bold dark silhouette filled with intricate Gond patterns) -->
+    <ellipse cx="380" cy="115" rx="55" ry="40" fill="#1B1917"/>
+    
+    <!-- Pattern on Body -->
+    <ellipse cx="380" cy="115" rx="38" ry="26" fill="#EFE7D6"/>
+    <ellipse cx="380" cy="115" rx="24" ry="16" fill="#2D6A4F"/>
+    <circle cx="380" cy="115" r="8" fill="#E09F24"/>
+    <circle cx="380" cy="115" r="3" fill="#1B1917"/>
+
+    <!-- Bird Neck and Head -->
+    <path d="M 420,95 Q 440,70 460,75 Q 470,80 455,100 Z" fill="#1B1917"/>
+    <!-- Head Circle -->
+    <circle cx="455" cy="85" r="18" fill="#1B1917"/>
+    <circle cx="455" cy="85" r="10" fill="#E09F24"/>
+    <circle cx="459" cy="83" r="3" fill="#EFE7D6"/>
+    <circle cx="459" cy="83" r="1" fill="#1B1917"/>
+
+    <!-- Beak (Open, speaking/commenting) -->
+    <polygon points="470,78 495,83 470,88" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+
+    <!-- Wing (Large leaf-shaped overlay on body) -->
+    <path d="M 350,90 Q 380,50 410,90 Q 400,140 350,90 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+    <!-- Wing Inner Detail -->
+    <path d="M 365,85 Q 380,65 395,85 Q 390,115 365,85 Z" fill="#E09F24"/>
+    <line x1="380" y1="70" x2="380" y2="105" stroke="#1B1917" stroke-width="2"/>
+
+    <!-- Legs -->
+    <line x1="370" y1="155" x2="360" y2="195" stroke="#1B1917" stroke-width="3"/>
+    <line x1="390" y1="155" x2="400" y2="195" stroke="#1B1917" stroke-width="3"/>
+    <!-- Feet Claws -->
+    <polyline points="350,195 360,195 370,195" fill="none" stroke="#1B1917" stroke-width="3"/>
+    <polyline points="390,195 400,195 410,195" fill="none" stroke="#1B1917" stroke-width="3"/>
+  </g>
+
+  <!-- Right Motif: The Dialogue / Comment Pods (Abstracted Gond Seed Pods / Bubbles) -->
+  <g id="gond-pods" stroke="#1B1917" stroke-width="2.5">
+    <!-- Connecting flow line from bird's beak -->
+    <path d="M 495,83 Q 540,80 560,110 T 630,110" fill="none" stroke="#1B1917" stroke-width="2" stroke-dasharray="6,6"/>
+
+    <!-- Pod 1 (Large Comment Node) -->
+    <path d="M 640,110 Q 640,60 700,60 Q 760,60 760,110 Q 760,160 700,160 Q 640,160 640,110 Z" fill="#C84B31"/>
+    <!-- Inner Gond Pattern for Pod 1 -->
+    <path d="M 660,110 Q 660,80 700,80 Q 740,80 740,110 Q 740,140 700,140 Q 660,140 660,110 Z" fill="#EFE7D6"/>
+    <circle cx="700" cy="110" r="16" fill="#2D6A4F"/>
+    <circle cx="700" cy="110" r="8" fill="#E09F24"/>
+    <circle cx="700" cy="110" r="3" fill="#1B1917"/>
+
+    <!-- Pod 2 (Nested smaller comment node) -->
+    <path d="M 770,135 Q 770,105 805,105 Q 840,105 840,135 Q 840,165 805,165 Q 770,165 770,135 Z" fill="#E09F24"/>
+    <circle cx="805" cy="135" r="10" fill="#EFE7D6"/>
+    <circle cx="805" cy="135" r="4" fill="#1B1917"/>
+
+    <!-- Radiating tribal energy lines around the comment pods -->
+    <line x1="700" y1="35" x2="700" y2="45" stroke="#1B1917" stroke-width="2"/>
+    <line x1="775" y1="75" x2="765" y2="85" stroke="#1B1917" stroke-width="2"/>
+    <line x1="840" y1="90" x2="855" y2="80" stroke="#1B1917" stroke-width="2"/>
+    <line x1="855" y1="140" x2="870" y2="145" stroke="#1B1917" stroke-width="2"/>
+  </g>
+
+  <!-- Ground Line (Traditional Gond baseline) -->
+  <line x1="20" y1="205" x2="860" y2="205" stroke="#1B1917" stroke-width="3"/>
+  <line x1="20" y1="210" x2="860" y2="210" stroke="#1B1917" stroke-width="1"/>
+
+  <!-- Repeated Gond Ground Dash Pattern -->
+  <g fill="#2D6A4F">
+    <rect x="50" y="193" width="8" height="8"/>
+    <rect x="70" y="193" width="8" height="8"/>
+    <rect x="90" y="193" width="8" height="8"/>
+    <rect x="180" y="193" width="8" height="8"/>
+    <rect x="200" y="193" width="8" height="8"/>
+    <rect x="290" y="193" width="8" height="8"/>
+    <rect x="310" y="193" width="8" height="8"/>
+    <rect x="330" y="193" width="8" height="8"/>
+    <rect x="420" y="193" width="8" height="8"/>
+    <rect x="440" y="193" width="8" height="8"/>
+    <rect x="530" y="193" width="8" height="8"/>
+    <rect x="550" y="193" width="8" height="8"/>
+    <rect x="570" y="193" width="8" height="8"/>
+    <rect x="660" y="193" width="8" height="8"/>
+    <rect x="680" y="193" width="8" height="8"/>
+    <rect x="770" y="193" width="8" height="8"/>
+    <rect x="790" y="193" width="8" height="8"/>
+    <rect x="810" y="193" width="8" height="8"/>
+  </g>
+
+  <!-- Top Border Accents (Tribal V-shapes) -->
+  <g fill="#C84B31">
+    <polygon points="40,25 50,35 60,25" />
+    <polygon points="140,25 150,35 160,25" />
+    <polygon points="240,25 250,35 260,25" />
+    <polygon points="340,25 350,35 360,25" />
+    <polygon points="440,25 450,35 460,25" />
+    <polygon points="540,25 550,35 560,25" />
+    <polygon points="640,25 650,35 660,25" />
+    <polygon points="740,25 750,35 760,25" />
+    <polygon points="820,25 830,35 840,25" />
+  </g>
+</svg>

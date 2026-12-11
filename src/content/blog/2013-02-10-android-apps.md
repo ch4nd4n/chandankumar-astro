@@ -1,4 +1,5 @@
 ---
+cover: /covers/2013-02-10-android-apps.svg
 title: "Android Apps"
 date: 2013-02-10
 tags: 

@@ -1,0 +1,156 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="880" height="230" fill="#EFE7D6" />
+
+  <!-- Crisp Double-Line Border -->
+  <rect x="10" y="10" width="860" height="210" fill="none" stroke="#1B1917" stroke-width="3" />
+  <rect x="16" y="16" width="848" height="198" fill="none" stroke="#1B1917" stroke-width="1" />
+
+  <!-- Gond Art Motif: Left Sacred Tree (representing KOPS/Infrastructure roots) -->
+  <g fill="#2D6A4F" stroke="#1B1917" stroke-width="2">
+    <!-- Tree Trunk & Roots -->
+    <path d="M 100 200 C 100 170 90 140 95 110 C 95 90 105 80 100 60 C 105 80 115 90 115 110 C 120 140 110 170 110 200 Z" />
+    <path d="M 97 180 C 70 190 50 200 40 210 C 60 210 80 200 97 180 Z" />
+    <path d="M 113 180 C 140 190 160 200 170 210 C 150 210 130 200 113 180 Z" />
+    
+    <!-- Tree Canopy (Cluster Nodes representation) -->
+    <circle cx="100" cy="55" r="35" />
+    <circle cx="65" cy="75" r="25" />
+    <circle cx="135" cy="75" r="25" />
+    <circle cx="100" cy="25" r="20" />
+  </g>
+
+  <!-- Gond Art Motif: Right Majestic Tribal Bull/Cluster Animal (representing robust automated system) -->
+  <g fill="#1B1917" stroke="#1B1917" stroke-width="2">
+    <!-- Horns -->
+    <path d="M 720 70 C 700 40 660 30 630 40 C 650 60 690 70 715 80 Z" />
+    <path d="M 760 75 C 780 45 820 40 845 55 C 820 70 780 75 755 85 Z" />
+    <!-- Head & Body Silhouette -->
+    <path d="M 710 75 C 705 95 725 110 740 115 C 765 110 770 95 765 75 C 780 80 840 90 850 130 C 860 170 830 200 780 200 C 730 200 680 190 670 150 C 660 110 695 80 710 75 Z" />
+    <!-- Legs -->
+    <path d="M 690 190 C 685 205 680 215 675 220 C 685 220 695 210 700 195 Z" />
+    <path d="M 725 195 C 725 210 720 220 720 220 C 730 220 735 210 735 195 Z" />
+    <path d="M 795 195 C 795 210 790 220 790 220 C 800 220 805 210 805 195 Z" />
+    <path d="M 830 190 C 835 205 840 215 845 220 C 835 220 825 210 820 195 Z" />
+  </g>
+
+  <!-- Interior Surfaces: Rhythmic Dots, Parallel Dashes, Wave Lines (Natural Pigments) -->
+  
+  <!-- Left Tree Details: Turmeric Ochre and Terracotta fills/patterns -->
+  <g fill="#E09F24">
+    <circle cx="100" cy="55" r="20" />
+    <circle cx="65" cy="75" r="14" />
+    <circle cx="135" cy="75" r="14" />
+    <circle cx="100" cy="25" r="10" />
+  </g>
+  <g stroke="#C84B31" stroke-width="2" fill="none">
+    <!-- Wave lines inside tree canopy -->
+    <path d="M 85 50 Q 100 40 115 50 T 145 50" />
+    <path d="M 85 60 Q 100 50 115 60 T 145 60" />
+    <path d="M 50 75 Q 65 65 80 75" />
+    <path d="M 120 75 Q 135 65 150 75" />
+    <path d="M 90 25 Q 100 15 110 25" />
+  </g>
+  <!-- Tree trunk dots -->
+  <g fill="#EFE7D6">
+    <circle cx="101" cy="95" r="3" />
+    <circle cx="107" cy="120" r="3" />
+    <circle cx="103" cy="145" r="3" />
+    <circle cx="108" cy="170" r="3" />
+  </g>
+
+  <!-- Right Animal Details (Bull): Terracotta and Turmeric Ochre tribal markings -->
+  <g fill="#C84B31">
+    <circle cx="750" cy="115" r="12" />
+    <circle cx="730" cy="135" r="8" />
+    <circle cx="770" cy="135" r="8" />
+    <circle cx="750" cy="155" r="10" />
+    <circle cx="710" cy="165" r="8" />
+    <circle cx="800" cy="150" r="10" />
+    <circle cx="825" cy="130" r="8" />
+    <circle cx="780" cy="180" r="7" />
+    <circle cx="720" cy="180" r="7" />
+  </g>
+  
+  <g fill="#E09F24">
+    <circle cx="750" cy="115" r="5" />
+    <circle cx="750" cy="155" r="4" />
+    <circle cx="690" cy="130" r="6" />
+    <circle cx="810" cy="170" r="7" />
+  </g>
+
+  <!-- Parallel dashes and wave lines inside animal body -->
+  <g stroke="#EFE7D6" stroke-width="2" stroke-linecap="round">
+    <line x1="735" y1="90" x2="765" y2="90" />
+    <line x1="730" y1="96" x2="770" y2="96" />
+    
+    <line x1="680" y1="140" x2="695" y2="140" />
+    <line x1="675" y1="146" x2="700" y2="146" />
+    
+    <line x1="810" y1="110" x2="835" y2="110" />
+    <line x1="805" y1="116" x2="840" y2="116" />
+
+    <line x1="740" y1="175" x2="760" y2="175" />
+    <line x1="735" y1="181" x2="765" y2="181" />
+  </g>
+
+  <g stroke="#E09F24" stroke-width="2" fill="none">
+    <path d="M 720 135 Q 750 120 780 135" />
+    <path d="M 700 155 Q 735 140 770 155" />
+    <path d="M 750 135 Q 775 125 800 135" />
+  </g>
+
+  <!-- Central Connecting Elements (Floating tribal pods/seeds representing distributed nodes) -->
+  <g fill="#C84B31" stroke="#1B1917" stroke-width="2">
+    <ellipse cx="330" cy="80" rx="25" ry="15" />
+    <ellipse cx="440" cy="140" rx="30" ry="18" />
+    <ellipse cx="550" cy="90" rx="25" ry="15" />
+  </g>
+
+  <!-- Interior patterns of central pods -->
+  <g fill="#E09F24">
+    <circle cx="330" cy="80" r="8" />
+    <circle cx="440" cy="140" r="10" />
+    <circle cx="550" cy="90" r="8" />
+  </g>
+  <g stroke="#1B1917" stroke-width="2">
+    <line x1="315" y1="80" x2="345" y2="80" />
+    <line x1="420" y1="140" x2="460" y2="140" />
+    <line x1="535" y1="90" x2="565" y2="90" />
+  </g>
+
+  <!-- Connecting roots / data pathways (Gond style rhythmic lines with leaf/pod nodes) -->
+  <g fill="none" stroke="#2D6A4F" stroke-width="3">
+    <path d="M 135 50 C 200 20, 270 100, 330 80" />
+    <path d="M 330 80 C 370 70, 400 180, 440 140" />
+    <path d="M 440 140 C 480 100, 510 50, 550 90" />
+    <path d="M 550 90 C 590 130, 630 110, 670 110" />
+  </g>
+
+  <!-- Additional decorative tribal flora/fauna filler dots (Unbleached Khadi & Earth pigments) -->
+  <g fill="#C84B31">
+    <circle cx="230" cy="50" r="5" />
+    <circle cx="270" cy="120" r="4" />
+    <circle cx="380" cy="80" r="6" />
+    <circle cx="390" cy="170" r="5" />
+    <circle cx="490" cy="70" r="4" />
+    <circle cx="510" cy="160" r="6" />
+    <circle cx="610" cy="70" r="5" />
+  </g>
+  <g fill="#E09F24">
+    <circle cx="210" cy="80" r="4" />
+    <circle cx="250" cy="30" r="5" />
+    <circle cx="350" cy="150" r="4" />
+    <circle cx="470" cy="180" r="5" />
+    <circle cx="580" cy="140" r="4" />
+    <circle cx="630" cy="170" r="5" />
+  </g>
+  <g fill="#2D6A4F">
+    <circle cx="190" cy="110" r="5" />
+    <circle cx="300" cy="60" r="4" />
+    <circle cx="410" cy="100" r="5" />
+    <circle cx="530" cy="120" r="4" />
+    <circle cx="600" cy="50" r="5" />
+  </g>
+
+</svg>

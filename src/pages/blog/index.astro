@@ -1,67 +1,97 @@
 ---
 /**
- * blog/index.astro — full post archive.
- * Swiss section header + all posts as PostRows.
+ * blog/index.astro — full post archive, Pardhan Gond design.
+ * All posts as double-bordered cards. ?tag=… filters on the client.
  */
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PostList from '../../components/PostList.astro';
+import GondPostCard from '../../components/GondPostCard.astro';
+import { toPostCards } from '../../lib/posts';
+import '../../styles/gond.css';
 
 const allPosts = await getCollection('blog', ({ data }) => !data.draft);
-const sorted   = allPosts.sort((a, b) =>
+const sorted = allPosts.sort((a, b) =>
   new Date(b.data.date).getTime() - new Date(a.data.date).getTime()
 );
+const cards = toPostCards(sorted);
 ---
 
 <BaseLayout title="Blog" description="All writing by Chandan Kumar.">
-  <header class="archive-header">
-    <div class="archive-meta">
-      <div class="archive-num">Archive</div>
-      <div class="archive-count">{sorted.length} entries</div>
-    </div>
-    <h1 class="archive-title">Writing</h1>
-  </header>
+  <Fragment slot="head">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Inconsolata:wght@500;700&family=Work+Sans:ital,wght@0,400;0,500;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </Fragment>
 
-  <PostList posts={sorted} />
+  <main class="gond gond-archive">
+    <div class="section-head">
+      <h1>All Posts</h1>
+      <span class="count" id="post-count">{sorted.length} {sorted.length === 1 ? 'entry' : 'entries'}</span>
+    </div>
+
+    <div class="filter-banner" id="filter-banner" hidden>
+      <span>Filtered by tag: <strong id="filter-tag"></strong> (<span id="filter-count"></span>)</span>
+      <a href="/blog" class="clear-filter">Clear filter ×</a>
+    </div>
+
+    <div class="post-list" id="post-list">
+      {cards.map(card => <GondPostCard card={card} />)}
+    </div>
+  </main>
+
+  <script>
+    // Client-side tag filter driven by ?tag=…
+    const params = new URLSearchParams(window.location.search);
+    const tag = params.get('tag');
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('#post-list .post-card'));
+
+    if (tag) {
+      let visible = 0;
+      cards.forEach(card => {
+        const tags = (card.dataset.tags ?? '').split('|');
+        const match = tags.includes(tag);
+        card.hidden = !match;
+        if (match) visible++;
+      });
+      const banner = document.getElementById('filter-banner');
+      if (banner) banner.hidden = false;
+      const tagEl = document.getElementById('filter-tag');
+      if (tagEl) tagEl.textContent = `#${tag}`;
+      const countEl = document.getElementById('filter-count');
+      if (countEl) countEl.textContent = String(visible);
+      const total = document.getElementById('post-count');
+      if (total) total.textContent = `${visible} of ${cards.length} entries`;
+    }
+  </script>
 </BaseLayout>
 
 <style>
-  .archive-header {
-    display: grid;
-    grid-template-columns: 160px 1fr;
-    gap: var(--space-8);
-    align-items: end;
-    padding: var(--space-16) 0 var(--space-6);
-  }
-
-  .archive-meta { padding-bottom: var(--space-2); }
-
-  .archive-num {
-    font-size: 13px;
+.gond-archive { padding: var(--space-8) 0 var(--space-12); }
+  .section-head h1 { font-size: 2.2rem; }
+  .count {
+    font-family: var(--font-mono);
     font-weight: 700;
-    color: var(--accent);
-    letter-spacing: 0.02em;
-  }
-  .archive-count {
-    margin-top: 6px;
-    font-size: 12px;
-    color: var(--text-muted);
-    letter-spacing: 0.08em;
+    font-size: 0.82rem;
     text-transform: uppercase;
-    font-weight: 500;
+    letter-spacing: 0.07em;
+    color: var(--g-muted);
   }
-
-  .archive-title {
-    font-size: clamp(56px, 9vw, 96px);
-    font-weight: 800;
-    letter-spacing: -0.04em;
-    line-height: 0.9;
-    color: var(--accent);
-    margin: 0;
+  .clear-filter {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    background: var(--g-canvas);
+    color: var(--g-text);
+    border: 1.5px solid var(--g-ink);
+    padding: 0.25rem 0.65rem;
+    text-decoration: none;
   }
-
-  @media (max-width: 640px) {
-    .archive-header { grid-template-columns: 1fr; }
-    .archive-meta   { display: none; }
-  }
+  .clear-filter:hover { background: var(--g-ink); color: var(--g-canvas); }
+  .post-list { display: flex; flex-direction: column; gap: 1.65rem; }
+  .post-card[hidden] { display: none; }
 </style>

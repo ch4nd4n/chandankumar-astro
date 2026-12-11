@@ -1,0 +1,135 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="880" height="230" fill="#EFE7D6"/>
+
+  <!-- Gond Double-Line Border -->
+  <rect x="8" y="8" width="864" height="214" fill="none" stroke="#1B1917" stroke-width="3"/>
+  <rect x="14" y="14" width="852" height="202" fill="none" stroke="#1B1917" stroke-width="1.5"/>
+
+  <!-- Border Corner Motifs -->
+  <circle cx="18" cy="18" r="3" fill="#C84B31"/>
+  <circle cx="862" cy="18" r="3" fill="#C84B31"/>
+  <circle cx="18" cy="212" r="3" fill="#C84B31"/>
+  <circle cx="862" cy="212" r="3" fill="#C84B31"/>
+
+  <!-- LEFT SIDE: Nature & Tree Motif (Representing Remix ecosystem/docs) -->
+  <g id="gond-tree">
+    <!-- Tree Trunk & Branches -->
+    <path d="M 120 210 Q 115 170 110 130 Q 105 100 90 75 Q 75 50 55 35" fill="none" stroke="#1B1917" stroke-width="6"/>
+    <path d="M 110 130 Q 130 110 160 95 Q 190 80 215 70" fill="none" stroke="#1B1917" stroke-width="5"/>
+    <path d="M 100 100 Q 80 85 65 60" fill="none" stroke="#1B1917" stroke-width="4"/>
+    
+    <!-- Tree Canopy Fill - Forest Green -->
+    <path d="M 40 45 Q 60 20 90 35 Q 120 15 150 40 Q 180 25 210 60 Q 240 85 210 115 Q 180 130 150 110 Q 120 125 90 105 Q 60 120 40 90 Q 20 65 40 45 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="3"/>
+    
+    <!-- Internal Gond Patterns in Canopy (Turmeric & Terracotta dots/dashes) -->
+    <path d="M 60 55 Q 90 40 120 55" fill="none" stroke="#E09F24" stroke-width="2.5" stroke-dasharray="4,4"/>
+    <path d="M 50 75 Q 90 60 130 75" fill="none" stroke="#EFE7D6" stroke-width="2.5" stroke-dasharray="3,3"/>
+    <path d="M 70 95 Q 110 80 150 95" fill="none" stroke="#C84B31" stroke-width="2.5" stroke-dasharray="5,3"/>
+    
+    <!-- Dots inside canopy -->
+    <circle cx="80" cy="50" r="3" fill="#EFE7D6"/>
+    <circle cx="110" cy="45" r="3" fill="#E09F24"/>
+    <circle cx="140" cy="55" r="3" fill="#EFE7D6"/>
+    <circle cx="70" cy="80" r="3" fill="#C84B31"/>
+    <circle cx="100" cy="70" r="3" fill="#EFE7D6"/>
+    <circle cx="130" cy="85" r="3" fill="#E09F24"/>
+    <circle cx="160" cy="70" r="3" fill="#EFE7D6"/>
+    <circle cx="190" cy="90" r="3" fill="#C84B31"/>
+  </g>
+
+  <!-- CENTER: React/Tailwind Inspired Geometric Sun/Flow Motif -->
+  <g id="central-sun">
+    <circle cx="440" cy="115" r="55" fill="#E09F24" stroke="#1B1917" stroke-width="3"/>
+    <circle cx="440" cy="115" r="40" fill="#EFE7D6" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="440" cy="115" r="25" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="440" cy="115" r="10" fill="#2D6A4F"/>
+    
+    <!-- Radiating dashes -->
+    <line x1="440" y1="45" x2="440" y2="30" stroke="#1B1917" stroke-width="3"/>
+    <line x1="440" y1="185" x2="440" y2="200" stroke="#1B1917" stroke-width="3"/>
+    <line x1="370" y1="115" x2="355" y2="115" stroke="#1B1917" stroke-width="3"/>
+    <line x1="510" y1="115" x2="525" y2="115" stroke="#1B1917" stroke-width="3"/>
+    <line x1="390" y1="65" x2="380" y2="55" stroke="#1B1917" stroke-width="3"/>
+    <line x1="490" y1="165" x2="500" y2="175" stroke="#1B1917" stroke-width="3"/>
+    <line x1="490" y1="65" x2="500" y2="55" stroke="#1B1917" stroke-width="3"/>
+    <line x1="390" y1="165" x2="380" y2="175" stroke="#1B1917" stroke-width="3"/>
+  </g>
+
+  <!-- RIGHT SIDE: Bold Dark Animal Silhouette (Deer/Stylized Tailwind Wind Beast) -->
+  <g id="gond-beast">
+    <!-- Body -->
+    <path d="M 660 140 Q 640 120 645 90 Q 660 70 690 75 Q 730 65 760 80 Q 790 90 810 115 Q 825 135 810 160 Q 795 185 760 180 Q 740 195 720 210 L 705 210 Q 715 190 725 170 Q 690 175 660 165 Z" fill="#1B1917" stroke="#1B1917" stroke-width="2"/>
+    
+    <!-- Legs -->
+    <path d="M 670 160 L 660 210" fill="none" stroke="#1B1917" stroke-width="6"/>
+    <path d="M 700 165 L 700 210" fill="none" stroke="#1B1917" stroke-width="6"/>
+    <path d="M 770 175 L 785 210" fill="none" stroke="#1B1917" stroke-width="6"/>
+    <path d="M 795 165 L 815 205" fill="none" stroke="#1B1917" stroke-width="6"/>
+
+    <!-- Neck & Head -->
+    <path d="M 645 90 Q 630 60 620 40 Q 635 45 645 60" fill="#1B1917" stroke="#1B1917" stroke-width="2"/>
+    <!-- Antlers -->
+    <path d="M 620 40 Q 610 20 595 15 M 620 40 Q 605 35 590 35 M 620 40 Q 615 25 605 25" fill="none" stroke="#1B1917" stroke-width="3"/>
+
+    <!-- Interior Gond Detailing on Beast Body (Terracotta & Turmeric Fill Patterns) -->
+    <!-- Wavy lines & dashes inside the black silhouette -->
+    <path d="M 670 100 Q 700 90 730 105" fill="none" stroke="#E09F24" stroke-width="3" stroke-dasharray="4,2"/>
+    <path d="M 680 120 Q 715 110 750 125" fill="none" stroke="#C84B31" stroke-width="3" stroke-dasharray="3,3"/>
+    <path d="M 690 140 Q 725 130 760 145" fill="none" stroke="#EFE7D6" stroke-width="2.5" stroke-dasharray="2,4"/>
+    
+    <!-- Internal dots on beast -->
+    <circle cx="680" cy="105" r="2.5" stroke="none" fill="#EFE7D6"/>
+    <circle cx="710" cy="100" r="2.5" stroke="none" fill="#C84B31"/>
+    <circle cx="740" cy="110" r="2.5" stroke="none" fill="#EFE7D6"/>
+    <circle cx="695" cy="130" r="2.5" stroke="none" fill="#E09F24"/>
+    <circle cx="725" cy="120" r="2.5" stroke="none" fill="#EFE7D6"/>
+    <circle cx="755" cy="135" r="2.5" stroke="none" fill="#C84B31"/>
+    <circle cx="780" cy="125" r="2.5" stroke="none" fill="#E09F24"/>
+    <circle cx="710" cy="150" r="2.5" stroke="none" fill="#EFE7D6"/>
+    <circle cx="740" cy="140" r="2.5" stroke="none" fill="#E09F24"/>
+    <circle cx="770" cy="155" r="2.5" stroke="none" fill="#EFE7D6"/>
+  </g>
+
+  <!-- Gond Ground Line & Vegetation details at bottom -->
+  <path d="M 20 210 L 860 210" fill="none" stroke="#1B1917" stroke-width="4"/>
+  <path d="M 20 215 L 860 215" fill="none" stroke="#1B1917" stroke-width="1.5"/>
+
+  <!-- Grass/Plant Accents along bottom -->
+  <g id="grass-accents" stroke="#1B1917" stroke-width="2">
+    <!-- Left side grass -->
+    <path d="M 230 210 L 235 185 L 240 210"/>
+    <path d="M 245 210 L 252 190 L 260 210" stroke="#C84B31"/>
+    <path d="M 265 210 L 270 195 L 275 210"/>
+    
+    <!-- Center-left grass -->
+    <path d="M 320 210 L 325 180 L 330 210" stroke="#2D6A4F"/>
+    <path d="M 335 210 L 342 190 L 350 210"/>
+
+    <!-- Center-right grass -->
+    <path d="M 540 210 L 547 185 L 555 210"/>
+    <path d="M 560 210 L 565 190 L 570 210" stroke="#C84B31"/>
+
+    <!-- Right side grass -->
+    <path d="M 625 210 L 630 185 L 635 210" stroke="#2D6A4F"/>
+    <path d="M 830 210 L 837 190 L 845 210"/>
+  </g>
+
+  <!-- Floating Gond Leaf/Seed Motifs (representing remix data flow) -->
+  <g id="floating-seeds">
+    <ellipse cx="285" cy="80" rx="12" ry="6" fill="#C84B31" stroke="#1B1917" stroke-width="2" transform="rotate(-25 285 80)"/>
+    <line x1="273" y1="80" x2="297" y2="80" stroke="#1B1917" stroke-width="1.5"/>
+
+    <ellipse cx="330" cy="50" rx="10" ry="5" fill="#2D6A4F" stroke="#1B1917" stroke-width="2" transform="rotate(15 330 50)"/>
+    <line x1="320" y1="50" x2="340" y2="50" stroke="#1B1917" stroke-width="1.5"/>
+
+    <ellipse cx="560" cy="60" rx="12" ry="6" fill="#E09F24" stroke="#1B1917" stroke-width="2" transform="rotate(35 560 60)"/>
+    <line x1="548" y1="60" x2="572" y2="60" stroke="#1B1917" stroke-width="1.5"/>
+
+    <ellipse cx="610" cy="110" rx="10" ry="5" fill="#C84B31" stroke="#1B1917" stroke-width="2" transform="rotate(-15 610 110)"/>
+    <line x1="600" y1="110" x2="620" y2="110" stroke="#1B1917" stroke-width="1.5"/>
+  </g>
+
+  <!-- Additional Decorative Border Accents (Tribal dashes) -->
+  <line x1="20" y1="25" x2="860" y2="25" stroke="#C84B31" stroke-width="2" stroke-dasharray="8,8"/>
+</svg>

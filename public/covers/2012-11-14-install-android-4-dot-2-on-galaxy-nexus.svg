@@ -1,0 +1,148 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="880" height="230" fill="#EFE7D6"/>
+
+  <!-- Border -->
+  <rect x="8" y="8" width="864" height="214" fill="none" stroke="#1B1917" stroke-width="3"/>
+  <rect x="14" y="14" width="852" height="202" fill="none" stroke="#1B1917" stroke-width="1"/>
+
+  <!-- Gond Nature Motifs - Left Tree (Symbolizing Growth/OTA) -->
+  <g fill="#2D6A4F">
+    <path d="M 60 220 L 75 120 L 90 220 Z"/>
+    <path d="M 75 140 C 45 130 30 90 50 70 C 70 80 80 110 75 140 Z" fill="#C84B31"/>
+    <path d="M 75 110 C 90 80 115 80 120 100 C 120 125 95 135 75 110 Z" fill="#E09F24"/>
+    <path d="M 75 80 C 75 50 50 40 40 60 C 35 80 60 85 75 80 Z" fill="#2D6A4F"/>
+    <circle cx="50" cy="70" r="3" fill="#EFE7D6"/>
+    <circle cx="105" cy="95" r="3" fill="#EFE7D6"/>
+    <circle cx="55" cy="55" r="2" fill="#EFE7D6"/>
+  </g>
+
+  <!-- Central Technical Subject: Bold Silhouette Animal (Elephant representing the 'Android/Heavy update' moving forward) filled with tribal patterns -->
+  <g stroke="#1B1917" stroke-width="2" fill="#1B1917">
+    <!-- Elephant Silhouette Base -->
+    <path d="M 330 160 C 320 150 310 130 315 110 C 320 90 350 75 380 80 C 410 85 435 90 460 90 C 485 90 510 85 530 100 C 550 115 565 140 570 170 C 575 200 570 215 570 215 L 540 215 C 540 215 545 180 540 165 C 530 150 515 150 510 215 L 485 215 C 485 160 470 150 465 215 L 435 215 C 435 155 420 150 415 215 L 385 215 C 385 170 375 160 365 215 L 335 215 C 335 215 335 180 330 160 Z"/>
+    
+    <!-- Trunk extending forward (Reaching out/Downloading) -->
+    <path d="M 315 110 C 300 115 285 130 280 150 C 275 170 285 185 295 180 C 305 175 295 155 305 140 C 310 135 320 130 330 135 Z"/>
+
+    <!-- Tusks -->
+    <path d="M 312 135 C 295 145 290 150 290 150" fill="none" stroke="#EFE7D6" stroke-width="3"/>
+  </g>
+
+  <!-- Interior Surface Patterns inside the Elephant (Terracotta and Turmeric Ochre infills) -->
+  <!-- Wave Lines and Parallel Dashes -->
+  <g fill="none" stroke="#EFE7D6" stroke-width="2">
+    <!-- Body fill patterns -->
+    <path d="M 350 100 C 370 95 390 95 410 100" />
+    <path d="M 350 110 C 370 105 390 105 410 110" />
+    <path d="M 350 120 C 370 115 390 115 410 120" />
+    <path d="M 350 130 C 370 125 390 125 410 130" />
+    
+    <path d="M 440 105 C 460 100 480 100 500 105" />
+    <path d="M 440 115 C 460 110 480 110 500 115" />
+    <path d="M 440 125 C 460 120 480 120 500 125" />
+  </g>
+
+  <!-- Geometric Terracotta & Ochre patches integrated into the animal -->
+  <g>
+    <ellipse cx="385" cy="130" rx="25" ry="15" fill="#C84B31"/>
+    <ellipse cx="460" cy="130" rx="30" ry="18" fill="#E09F24"/>
+    <path d="M 520 125 C 540 130 550 150 545 170 C 540 180 525 180 525 160 Z" fill="#C84B31"/>
+  </g>
+
+  <!-- Rhythmic Dots and Dashes inside patches -->
+  <g stroke="#1B1917" stroke-width="1.5">
+    <line x1="370" y1="130" x2="400" y2="130"/>
+    <line x1="375" y1="125" x2="395" y2="125"/>
+    <line x1="375" y1="135" x2="395" y2="135"/>
+
+    <line x1="445" y1="130" x2="475" y2="130"/>
+    <line x1="450" y1="123" x2="470" y2="123"/>
+    <line x1="450" y1="137" x2="470" y2="137"/>
+  </g>
+
+  <!-- White/Khadi dots for Gond tribal texture -->
+  <g fill="#EFE7D6">
+    <circle cx="385" cy="130" r="2"/>
+    <circle cx="370" cy="130" r="2"/>
+    <circle cx="400" cy="130" r="2"/>
+    <circle cx="460" cy="130" r="2"/>
+    <circle cx="445" cy="130" r="2"/>
+    <circle cx="475" cy="130" r="2"/>
+    <circle cx="340" cy="100" r="2"/>
+    <circle cx="330" cy="115" r="2"/>
+    <circle cx="420" cy="100" r="2"/>
+    <circle cx="510" cy="105" r="2"/>
+    <circle cx="535" cy="125" r="2"/>
+    <circle cx="550" cy="150" r="2"/>
+    <!-- Leg dots -->
+    <circle cx="350" cy="180" r="1.5"/>
+    <circle cx="350" cy="195" r="1.5"/>
+    <circle cx="400" cy="180" r="1.5"/>
+    <circle cx="400" cy="195" r="1.5"/>
+    <circle cx="450" cy="180" r="1.5"/>
+    <circle cx="450" cy="195" r="1.5"/>
+    <circle cx="525" cy="180" r="1.5"/>
+    <circle cx="525" cy="195" r="1.5"/>
+  </g>
+
+  <!-- Right Side Nature Motif - Bird (Symbolizing OTA / Wireless Signal transmission) -->
+  <g fill="#C84B31" stroke="#1B1917" stroke-width="1.5">
+    <path d="M 750 110 C 730 80 690 90 680 110 C 670 130 690 150 720 140 C 750 130 770 120 750 110 Z"/>
+    <path d="M 735 125 C 760 100 790 90 810 80 C 800 110 780 130 750 140 Z" fill="#E09F24"/>
+    <path d="M 680 110 C 660 100 645 105 640 115 C 645 125 660 125 680 110 Z"/>
+    <!-- Bird's tail -->
+    <path d="M 720 140 C 710 160 700 180 690 200 C 710 190 725 170 730 150 Z" fill="#2D6A4F"/>
+    <circle cx="665" cy="112" r="2" fill="#EFE7D6"/>
+    <circle cx="705" cy="125" r="2" fill="#EFE7D6"/>
+    <circle cx="760" cy="115" r="2" fill="#EFE7D6"/>
+  </g>
+
+  <!-- Connecting Gond Elements (Waves and dotted trails representing data/OTA update path) -->
+  <g fill="none" stroke="#2D6A4F" stroke-width="3">
+    <path d="M 120 180 C 180 140 220 220 280 170"/>
+    <path d="M 580 140 C 610 100 640 100 670 130"/>
+  </g>
+
+  <g fill="#E09F24">
+    <circle cx="150" cy="170" r="4"/>
+    <circle cx="180" cy="155" r="3"/>
+    <circle cx="210" cy="180" r="4"/>
+    <circle cx="240" cy="200" r="3"/>
+    <circle cx="260" cy="185" r="4"/>
+    
+    <circle cx="595" cy="125" r="3"/>
+    <circle cx="625" cy="110" r="4"/>
+    <circle cx="650" cy="120" r="3"/>
+  </g>
+
+  <!-- Ground Line Traditional Gond Style -->
+  <line x1="20" y1="215" x2="860" y2="215" stroke="#1B1917" stroke-width="3"/>
+  <line x1="20" y1="219" x2="860" y2="219" stroke="#1B1917" stroke-width="1"/>
+  
+  <!-- Repeated ground triangles/hashes -->
+  <g fill="#C84B31">
+    <polygon points="30,215 40,200 50,215"/>
+    <polygon points="70,215 80,200 90,215"/>
+    <polygon points="110,215 120,200 130,215"/>
+    <polygon points="150,215 160,200 170,215"/>
+    <polygon points="190,215 200,200 210,215"/>
+    <polygon points="230,215 240,200 250,215"/>
+    <polygon points="630,215 640,200 650,215"/>
+    <polygon points="670,215 680,200 690,215"/>
+    <polygon points="710,215 720,200 730,215"/>
+    <polygon points="750,215 760,200 770,215"/>
+    <polygon points="790,215 800,200 810,215"/>
+    <polygon points="830,215 840,200 850,215"/>
+  </g>
+  
+  <!-- Additional upper border leaf/sun motifs -->
+  <g fill="#E09F24" stroke="#1B1917" stroke-width="1.5">
+    <circle cx="440" cy="35" r="12"/>
+    <line x1="440" y1="15" x2="440" y2="55"/>
+    <line x1="420" y1="35" x2="460" y2="35"/>
+    <line x1="425" y1="20" x2="455" y2="50"/>
+    <line x1="425" y1="50" x2="455" y2="20"/>
+  </g>
+  <circle cx="440" cy="35" r="4" fill="#C84B31"/>
+</svg>

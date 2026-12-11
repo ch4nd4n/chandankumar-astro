@@ -1,4 +1,5 @@
 ---
+cover: /covers/12-19-gatsby-responsive-youtube-embed.svg
 title: "Gatsby Tutorial: Embed responsive youtube video"
 date: 2021-12-19
 tags:

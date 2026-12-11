@@ -1,4 +1,5 @@
 ---
+cover: /covers/2018-08-07-kubernetes-getting-started.svg
 title:  "Kubernetes: Getting started"
 date:   2018-08-07 02:36:22
 tags: 

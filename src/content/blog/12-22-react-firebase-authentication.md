@@ -1,4 +1,5 @@
 ---
+cover: /covers/12-22-react-firebase-authentication.svg
 title: "React Tutorial: Adding comments to Gatsbyjs blog firebase authentication"
 date: 2021-12-22
 tags:

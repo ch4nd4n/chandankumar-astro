@@ -1,4 +1,5 @@
 ---
+cover: /covers/2012-05-09-hello-octopress.svg
 title: "Hello Octopress"
 date: 2012-05-09
 tags: 

@@ -1,0 +1,159 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="880" height="230" fill="#EFE7D6"/>
+  
+  <!-- Gond Double-Line Border -->
+  <rect x="6" y="6" width="868" height="218" fill="none" stroke="#1B1917" stroke-width="3"/>
+  <rect x="12" y="12" width="856" height="206" fill="none" stroke="#1B1917" stroke-width="1.5"/>
+
+  <!-- Corner Motif Accents -->
+  <circle cx="18" cy="18" r="3" fill="#C84B31"/>
+  <circle cx="862" cy="18" r="3" fill="#C84B31"/>
+  <circle cx="18" cy="212" r="3" fill="#C84B31"/>
+  <circle cx="862" cy="212" r="3" fill="#C84B31"/>
+
+  <!-- Left Side: Traditional Gond Tree (representing roots/foundations of pure HTML/CSS) -->
+  <g transform="translate(40, 20)">
+    <!-- Roots / Base -->
+    <path d="M 60 170 C 50 150, 40 130, 20 120 M 60 170 C 70 150, 80 130, 100 120 M 60 170 L 60 130" stroke="#1B1917" stroke-width="3" fill="none"/>
+    
+    <!-- Tree Trunk -->
+    <path d="M 45 130 Q 60 90 45 50 Q 60 30 50 15 L 70 15 Q 60 30 75 50 Q 60 90 75 130 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+    
+    <!-- Trunk Pattern: Parallel Dashes -->
+    <line x1="52" y1="40" x2="68" y2="40" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="50" y1="60" x2="70" y2="60" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="48" y1="80" x2="72" y2="80" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="49" y1="100" x2="71" y2="100" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="51" y1="120" x2="69" y2="120" stroke="#EFE7D6" stroke-width="2"/>
+
+    <!-- Tree Canopy (Stylized Leaf/Wind motif) -->
+    <path d="M 60 15 C 20 15, 0 -20, 30 -50 C 50 -70, 70 -50, 60 -30 C 80 -50, 100 -70, 120 -50 C 150 -20, 100 15, 60 15 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2.5"/>
+    
+    <!-- Canopy Inner Wave Lines & Dots -->
+    <path d="M 30 -10 Q 60 -30 90 -10" fill="none" stroke="#1B1917" stroke-width="1.5"/>
+    <path d="M 40 -25 Q 60 -40 80 -25" fill="none" stroke="#1B1917" stroke-width="1.5"/>
+    <circle cx="60" cy="-20" r="4" fill="#C84B31"/>
+    <circle cx="45" cy="-5" r="3" fill="#1B1917"/>
+    <circle cx="75" cy="-5" r="3" fill="#1B1917"/>
+    <circle cx="30" cy="-35" r="2.5" fill="#2D6A4F"/>
+    <circle cx="90" cy="-35" r="2.5" fill="#2D6A4F"/>
+    <circle cx="60" cy="-50" r="3" fill="#C84B31"/>
+  </g>
+
+  <!-- Center-Right: Majestic Tribal Animal / Stag (representing Tailwind swiftness and strength) -->
+  <g transform="translate(480, 15)">
+    <!-- Antlers (Wind-like sweeping branches) -->
+    <path d="M 120 40 C 100 -10, 60 -20, 30 -10 C 50 10, 70 5, 85 30 M 115 35 C 130 5, 170 -5, 190 10 C 170 20, 150 25, 135 45" fill="none" stroke="#1B1917" stroke-width="3"/>
+    
+    <!-- Animal Body Silhouette -->
+    <path d="M 90 40 
+             Q 130 35 150 50 
+             Q 175 60 185 90 
+             Q 190 120 180 150 
+             L 165 150 
+             Q 170 110 160 90 
+             L 130 140 
+             L 115 140 
+             L 130 85 
+             Q 110 80 90 90 
+             L 80 145 
+             L 65 145 
+             L 75 90 
+             Q 60 85 50 70 
+             L 70 55 
+             Q 80 45 90 40 Z" 
+          fill="#C84B31" stroke="#1B1917" stroke-width="2.5"/>
+
+    <!-- Head and Snout -->
+    <path d="M 90 40 Q 80 25 70 30 Q 60 40 50 35 Q 70 50 70 55 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="63" cy="38" r="2" fill="#EFE7D6"/>
+
+    <!-- Body Fill: Gond Rhythmic Patterns (Dots & Dashes inside Stag) -->
+    <!-- Neck & Shoulder Dots -->
+    <circle cx="95" cy="55" r="2" fill="#EFE7D6"/>
+    <circle cx="105" cy="55" r="2" fill="#EFE7D6"/>
+    <circle cx="115" cy="55" r="2" fill="#EFE7D6"/>
+    <circle cx="100" cy="65" r="2" fill="#EFE7D6"/>
+    <circle cx="110" cy="65" r="2" fill="#EFE7D6"/>
+
+    <!-- Torso Parallel Dashes -->
+    <line x1="125" y1="75" x2="145" y2="75" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="120" y1="85" x2="155" y2="85" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="115" y1="95" x2="160" y2="95" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="120" y1="105" x2="155" y2="105" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="125" y1="115" x2="150" y2="115" stroke="#EFE7D6" stroke-width="2"/>
+
+    <!-- Rump Waves -->
+    <path d="M 160 70 Q 170 80 165 90" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+    <path d="M 168 75 Q 178 85 173 95" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+
+    <!-- Legs Detail Bands -->
+    <line x1="71" y1="110" x2="76" y2="110" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="70" y1="125" x2="75" y2="125" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="121" y1="110" x2="126" y2="110" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="122" y1="125" x2="127" y2="125" stroke="#EFE7D6" stroke-width="2"/>
+  </g>
+
+  <!-- Right Side: Sacred Bird / Tailwind Wind Messenger -->
+  <g transform="translate(690, 45)">
+    <!-- Bird Body -->
+    <path d="M 20 60 Q 50 30 90 40 Q 120 50 140 30 Q 130 70 100 80 Q 60 90 30 80 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2.5"/>
+    <!-- Wing -->
+    <path d="M 40 60 Q 70 20 100 60 Q 70 90 40 60 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2"/>
+    <!-- Wing Inner Pattern -->
+    <circle cx="70" cy="50" r="3" fill="#1B1917"/>
+    <circle cx="60" cy="60" r="2" fill="#1B1917"/>
+    <circle cx="80" cy="60" r="2" fill="#1B1917"/>
+    <path d="M 55 70 Q 70 55 85 70" fill="none" stroke="#1B1917" stroke-width="1.5"/>
+    
+    <!-- Head & Beak -->
+    <path d="M 20 60 Q 10 50 0 55 Q 10 65 20 70 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2"/>
+    <circle cx="12" cy="57" r="1.5" fill="#EFE7D6"/>
+    
+    <!-- Tail Feathers -->
+    <path d="M 130 65 L 160 50 L 145 70 L 165 80 L 135 85 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2"/>
+  </g>
+
+  <!-- Connecting Ground Line / Stream of HTML/CSS Elements -->
+  <g transform="translate(0, 190)">
+    <line x1="20" y1="0" x2="860" y2="0" stroke="#1B1917" stroke-width="3"/>
+    
+    <!-- Repeating Gond Chevron / Leaf motifs along the ground baseline -->
+    <path d="M 30 0 L 40 -15 L 50 0 L 60 -15 L 70 0 L 80 -15 L 90 0" fill="none" stroke="#2D6A4F" stroke-width="2.5"/>
+    <path d="M 180 0 L 190 -15 L 200 0 L 210 -15 L 220 0 L 230 -15 L 240 0" fill="none" stroke="#C84B31" stroke-width="2.5"/>
+    <path d="M 330 0 L 340 -15 L 350 0 L 360 -15 L 370 0 L 380 -15 L 390 0" fill="none" stroke="#E09F24" stroke-width="2.5"/>
+    <path d="M 630 0 L 640 -15 L 650 0 L 660 -15 L 670 0 L 680 -15 L 690 0" fill="none" stroke="#2D6A4F" stroke-width="2.5"/>
+    <path d="M 780 0 L 790 -15 L 800 0 L 810 -15 L 820 0 L 830 -15 L 840 0" fill="none" stroke="#C84B31" stroke-width="2.5"/>
+
+    <!-- Solid fill dots beneath ground line -->
+    <circle cx="60" cy="10" r="2" fill="#1B1917"/>
+    <circle cx="100" cy="10" r="3" fill="#C84B31"/>
+    <circle cx="140" cy="10" r="2" fill="#1B1917"/>
+    <circle cx="210" cy="10" r="3" fill="#2D6A4F"/>
+    <circle cx="280" cy="10" r="2.5" fill="#E09F24"/>
+    <circle cx="360" cy="10" r="3" fill="#C84B31"/>
+    <circle cx="430" cy="10" r="2" fill="#1B1917"/>
+    <circle cx="500" cy="10" r="2" fill="#2D6A4F"/>
+    <circle cx="570" cy="10" r="3" fill="#E09F24"/>
+    <circle cx="660" cy="10" r="2.5" fill="#C84B31"/>
+    <circle cx="730" cy="10" r="2" fill="#1B1917"/>
+    <circle cx="810" cy="10" r="3" fill="#2D6A4F"/>
+  </g>
+
+  <!-- Abstract Floating Wind/Utility Sparks (Gond dash clusters) -->
+  <g transform="translate(300, 50)">
+    <line x1="0" y1="0" x2="15" y2="-5" stroke="#C84B31" stroke-width="3" stroke-linecap="round"/>
+    <line x1="25" y1="20" x2="35" y2="10" stroke="#2D6A4F" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="10" y1="40" x2="25" y2="35" stroke="#E09F24" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="35" cy="-10" r="3" fill="#1B1917"/>
+    <circle cx="5" cy="20" r="2" fill="#1B1917"/>
+  </g>
+
+  <g transform="translate(420, 110)">
+    <line x1="0" y1="0" x2="15" y2="5" stroke="#E09F24" stroke-width="3" stroke-linecap="round"/>
+    <line x1="20" y1="-20" x2="35" y2="-15" stroke="#C84B31" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="25" cy="15" r="2.5" fill="#2D6A4F"/>
+    <circle cx="-5" cy="-10" r="2" fill="#1B1917"/>
+  </g>
+</svg>

@@ -1,4 +1,5 @@
 ---
+cover: /covers/2014-03-25-dynamic-programming-screw-your-class-on-the-fly.svg
 title: "Dynamic Programming: Screw your class on the fly"
 date: 2014-03-25
 tags: 

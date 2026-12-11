@@ -1,0 +1,211 @@
+/*
+ * gond.css — shared Pardhan Gond design primitives.
+ *
+ * Apply the `gond` class to a page's root element to get the tokens and
+ * components below. Everything is scoped under `.gond`, so the rest of the
+ * site (warm-paper tokens in global.css) is unaffected.
+ *
+ * Tokens follow the light/dark pairs in DESIGN.md.
+ */
+
+.gond {
+  --g-canvas: #F7F2E7;     /* unbleached khadi paper — card and tag fills */
+  --g-surface: #EFE7D6;    /* clay-tinted card surface */
+  --g-ink: #1B1917;        /* charcoal outlines and rules */
+  --g-text: #1B1917;
+  --g-muted: #5C554E;      /* metadata */
+  --g-ochre: #E09F24;
+  --g-terracotta: #A83A24; /* text-safe terracotta (4.6:1 on canvas) */
+  --g-forest: #2D6A4F;
+  --g-code: #1B1917;       /* code window body */
+  --g-code-bar: #262320;
+  --g-code-line: #3A3531;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-mono: 'Inconsolata', ui-monospace, monospace;
+  --font-body: 'Work Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  font-family: var(--font-body);
+  color: var(--g-text);
+}
+
+[data-theme="dark"] .gond {
+  --g-canvas: #221F1C;
+  --g-surface: #2B2722;
+  --g-ink: #EFE7D6;
+  --g-text: #EFE7D6;
+  --g-muted: #B5ADA2;
+  --g-ochre: #E09F24;
+  --g-terracotta: #EF6B45;
+  --g-forest: #74C69D;
+  --g-code: #14120F;
+  --g-code-bar: #1B1917;
+  --g-code-line: #3A3531;
+}
+
+/* ── Metadata line: mono, uppercase, tracked ───────────────────────────── */
+.gond .meta,
+.gond .post-meta {
+  min-width: 0;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--g-muted);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.45rem;
+}
+
+.gond .pigment-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid var(--g-ink);
+  flex-shrink: 0;
+}
+.gond .dot-terracotta { background: var(--g-terracotta); }
+.gond .dot-ochre { background: var(--g-ochre); }
+.gond .dot-forest { background: var(--g-forest); }
+
+/* ── Section heading with a rule underneath ────────────────────────────── */
+.gond .section-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1.5px solid var(--g-ink);
+  gap: 0.75rem;
+}
+.gond .section-head h1,
+.gond .section-head h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.55rem;
+  letter-spacing: -0.02em;
+}
+.gond .section-link {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--g-forest);
+  text-decoration: none;
+}
+.gond .section-link:hover { color: var(--g-terracotta); text-decoration: underline; }
+
+/* ── Double-bordered card (outline sits inside the border) ─────────────── */
+.gond .card {
+  background: var(--g-surface);
+  border: 2px solid var(--g-ink);
+  outline: 1px solid var(--g-ink);
+  outline-offset: -6px;
+  padding: 1.6rem 1.85rem;
+}
+
+/* Post list card: lifts on hover, hard offset shadow */
+.gond .post-card {
+  background: var(--g-surface);
+  border: 2px solid var(--g-ink);
+  outline: 1px solid var(--g-ink);
+  outline-offset: -6px;
+  padding: 1.6rem 1.85rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.gond .post-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0 var(--g-ink);
+}
+.gond .post-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.4rem;
+  line-height: 1.25;
+  margin-bottom: 0.55rem;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.gond .post-title a { color: var(--g-text); text-decoration: none; }
+.gond .post-title a:hover { color: var(--g-terracotta); text-decoration: underline; }
+.gond .post-excerpt {
+  overflow-wrap: anywhere;
+  font-size: 0.98rem;
+  color: var(--g-text);
+  max-width: 68ch;
+  margin-bottom: 1rem;
+}
+
+/* ── Tags ───────────────────────────────────────────────────────────────── */
+.gond .tag-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.gond .tag {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: var(--g-canvas);
+  border: 1.5px solid var(--g-ink);
+  padding: 0.18rem 0.6rem;
+  color: var(--g-text);
+  text-decoration: none;
+  touch-action: manipulation;
+}
+.gond .tag:hover { background: var(--g-ink); color: var(--g-canvas); }
+
+/* ── Focus: visible on keyboard only ────────────────────────────────────── */
+.gond a:focus-visible,
+.gond button:focus-visible {
+  outline: 2px solid var(--g-terracotta);
+  outline-offset: 2px;
+}
+
+/* ── Three-dot pigment divider ──────────────────────────────────────────── */
+.gond .gond-divider {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 1.9rem 0;
+}
+.gond .gond-divider .line { height: 1.5px; background: var(--g-ink); flex: 1; }
+.gond .gond-divider .dot { width: 8px; height: 8px; border-radius: 50%; border: 1px solid var(--g-ink); }
+
+/* ── Filter banner (active tag filter) ──────────────────────────────────── */
+.gond .filter-banner {
+  background: var(--g-surface);
+  border: 2px solid var(--g-ink);
+  padding: 0.75rem 1.15rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.gond .filter-banner[hidden] { display: none; }
+.gond .filter-banner strong { color: var(--g-terracotta); }
+
+/* Screen-reader-only text (keeps heading outline without showing it) */
+.gond .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .gond .post-card,
+  .gond .card { padding: 1.25rem 1.2rem; }
+}

@@ -1,0 +1,183 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dot-pat-terracotta" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.5" fill="#C84B31" />
+      <circle cx="8" cy="8" r="1.5" fill="#C84B31" />
+    </pattern>
+    <pattern id="dot-pat-ochre" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.5" fill="#E09F24" />
+      <circle cx="8" cy="8" r="1.5" fill="#E09F24" />
+    </pattern>
+    <pattern id="dot-pat-green" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.5" fill="#2D6A4F" />
+      <circle cx="10" cy="10" r="1.5" fill="#2D6A4F" />
+    </pattern>
+    <pattern id="dash-pat" width="16" height="16" patternUnits="userSpaceOnUse">
+      <line x1="2" y1="2" x2="14" y2="2" stroke="#1B1917" stroke-width="1.5" stroke-linecap="round" />
+      <line x1="2" y1="9" x2="14" y2="9" stroke="#1B1917" stroke-width="1.5" stroke-linecap="round" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="880" height="230" fill="#EFE7D6" />
+
+  <!-- Outer Double Border -->
+  <rect x="8" y="8" width="864" height="214" fill="none" stroke="#1B1917" stroke-width="3" />
+  <rect x="14" y="14" width="852" height="202" fill="none" stroke="#1B1917" stroke-width="1" />
+
+  <!-- Gond Tribal Art Elements & Technical Symbolism -->
+  <g id="gond-scenery">
+    
+    <!-- LEFT SIDE: Tribal Tree of Life (Roots as Terminal Prompts/Connections) -->
+    <g id="tree-of-life">
+      <!-- Ground Roots / Terminal Lines -->
+      <path d="M 120 200 L 120 180 Q 120 160 90 150 M 120 180 Q 120 160 150 150 M 120 190 L 70 190 M 120 190 L 170 190" stroke="#1B1917" stroke-width="3" fill="none" />
+      
+      <!-- Tree Trunk (Solid Charcoal with Wave Fill) -->
+      <path d="M 100 180 C 100 150 90 110 100 80 C 110 50 110 50 100 25 L 140 25 C 130 50 130 50 140 80 C 150 110 140 150 140 180 Z" fill="#1B1917" />
+      <!-- Trunk Interior Pattern (Waves/Dashes) -->
+      <path d="M 110 70 Q 120 80 130 70 M 110 90 Q 120 100 130 90 M 110 110 Q 120 120 130 110 M 110 130 Q 120 140 130 130 M 110 150 Q 120 160 130 150" stroke="#EFE7D6" stroke-width="2" fill="none" />
+
+      <!-- Tree Canopy - Terracotta & Ochre Foliage Pods -->
+      <path d="M 120 25 C 70 25 50 60 70 90 C 90 120 120 25 120 25 Z" fill="#C84B31" stroke="#1B1917" stroke-width="3" />
+      <!-- Interior dots in left pod -->
+      <circle cx="75" cy="55" r="2.5" fill="#EFE7D6" />
+      <circle cx="85" cy="45" r="2.5" fill="#EFE7D6" />
+      <circle cx="95" cy="65" r="2.5" fill="#EFE7D6" />
+      <circle cx="80" cy="75" r="2.5" fill="#EFE7D6" />
+
+      <path d="M 120 25 C 170 25 190 60 170 90 C 150 120 120 25 120 25 Z" fill="#E09F24" stroke="#1B1917" stroke-width="3" />
+      <!-- Interior dashes in right pod -->
+      <line x1="145" y1="45" x2="155" y2="45" stroke="#1B1917" stroke-width="2" />
+      <line x1="140" y1="60" x2="150" y2="60" stroke="#1B1917" stroke-width="2" />
+      <line x1="150" y1="75" x2="160" y2="75" stroke="#1B1917" stroke-width="2" />
+      <line x1="135" y1="75" x2="145" y2="75" stroke="#1B1917" stroke-width="2" />
+
+      <path d="M 120 20 C 100 -20 140 -20 120 20 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="3" />
+      <circle cx="120" cy="-2" r="2" fill="#EFE7D6" />
+      <circle cx="115" cy="-8" r="2" fill="#EFE7D6" />
+      <circle cx="125" cy="-8" r="2" fill="#EFE7D6" />
+    </g>
+
+    <!-- CENTRAL-RIGHT: Bold Gond Peacock / Bird Silhouette (Symbolizing Inkscape Vector Art) -->
+    <g id="gond-bird" transform="translate(480, 20)">
+      <!-- Tail Feathers spreading out like missing libraries/modules -->
+      <path d="M 120 110 Q 180 40 250 30 C 260 70 220 110 120 110 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="3" />
+      <path d="M 120 110 Q 190 90 270 95 C 270 130 220 140 120 110 Z" fill="#C84B31" stroke="#1B1917" stroke-width="3" />
+      <path d="M 120 110 Q 180 150 250 170 C 230 190 180 160 120 110 Z" fill="#E09F24" stroke="#1B1917" stroke-width="3" />
+
+      <!-- Tail Interior Patterns -->
+      <!-- Top tail: parallel dashes -->
+      <line x1="160" y1="60" x2="180" y2="50" stroke="#1B1917" stroke-width="2" />
+      <line x1="180" y1="75" x2="200" y2="65" stroke="#1B1917" stroke-width="2" />
+      <line x1="200" y1="90" x2="220" y2="80" stroke="#1B1917" stroke-width="2" />
+      
+      <!-- Mid tail: dots -->
+      <circle cx="170" cy="105" r="3" fill="#EFE7D6" />
+      <circle cx="190" cy="110" r="3" fill="#EFE7D6" />
+      <circle cx="210" cy="115" r="3" fill="#EFE7D6" />
+      <circle cx="230" cy="120" r="3" fill="#EFE7D6" />
+
+      <!-- Bottom tail: wave lines -->
+      <path d="M 140 135 Q 160 145 180 135 M 160 148 Q 180 158 200 148" stroke="#1B1917" stroke-width="2" fill="none" />
+
+      <!-- Bird Body (Solid Charcoal) -->
+      <path d="M 60 110 C 60 70 100 70 120 110 C 130 130 130 160 100 170 C 70 160 50 140 60 110 Z" fill="#1B1917" stroke="#1B1917" stroke-width="3" />
+      
+      <!-- Body Interior Gond Patterns -->
+      <circle cx="90" cy="115" r="4" fill="#EFE7D6" />
+      <circle cx="105" cy="130" r="3" fill="#EFE7D6" />
+      <circle cx="85" cy="140" r="3" fill="#EFE7D6" />
+      <path d="M 75 125 Q 90 120 100 135" stroke="#EFE7D6" stroke-width="2" fill="none" />
+
+      <!-- Bird Neck & Head -->
+      <path d="M 70 80 Q 50 40 70 20 C 90 40 80 70 80 70 Z" fill="#1B1917" stroke="#1B1917" stroke-width="3" />
+      <!-- Crest (Terminal Error Sparks) -->
+      <path d="M 60 15 Q 70 5 65 -5 M 70 20 Q 80 5 85 0" stroke="#1B1917" stroke-width="3" fill="none" />
+      <!-- Beak -->
+      <path d="M 60 30 L 40 35 L 60 40 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+      <!-- Eye -->
+      <circle cx="65" cy="30" r="2.5" fill="#EFE7D6" />
+
+      <!-- Bird Wings (Layered Decorative Shield) -->
+      <path d="M 70 90 Q 110 100 90 140 Q 60 130 70 90 Z" fill="#C84B31" stroke="#1B1917" stroke-width="3" />
+      <!-- Wing Interior Grid/Dots -->
+      <circle cx="80" cy="105" r="2" fill="#EFE7D6" />
+      <circle cx="90" cy="115" r="2" fill="#EFE7D6" />
+      <circle cx="80" cy="125" r="2" fill="#EFE7D6" />
+      <line x1="75" y1="115" x2="85" y2="115" stroke="#EFE7D6" stroke-width="2" />
+
+      <!-- Legs -->
+      <path d="M 85 170 L 85 200 M 105 165 L 105 200" stroke="#1B1917" stroke-width="3" />
+      <!-- Feet -->
+      <path d="M 75 200 L 95 200 M 95 200 L 115 200" stroke="#1B1917" stroke-width="3" />
+    </g>
+
+    <!-- LEFT-CENTRAL: Geometric Border Divider & Decorative Tribal Sun / Node Graph -->
+    <g id="tribal-sun" transform="translate(320, 115)">
+      <circle cx="0" cy="0" r="45" fill="#2D6A4F" stroke="#1B1917" stroke-width="3" />
+      <!-- Sun Rays (representing system architecture / dependencies) -->
+      <path d="M -60 0 L -45 0 M 60 0 L 45 0 M 0 -60 L 0 -45 M 0 60 L 0 45 M -42 -42 L -32 -32 M 42 42 L 32 32 M -42 42 L -32 32 M 42 -42 L 32 -32" stroke="#1B1917" stroke-width="3" />
+      <!-- Sun Inner Pattern -->
+      <circle cx="0" cy="0" r="30" fill="#EFE7D6" stroke="#1B1917" stroke-width="2" />
+      <circle cx="0" cy="0" r="18" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+      <!-- Center dot -->
+      <circle cx="0" cy="0" r="6" fill="#C84B31" />
+    </g>
+
+    <!-- GROUND LINE / BORDER ANCHOR -->
+    <path d="M 20 200 L 860 200" stroke="#1B1917" stroke-width="3" />
+    <!-- Ground pattern: alternating triangles and dashes -->
+    <polygon points="30,200 40,185 50,200" fill="#C84B31" stroke="#1B1917" stroke-width="2" />
+    <polygon points="50,200 60,185 70,200" fill="#2D6A4F" stroke="#1B1917" stroke-width="2" />
+    <polygon points="70,200 80,185 90,200" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+
+    <polygon points="250,200 260,185 270,200" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+    <polygon points="270,200 280,185 290,200" fill="#C84B31" stroke="#1B1917" stroke-width="2" />
+    
+    <polygon points="380,200 390,185 400,200" fill="#2D6A4F" stroke="#1B1917" stroke-width="2" />
+    <polygon points="400,200 410,185 420,200" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+
+    <polygon points="750,200 760,185 770,200" fill="#C84B31" stroke="#1B1917" stroke-width="2" />
+    <polygon points="770,200 780,185 790,200" fill="#2D6A4F" stroke="#1B1917" stroke-width="2" />
+    <polygon points="790,200 800,185 810,200" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+
+    <!-- UPPER ACCENT CORNERS & BORDER MOTIFS -->
+    <!-- Top-left geometric fauna/flora shape -->
+    <path d="M 30 30 L 50 30 L 40 50 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2" />
+    <path d="M 60 30 L 80 30 L 70 50 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2" />
+    <path d="M 90 30 L 110 30 L 100 50 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+
+    <!-- Top-right geometric fauna/flora shape -->
+    <path d="M 770 30 L 790 30 L 780 50 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+    <path d="M 800 30 L 820 30 L 810 50 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2" />
+    <path d="M 830 30 L 850 30 L 840 50 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2" />
+
+    <!-- Floating Gond Leaf/Seed Motifs (representing missing shared libraries floating around) -->
+    <g id="floating-seeds">
+      <path d="M 230 70 Q 250 50 270 70 Q 250 90 230 70 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2" />
+      <circle cx="250" cy="70" r="3" fill="#EFE7D6" />
+
+      <path d="M 390 50 Q 405 35 420 50 Q 405 65 390 50 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2" />
+      <line x1="400" y1="50" x2="410" y2="50" stroke="#1B1917" stroke-width="2" />
+
+      <path d="M 700 80 Q 720 60 740 80 Q 720 100 700 80 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+      <circle cx="720" cy="80" r="3" fill="#1B1917" />
+
+      <path d="M 760 130 Q 775 115 790 130 Q 775 145 760 130 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="2" />
+      <circle cx="775" cy="130" r="2" fill="#EFE7D6" />
+    </g>
+
+    <!-- Additional Tribal Animal Motif: Small forest hare/creature (representing the user hunting bugs) -->
+    <g id="tribal-hare" transform="translate(710, 140)">
+      <path d="M 20 40 C 20 20 40 10 50 30 C 55 10 65 5 70 20 C 75 30 70 50 60 60 C 40 65 25 55 20 40 Z" fill="#1B1917" stroke="#1B1917" stroke-width="2" />
+      <!-- Interior dots on hare -->
+      <circle cx="45" cy="35" r="2" fill="#EFE7D6" />
+      <circle cx="55" cy="40" r="2" fill="#EFE7D6" />
+      <circle cx="35" cy="45" r="2" fill="#EFE7D6" />
+      <!-- Legs -->
+      <path d="M 25 55 L 20 65 M 55 58 L 60 68" stroke="#1B1917" stroke-width="3" />
+    </g>
+
+  </g>
+</svg>

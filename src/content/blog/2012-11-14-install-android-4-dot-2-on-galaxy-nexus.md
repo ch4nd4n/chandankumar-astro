@@ -1,4 +1,5 @@
 ---
+cover: /covers/2012-11-14-install-android-4-dot-2-on-galaxy-nexus.svg
 title: "Install Android 4.2 on Galaxy Nexus"
 date: 2012-11-14
 tags: 

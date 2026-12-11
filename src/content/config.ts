@@ -11,6 +11,8 @@ const blog = defineCollection({
     excerpt: z.string().optional().default(''),
     icon: z.enum(['database', 'terminal', 'gauge', 'camera', 'code', 'book', 'pen', 'rss']).optional().default('code'),
     draft: z.boolean().optional().default(false),
+    // path under /public, e.g. /covers/<slug>.svg
+    cover: z.string().optional(),
     // legacy fields — ignored
     description: z.string().optional(),
   }),

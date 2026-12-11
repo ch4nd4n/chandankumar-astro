@@ -1,4 +1,5 @@
 ---
+cover: /covers/2014-03-24-moneta-session-store-on-heroku.svg
 title: "Moneta session store on Heroku"
 date: 2014-03-24
 tags: 

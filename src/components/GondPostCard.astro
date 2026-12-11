@@ -1,0 +1,37 @@
+---
+/**
+ * GondPostCard.astro — one post in a list. Double-bordered card with a pigment
+ * dot, meta line, serif title, excerpt and tag pills. Styles live in
+ * src/styles/gond.css (`.gond .post-card` etc.); render inside a `.gond` root.
+ */
+import type { PostCard } from '../lib/posts';
+
+interface Props {
+  card: PostCard;
+  /** Heading level for the title; pick it to keep the page outline in order. */
+  headingTag?: 'h2' | 'h3';
+}
+
+const { card, headingTag = 'h2' } = Astro.props;
+const Heading = headingTag;
+---
+
+<article class="post-card" data-tags={card.tags.join('|')}>
+  <div class="post-meta">
+    <span class:list={['pigment-dot', card.dotClass]} aria-hidden="true"></span>
+    <time datetime={card.date}>{card.formatted}</time>
+    <span aria-hidden="true">•</span>
+    <span>{card.readingMinutes} min read</span>
+  </div>
+  <Heading class="post-title">
+    <a href={`/blog/${card.slug}`}>{card.title}</a>
+  </Heading>
+  {card.excerpt && <p class="post-excerpt">{card.excerpt}</p>}
+  {card.tags.length > 0 && (
+    <div class="tag-row" role="group" aria-label="Post tags">
+      {card.tags.map(tag => (
+        <a href={`/blog?tag=${encodeURIComponent(tag)}`} class="tag" data-filter-tag={tag}>{tag}</a>
+      ))}
+    </div>
+  )}
+</article>

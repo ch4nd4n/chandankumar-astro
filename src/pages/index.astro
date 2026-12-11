@@ -1,278 +1,100 @@
 ---
 /**
- * index.astro — home page.
- * C1 layout: hero (big name + bio + social rail) + 3 latest posts.
+ * index.astro — home page, Pardhan Gond design.
+ * Framed hero illustration, latest three posts as double-bordered cards.
  */
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import PostList from '../components/PostList.astro';
-import Icon from '../components/Icon.astro';
+import GondPostCard from '../components/GondPostCard.astro';
+import { toPostCards } from '../lib/posts';
+import '../styles/gond.css';
 
 const allPosts = await getCollection('blog', ({ data }) => !data.draft);
-const sorted   = allPosts.sort((a, b) =>
+const sorted = allPosts.sort((a, b) =>
   new Date(b.data.date).getTime() - new Date(a.data.date).getTime()
 );
-
-const SOCIAL = [
-  { name: 'x',         label: 'Twitter',   href: 'https://twitter.com/ch4nd4n'   },
-  { name: 'instagram', label: 'Instagram',  href: 'https://instagram.com/ch4nd4n' },
-  { name: 'github',    label: 'GitHub',     href: 'https://github.com/ch4nd4n'    },
-  { name: 'rss',       label: 'RSS',        href: '/rss.xml'                      },
-];
+const cards = toPostCards(sorted.slice(0, 3));
 ---
 
 <BaseLayout>
-  <main>
-    <!-- ── Hero ────────────────────────────────────────────────────────── -->
-    <section class="hero">
-      <div class="hero-left">
-        <div class="eyebrow">
-          <Icon name="dot" size={9} class="eyebrow-dot" />
-          <span>№ 01 — HOME</span>
-        </div>
-        <div class="meta-stack">
-          <span>Personal blog</span>
-          <span>Bangalore · 12.97°N</span>
-          <span>Est. 2014</span>
-        </div>
-        <div class="stats">
-          <div class="stat">
-            <div class="stat-n">{sorted.length}</div>
-            <div class="stat-l">Posts</div>
-          </div>
-          <div class="stat">
-            <div class="stat-n">10y</div>
-            <div class="stat-l">Writing</div>
-          </div>
-        </div>
-        <div class="now">
-          <span class="now-dot">● Now</span>
-          <span>Java · NodeJS</span>
-        </div>
-      </div>
+  <Fragment slot="head">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Inconsolata:wght@500;700&family=Work+Sans:ital,wght@0,400;0,500;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </Fragment>
 
-      <div class="hero-right">
-        <h1 class="name">
-          Chandan<br /><span class="name-accent">Kumar</span>
-        </h1>
-        <p class="bio">
-          <span class="yo">Yo!</span> Personal blog by Chandan Kumar.
-          I write about software, photographs and tutorials.
-          ex-Liftoff, ex-Coreobjects.
-        </p>
+  <main class="gond gond-home">
+    <h1 class="sr-only">Chandan Kumar — personal blog</h1>
+    <!-- Hero illustration -->
+    <section class="hero-banner" aria-label="Introduction">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="100%" role="img" aria-label="Chandan Kumar — Pardhan Gond style blog header">
+        <defs>
+          <pattern id="gond-dots" width="8" height="8" patternUnits="userSpaceOnUse">
+            <circle cx="4" cy="4" r="1.4" fill="#1B1917" />
+          </pattern>
+          <pattern id="gond-dashes" width="10" height="6" patternUnits="userSpaceOnUse">
+            <line x1="2" y1="3" x2="7" y2="3" stroke="#F7F2E7" stroke-width="1.5" stroke-linecap="round" />
+          </pattern>
+          <pattern id="gond-waves" width="12" height="8" patternUnits="userSpaceOnUse">
+            <path d="M 0 4 Q 3 1, 6 4 T 12 4" fill="none" stroke="#1B1917" stroke-width="1.3" />
+          </pattern>
+        </defs>
 
-        <!-- Compact mobile stats row — hero-left's content, re-flowed for small screens -->
-        <div class="mobile-stats" aria-hidden="false">
-          <div class="mobile-stat">
-            <span class="mobile-stat-n">{sorted.length}</span>
-            <span class="mobile-stat-l">Posts</span>
-          </div>
-          <div class="mobile-stat">
-            <span class="mobile-stat-n">10y</span>
-            <span class="mobile-stat-l">Writing</span>
-          </div>
-          <div class="mobile-stat mobile-stat--now">
-            <span class="mobile-stat-n">Now</span>
-            <span class="mobile-stat-l">Java · NodeJS</span>
-          </div>
-        </div>
+        <rect x="2" y="2" width="876" height="216" fill="#EFE7D6" stroke="#1B1917" stroke-width="2.5" />
+        <rect x="7" y="7" width="866" height="206" fill="none" stroke="#1B1917" stroke-width="1" />
+        <line x1="256" y1="7" x2="256" y2="213" stroke="#1B1917" stroke-width="2" />
 
-        <nav class="social-rail" aria-label="Social links">
-          {SOCIAL.map(s => (
-            <a href={s.href} class="social-link" target={s.href.startsWith('http') ? '_blank' : undefined} rel="noopener">
-              <Icon name={s.name} size={16} stroke={1.6} />
-              <span>{s.label}</span>
-            </a>
-          ))}
-        </nav>
-      </div>
+        <path d="M 120 213 C 123 172, 125 148, 125 112 L 135 112 C 135 148, 137 172, 140 213 Z" fill="#1B1917" />
+        <path d="M 128 136 L 92 108 M 132 136 L 168 108" stroke="#1B1917" stroke-width="4" stroke-linecap="round" />
+
+        <circle cx="88" cy="108" r="38" fill="#2D6A4F" stroke="#1B1917" stroke-width="2.5" />
+        <circle cx="88" cy="108" r="38" fill="url(#gond-dashes)" />
+        <circle cx="172" cy="108" r="38" fill="#C84B31" stroke="#1B1917" stroke-width="2.5" />
+        <circle cx="172" cy="108" r="38" fill="url(#gond-waves)" />
+        <circle cx="130" cy="70" r="44" fill="#E09F24" stroke="#1B1917" stroke-width="2.5" />
+        <circle cx="130" cy="70" r="44" fill="url(#gond-dots)" />
+
+        <path d="M 186 44 C 197 35, 210 37, 216 46 C 208 50, 197 50, 186 44 Z" fill="#C84B31" stroke="#1B1917" stroke-width="1.8" />
+        <polygon points="216,46 227,39 224,49" fill="#E09F24" stroke="#1B1917" stroke-width="1.5" />
+        <circle cx="195" cy="43" r="1.5" fill="#F7F2E7" />
+
+        <path d="M 7 213 Q 68 192, 130 213 Z" fill="#E09F24" stroke="#1B1917" stroke-width="2" />
+        <path d="M 130 213 Q 193 192, 256 213 Z" fill="#C84B31" stroke="#1B1917" stroke-width="2" />
+
+        <text class="hero-sm" x="284" y="54" fill="#2D6A4F" font-family="'Inconsolata', monospace" font-weight="700" font-size="12" letter-spacing="1.5">YO! PERSONAL BLOG BY</text>
+        <text x="284" y="102" fill="#1B1917" font-family="'Fraunces', Georgia, serif" font-weight="800" font-size="42" letter-spacing="-0.5">Chandan Kumar</text>
+        <text class="hero-sm" x="284" y="134" fill="#1B1917" font-family="'Work Sans', sans-serif" font-size="15">I write about software, photographs and tutorials.</text>
+
+        <line class="hero-sm" x1="284" y1="158" x2="430" y2="158" stroke="#1B1917" stroke-width="1.5" />
+        <circle class="hero-sm" cx="442" cy="158" r="3" fill="#C84B31" />
+        <circle class="hero-sm" cx="455" cy="158" r="3" fill="#E09F24" />
+        <circle class="hero-sm" cx="468" cy="158" r="3" fill="#2D6A4F" />
+        <line class="hero-sm" x1="480" y1="158" x2="846" y2="158" stroke="#1B1917" stroke-width="1.5" />
+
+        <text class="hero-sm" x="284" y="185" fill="#5C554E" font-family="'Inconsolata', monospace" font-weight="700" font-size="12" letter-spacing="1">EX-LIFTOFF  •  EX-COREOBJECTS  •  SOFTWARE / PHOTOGRAPHS / TUTORIALS</text>
+      </svg>
     </section>
 
-    <!-- ── Latest posts ─────────────────────────────────────────────── -->
-    <PostList
-      posts={sorted}
-      heading="Latest writing"
-      sectionNumber="02"
-      limit={3}
-      showAllLink
-      showAllButton
-    />
+    <!-- Latest posts -->
+    <section class="latest" aria-labelledby="latest-heading">
+      <div class="section-head">
+        <h2 id="latest-heading">Latest Posts</h2>
+        <a href="/blog" class="section-link">Read all posts →</a>
+      </div>
+
+      <div class="post-list">
+        {cards.map(card => <GondPostCard card={card} headingTag="h3" />)}
+      </div>
+    </section>
   </main>
 </BaseLayout>
 
 <style>
-  .hero {
-    display: grid;
-    grid-template-columns: 200px 1fr;
-    gap: var(--space-8);
-    align-items: start;
-    padding: var(--space-12) 0 var(--space-8);
-    min-height: 380px;
-  }
-
-  /* ── Left rail ── */
-  .hero-left {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-6);
-    padding-top: 14px;
-  }
-
-  .eyebrow {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    color: var(--accent);
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 0.02em;
-  }
-
-  :global(.eyebrow-dot) { color: var(--accent); }
-
-  .meta-stack {
-    font-size: 11px;
-    font-weight: 500;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--text-muted);
-    line-height: 1.7;
-    display: flex;
-    flex-direction: column;
-  }
-
-  .stats {
-    border-top: 1px solid var(--border);
-    padding-top: var(--space-4);
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: var(--space-4);
-  }
-
-  .stat-n {
-    font-size: 24px;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    line-height: 1;
-    font-feature-settings: "tnum";
-  }
-  .stat-l {
-    margin-top: 4px;
-    font-size: 10px;
-    font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--text-muted);
-  }
-
-  .now {
-    border-top: 1px solid var(--border);
-    padding-top: var(--space-4);
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    font-size: 11px;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--text-muted);
-  }
-  .now-dot { color: var(--accent); font-weight: 700; font-size: 10px; }
-
-  /* ── Right ── */
-  .hero-right {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    height: 100%;
-  }
-
-  .name {
-    font-size: clamp(64px, 11vw, 144px);
-    font-weight: 800;
-    letter-spacing: -0.045em;
-    line-height: 0.85;
-    margin: 0;
-    color: var(--text-primary);
-  }
-  .name-accent { color: var(--accent); }
-
-  .bio {
-    margin: var(--space-8) 0;
-    font-size: 22px;
-    line-height: 1.45;
-    color: var(--text-primary);
-    max-width: 32rem;
-    letter-spacing: -0.01em;
-  }
-  .yo { color: var(--accent); font-weight: 600; }
-
-  .social-rail {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-6);
-  }
-
-  .social-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--text-muted);
-    text-decoration: none;
-    transition: color var(--duration-fast) var(--easing-standard);
-  }
-  .social-link:hover { color: var(--text-primary); }
-
-  /* ── Mobile compact stats row (hidden by default; shown < 640px) ── */
-  .mobile-stats {
-    display: none;
-    border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
-    padding: var(--space-3) 0;
-    margin: var(--space-4) 0;
-    gap: var(--space-4);
-  }
-  .mobile-stat {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-    padding-right: var(--space-4);
-    border-right: 1px solid var(--border);
-  }
-  .mobile-stat:last-child { border-right: none; padding-right: 0; }
-  .mobile-stat-n {
-    font-size: 16px;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    font-feature-settings: "tnum";
-  }
-  .mobile-stat--now .mobile-stat-n { color: var(--accent); }
-  .mobile-stat-l {
-    font-size: 10px;
-    font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--text-muted);
-    white-space: nowrap;
-  }
-
-  /* ── Tablet — mid-range breakpoint: tighten the 200px rail before it collapses ── */
-  @media (max-width: 860px) and (min-width: 641px) {
-    .hero { grid-template-columns: 160px 1fr; gap: var(--space-6); }
-    .meta-stack { font-size: 10px; }
-    .name { font-size: clamp(56px, 10vw, 96px); }
-  }
-
-  /* ── Mobile ── */
-  @media (max-width: 640px) {
-    .hero { grid-template-columns: 1fr; min-height: unset; padding: var(--space-8) 0; }
-    .hero-left { display: none; }
-    .mobile-stats { display: flex; }
-    .name { font-size: 64px; }
-    .bio  { font-size: 19px; margin: var(--space-6) 0; }
-  }
+.gond-home { padding: var(--space-8) 0 var(--space-12); }
+  .hero-banner { margin-bottom: 2.75rem; }
+  .hero-banner svg { display: block; width: 100%; height: auto; }
+  .post-list { display: flex; flex-direction: column; gap: 1.65rem; }
 </style>

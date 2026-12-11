@@ -1,4 +1,5 @@
 ---
+cover: /covers/random.svg
 title: "Random tech notes"
 date: 2024-07-03
 tags: ["tech notes"]

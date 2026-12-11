@@ -1,4 +1,5 @@
 ---
+cover: /covers/01-10-node-yarn-workspaces.svg
 title: "Yarn workspace tutorial, introduction and cheatsheet"
 date: 2022-01-06
 tags:

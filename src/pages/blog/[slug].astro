@@ -15,11 +15,13 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
-const { Content } = await post.render();
-const { title, date, tags, excerpt, icon } = post.data;
+const { Content, headings } = await post.render();
+const { title, date, tags, excerpt, icon, cover } = post.data;
 const { slug } = post;
+// ~220 words per minute; body is raw Markdown, so this is an estimate.
+const readingMinutes = Math.max(1, Math.round((post.body ?? '').split(/\s+/).filter(Boolean).length / 220));
 ---
 
-<PostLayout {title} {date} {tags} {excerpt} {icon} {slug}>
+<PostLayout {title} {date} {tags} {excerpt} {icon} {slug} {cover} {headings} {readingMinutes}>
   <Content />
 </PostLayout>

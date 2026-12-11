@@ -1,4 +1,5 @@
 ---
+cover: /covers/12-15-firebase-comments.svg
 title: "Gatsby blog comments using firebase tutorial - part 1"
 date: 2021-12-15
 tags:

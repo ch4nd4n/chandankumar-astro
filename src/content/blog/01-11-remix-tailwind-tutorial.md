@@ -1,4 +1,5 @@
 ---
+cover: /covers/01-11-remix-tailwind-tutorial.svg
 title: "Remix: Tailwind CSS integration tutorial"
 date: 2022-01-07
 tags:

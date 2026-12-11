@@ -1,0 +1,131 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="880" height="230" fill="#EFE7D6"/>
+
+  <!-- Crisp Double-Line Border -->
+  <rect x="6" y="6" width="868" height="218" fill="none" stroke="#1B1917" stroke-width="2.5"/>
+  <rect x="11" y="11" width="858" height="208" fill="none" stroke="#1B1917" stroke-width="1"/>
+
+  <!-- Left Forest Green Tree (Gatsby motif) representing old heavy stack -->
+  <g fill="#2D6A4F" stroke="#1B1917" stroke-width="2">
+    <!-- Trunk -->
+    <path d="M70,210 L70,120 L60,90 L80,90 L70,120 Z"/>
+    <!-- Foliage Layers (Stylized Gond tree canopy) -->
+    <path d="M35,90 C35,50 70,30 70,30 C70,30 105,50 105,90 C105,110 85,120 70,120 C55,120 35,110 35,90 Z"/>
+  </g>
+  <!-- Tree 1 Interior Patterns -->
+  <!-- Dots -->
+  <circle cx="70" cy="50" r="3" fill="#EFE7D6"/>
+  <circle cx="55" cy="70" r="2.5" fill="#EFE7D6"/>
+  <circle cx="85" cy="70" r="2.5" fill="#EFE7D6"/>
+  <circle cx="70" cy="90" r="3" fill="#EFE7D6"/>
+  <!-- Dashes & Waves -->
+  <path d="M45,80 Q70,95 95,80" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+  <path d="M50,60 Q70,75 90,60" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+
+  <!-- Right Sacred Tree (Astro motif) representing modern light stack -->
+  <g fill="#C84B31" stroke="#1B1917" stroke-width="2">
+    <!-- Trunk -->
+    <path d="M810,210 L810,110 L800,80 L820,80 L810,110 Z"/>
+    <!-- Foliage Layers -->
+    <path d="M765,80 C765,35 810,20 810,20 C810,20 855,35 855,80 C855,105 830,115 810,115 C790,115 765,105 765,80 Z"/>
+  </g>
+  <!-- Tree 2 Interior Patterns -->
+  <circle cx="810" cy="45" r="3" fill="#EFE7D6"/>
+  <circle cx="790" cy="70" r="2.5" fill="#EFE7D6"/>
+  <circle cx="830" cy="70" r="2.5" fill="#EFE7D6"/>
+  <circle cx="810" cy="90" r="3" fill="#EFE7D6"/>
+  <path d="M780,60 Q810,75 840,60" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+  <path d="M775,85 Q810,100 845,85" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+
+  <!-- Central Migration Subject: Bold Dark Bird in Flight (representing transition from Gatsby to Astro) -->
+  <g fill="#1B1917" stroke="#1B1917" stroke-width="2">
+    <!-- Body & Head -->
+    <path d="M440,115 C425,110 400,95 385,80 C395,95 410,110 425,120 C405,120 375,115 350,110 C375,125 415,130 440,135 C450,115 450,115 440,115 Z"/>
+    <!-- Beak -->
+    <polygon points="385,80 370,75 380,85"/>
+    <!-- Sweeping Wings (Gond tribal stylized bird wings) -->
+    <path d="M430,115 C450,70 480,40 520,35 C490,65 470,90 460,115 Z"/>
+    <path d="M455,135 C485,160 525,175 565,180 C530,165 490,145 465,135 Z"/>
+    <!-- Tail Feathers -->
+    <polygon points="440,135 500,125 510,135 490,145 445,135"/>
+  </g>
+
+  <!-- Bird Interior Fill Patterns (Gond style: Terracotta and Turmeric Ochre shapes inside the dark silhouette) -->
+  <!-- Wing 1 Fill & Patterns (Terracotta) -->
+  <path d="M435,110 C450,75 475,50 510,42 C485,68 465,90 455,112 Z" fill="#C84B31" stroke="#1B1917" stroke-width="1.5"/>
+  <circle cx="475" cy="70" r="2.5" fill="#EFE7D6"/>
+  <circle cx="490" cy="55" r="2" fill="#EFE7D6"/>
+  <line x1="460" y1="95" x2="480" y2="75" stroke="#EFE7D6" stroke-width="2"/>
+
+  <!-- Wing 2 Fill & Patterns (Turmeric Ochre) -->
+  <path d="M455,138 C480,158 515,170 555,176 C525,162 490,145 465,135 Z" fill="#E09F24" stroke="#1B1917" stroke-width="1.5"/>
+  <circle cx="490" cy="155" r="2.5" fill="#1B1917"/>
+  <circle cx="520" cy="165" r="2" fill="#1B1917"/>
+  <path d="M475,145 Q500,160 535,170" fill="none" stroke="#1B1917" stroke-width="2"/>
+
+  <!-- Body Fill & Patterns (Forest Green segment) -->
+  <path d="M420,115 C410,110 395,95 388,85 C400,100 415,115 425,122 C415,122 400,120 380,112 C400,122 415,124 425,125 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="1.5"/>
+  <circle cx="405" cy="105" r="2" fill="#EFE7D6"/>
+  <circle cx="395" cy="95" r="2" fill="#EFE7D6"/>
+
+  <!-- Tail Feathers Fill (Terracotta) -->
+  <polygon points="450,136 495,129 502,136 488,141 453,136" fill="#C84B31" stroke="#1B1917" stroke-width="1"/>
+  <line x1="460" y1="135" x2="465" y2="140" stroke="#EFE7D6" stroke-width="1.5"/>
+  <line x1="475" y1="133" x2="480" y2="138" stroke="#EFE7D6" stroke-width="1.5"/>
+
+  <!-- Second Migrating Bird (Smaller, representing the target state: Astro) -->
+  <g fill="#1B1917" stroke="#1B1917" stroke-width="1.5">
+    <path d="M630,85 C620,82 605,72 595,62 C602,72 612,82 622,88 C610,88 592,85 575,82 C592,92 615,95 630,98 C635,85 635,85 630,85 Z"/>
+    <polygon points="595,62 585,58 592,66"/>
+    <path d="M620,88 C632,58 652,38 678,35 C658,52 642,70 635,88 Z" fill="#C84B31"/>
+    <path d="M628,96 C642,112 662,122 685,125 C665,115 645,102 632,96 Z" fill="#E09F24"/>
+  </g>
+  <!-- Small Bird Details -->
+  <circle cx="650" cy="50" r="1.5" fill="#EFE7D6"/>
+  <circle cx="655" cy="112" r="1.5" fill="#1B1917"/>
+
+  <!-- Ground Line with Gond Rhythmic Dash Pattern -->
+  <line x1="16" y1="210" x2="864" y2="210" stroke="#1B1917" stroke-width="3"/>
+  <line x1="16" y1="215" x2="864" y2="215" stroke="#1B1917" stroke-width="1"/>
+  <!-- Repeating ground chevrons/triangles -->
+  <polygon points="70,210 80,200 90,210" fill="#C84B31"/>
+  <polygon points="130,210 140,200 150,210" fill="#2D6A4F"/>
+  <polygon points="190,210 200,200 210,210" fill="#E09F24"/>
+  <polygon points="250,210 260,200 270,210" fill="#C84B31"/>
+  <polygon points="310,210 320,200 330,210" fill="#2D6A4F"/>
+  <polygon points="370,210 380,200 390,210" fill="#E09F24"/>
+  <polygon points="430,210 440,200 450,210" fill="#C84B31"/>
+  <polygon points="490,210 500,200 510,210" fill="#2D6A4F"/>
+  <polygon points="550,210 560,200 570,210" fill="#E09F24"/>
+  <polygon points="610,210 620,200 630,210" fill="#C84B31"/>
+  <polygon points="670,210 680,200 690,210" fill="#2D6A4F"/>
+  <polygon points="730,210 740,200 750,210" fill="#E09F24"/>
+  <polygon points="790,210 800,200 810,210" fill="#C84B31"/>
+
+  <!-- Sky Fill Elements (Traditional Gond celestial/nature dots and dashes representing transition journey) -->
+  <g fill="#C84B31">
+    <circle cx="200" cy="60" r="4"/>
+    <circle cx="260" cy="40" r="3"/>
+    <circle cx="320" cy="70" r="3.5"/>
+    <circle cx="720" cy="50" r="4"/>
+    <circle cx="750" cy="80" r="3"/>
+  </g>
+  <g fill="#E09F24">
+    <circle cx="150" cy="80" r="3"/>
+    <circle cx="230" cy="50" r="3.5"/>
+    <circle cx="290" cy="90" r="3"/>
+    <circle cx="680" cy="70" r="3"/>
+    <circle cx="780" cy="45" r="3.5"/>
+  </g>
+  <g fill="#2D6A4F">
+    <circle cx="175" cy="45" r="3"/>
+    <circle cx="280" cy="60" r="2.5"/>
+    <circle cx="700" cy="35" r="3"/>
+    <circle cx="760" cy="65" r="2.5"/>
+  </g>
+
+  <!-- Flight Path Wave Lines (Connecting old stack to new stack across the banner) -->
+  <path d="M105,75 C200,20 300,120 370,80" fill="none" stroke="#2D6A4F" stroke-width="2" stroke-dasharray="6,6"/>
+  <path d="M635,80 C700,40 730,100 765,75" fill="none" stroke="#C84B31" stroke-width="2" stroke-dasharray="6,6"/>
+</svg>

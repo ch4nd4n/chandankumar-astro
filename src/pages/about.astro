@@ -1,37 +1,45 @@
 ---
 /**
- * about.astro — About page.
- * C1: "Hello, world." hero in accent. Sections № 01–03 with leading icons.
+ * about.astro — About page, Pardhan Gond design.
+ * Double-bordered article card with three numbered sections.
  */
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Icon from '../components/Icon.astro';
+
+const SOCIAL = [
+  { icon: 'x',         label: 'Twitter',   handle: '@ch4nd4n', href: 'https://twitter.com/ch4nd4n'   },
+  { icon: 'instagram', label: 'Instagram', handle: '@ch4nd4n', href: 'https://instagram.com/ch4nd4n' },
+  { icon: 'github',    label: 'GitHub',    handle: 'ch4nd4n',  href: 'https://github.com/ch4nd4n'    },
+  { icon: 'rss',       label: 'RSS',       handle: 'Feed',     href: '/rss.xml'                      },
+];
+import '../styles/gond.css';
+
 ---
 
 <BaseLayout title="About" description="About Chandan Kumar — software engineer in Bangalore.">
-  <!-- Hero -->
-  <header class="about-hero">
-    <div class="about-eyebrow">
-      <Icon name="dot" size={9} />
-      <span>ABOUT</span>
-      <span class="divider">·</span>
-      <Icon name="mapPin" size={12} stroke={1.6} />
-      <span>Bangalore, IN</span>
-    </div>
-    <h1 class="about-title">Hello,<br /><span class="accent">world.</span></h1>
-  </header>
+  <Fragment slot="head">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Inconsolata:wght@500;700&family=Work+Sans:ital,wght@0,400;0,500;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </Fragment>
 
-  <!-- Sections -->
-  <div class="sections">
+  <main class="gond gond-about">
+    <article class="about-card">
+      <h1 class="about-title">Hello, world.</h1>
 
-    <section class="about-section">
-      <div class="section-label">
-        <div class="section-num">
-          <Icon name="pen" size={15} stroke={1.7} />
-          <span>№ 01</span>
-        </div>
-        <span class="label-text">Who</span>
+      <div class="gond-divider" aria-hidden="true">
+        <span class="line"></span>
+        <span class="dot" style="background: var(--g-terracotta);"></span>
+        <span class="dot" style="background: var(--g-ochre);"></span>
+        <span class="dot" style="background: var(--g-forest);"></span>
+        <span class="line"></span>
       </div>
-      <div class="section-body">
+
+      <section class="block" aria-labelledby="who">
+        <h2 id="who" class="block-title">№ 01 — Who</h2>
         <p>
           If it isn't obvious; name Chandan Kumar. Age is inconsistent, albeit
           consistently been (more or less) in Bangalore. I work as a Software
@@ -42,18 +50,10 @@ import Icon from '../components/Icon.astro';
           stack. IMO optimizing application performance is exciting, tiring and
           painfully tiring, sometimes.
         </p>
-      </div>
-    </section>
+      </section>
 
-    <section class="about-section">
-      <div class="section-label">
-        <div class="section-num">
-          <Icon name="code" size={15} stroke={1.7} />
-          <span>№ 02</span>
-        </div>
-        <span class="label-text">Site</span>
-      </div>
-      <div class="section-body">
+      <section class="block" aria-labelledby="site">
+        <h2 id="site" class="block-title">№ 02 — Site</h2>
         <p>
           Powered by Astro. Plain old HTML, topped with CSS and a touch of
           JavaScript. The design system lives at chandankumar.com/ds.
@@ -62,136 +62,71 @@ import Icon from '../components/Icon.astro';
           <del>I would like to make this PWA but thats for another time.</del>{' '}
           PWA is an ongoing process and I hope to keep adding something over time.
         </p>
-      </div>
-    </section>
+      </section>
 
-    <section class="about-section">
-      <div class="section-label">
-        <div class="section-num">
-          <Icon name="rss" size={15} stroke={1.7} />
-          <span>№ 03</span>
-        </div>
-        <span class="label-text">Find me</span>
-      </div>
-      <div class="section-body">
-        <div class="social-grid">
-          {[
-            { icon: 'x',         label: 'Twitter',   handle: '@ch4nd4n', href: 'https://twitter.com/ch4nd4n'   },
-            { icon: 'instagram', label: 'Instagram',  handle: '@ch4nd4n', href: 'https://instagram.com/ch4nd4n' },
-            { icon: 'github',    label: 'GitHub',     handle: 'ch4nd4n',  href: 'https://github.com/ch4nd4n'    },
-            { icon: 'rss',       label: 'RSS',        handle: 'Feed',     href: '/rss.xml'                      },
-          ].map(s => (
-            <a href={s.href} class="social-row" target={s.href.startsWith('http') ? '_blank' : undefined} rel="noopener">
-              <Icon name={s.icon} size={17} stroke={1.6} class="social-icon" />
-              <span class="social-label">{s.label}</span>
-              <span class="social-handle">{s.handle}</span>
-              <Icon name="arrowUR" size={12} stroke={1.8} class="social-arrow" />
-            </a>
+      <section class="block" aria-labelledby="find">
+        <h2 id="find" class="block-title">№ 03 — Find me</h2>
+        <ul class="social-list">
+          {SOCIAL.map(s => (
+            <li>
+              <a href={s.href} class="social-row" target={s.href.startsWith('http') ? '_blank' : undefined} rel={s.href.startsWith('http') ? 'noopener' : undefined}>
+                <Icon name={s.icon} size={17} stroke={1.6} />
+                <span class="social-label">{s.label}</span>
+                <span class="social-handle">{s.handle}</span>
+                <Icon name="arrowUR" size={12} stroke={1.8} />
+              </a>
+            </li>
           ))}
-        </div>
-      </div>
-    </section>
-
-  </div>
+        </ul>
+      </section>
+    </article>
+  </main>
 </BaseLayout>
 
 <style>
-  .about-hero {
-    padding: var(--space-12) 0 var(--space-8);
-    border-bottom: 1px solid var(--border);
-  }
-
-  .about-eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-    font-size: 13px;
-    font-weight: 700;
-    color: var(--accent);
-    letter-spacing: 0.18em;
-    margin-bottom: var(--space-6);
-  }
-  .divider { color: var(--text-muted); }
-
+.gond-about { padding: var(--space-8) 0 var(--space-12); }
   .about-title {
-    font-size: clamp(72px, 11vw, 144px);
+    font-family: var(--font-display);
     font-weight: 800;
-    letter-spacing: -0.045em;
-    line-height: 0.85;
-    margin: 0;
-    color: var(--text-primary);
+    font-size: 2.6rem;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--g-text);
+    text-wrap: balance;
   }
-  .accent { color: var(--accent); }
-
-  /* ── Sections ── */
-  .sections { display: flex; flex-direction: column; }
-
-  .about-section {
-    display: grid;
-    grid-template-columns: 200px 1fr;
-    gap: var(--space-12);
-    align-items: start;
-    padding: var(--space-8) 0;
-    border-bottom: 1px solid var(--border);
+  .about-card { padding: 2.15rem 2.25rem; background: var(--g-surface); border: 2px solid var(--g-ink); outline: 1px solid var(--g-ink); outline-offset: -6px; }
+  .block { margin-bottom: 2rem; }
+  .block-title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.45rem;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.85rem;
+    text-wrap: balance;
   }
-
-  .section-label { padding-top: 4px; }
-
-  .section-num {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    font-size: 13px;
-    font-weight: 700;
-    color: var(--accent);
-  }
-
-  .label-text {
-    display: block;
-    margin-top: 8px;
-    font-size: 12px;
-    color: var(--text-muted);
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    font-weight: 500;
-  }
-
-  .section-body {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-4);
-  }
-  .section-body p {
-    font-size: var(--text-base);
-    line-height: var(--leading-relaxed);
-  }
-
-  /* ── Social grid ── */
-  .social-grid { display: flex; flex-direction: column; }
-
+  .block p { font-size: 1.02rem; line-height: 1.7; margin-bottom: 1.15rem; }
+  .social-list { list-style: none; margin: 0; padding: 0; border: 2px solid var(--g-ink); background: var(--g-canvas); }
+  .social-list li + li { border-top: 1.5px solid var(--g-ink); }
   .social-row {
     display: grid;
-    grid-template-columns: 20px 100px 1fr 16px;
-    gap: var(--space-3);
+    grid-template-columns: 22px 120px 1fr 14px;
+    gap: 0.75rem;
     align-items: center;
-    padding: var(--space-3) 0;
-    border-bottom: 1px solid var(--border);
-    color: var(--text-primary);
+    padding: 0.8rem 1rem;
+    color: var(--g-text);
     text-decoration: none;
-    font-size: 16px;
-    transition: color var(--duration-fast) var(--easing-standard);
+    font-size: 1rem;
+    touch-action: manipulation;
   }
-  .social-row:last-child { border-bottom: none; }
-  .social-row:hover { color: var(--accent); }
-
-  :global(.social-icon) { color: var(--text-muted); }
-  .social-label          { font-weight: 500; }
-  .social-handle         { color: var(--text-muted); }
-  :global(.social-arrow) { color: var(--text-muted); }
-
+  .social-row:hover { background: var(--g-ink); color: var(--g-canvas); }
+  .social-row:hover .social-handle { color: var(--g-canvas); }
+  .social-label { font-family: var(--font-mono); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.85rem; }
+  .social-handle { font-family: var(--font-mono); color: var(--g-muted); font-size: 0.85rem; }
   @media (max-width: 640px) {
-    .about-section { grid-template-columns: 1fr; gap: var(--space-4); }
-    .social-row    { grid-template-columns: 20px 1fr 16px; }
+    .about-card { padding: 1.35rem 1.15rem; }
+    .about-title { font-size: 2rem; }
+    .social-row { grid-template-columns: 22px 1fr 14px; }
     .social-handle { display: none; }
   }
 </style>

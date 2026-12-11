@@ -1,0 +1,123 @@
+<svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="880" height="230" fill="#EFE7D6"/>
+
+  <!-- Gond Double-Line Border -->
+  <rect x="8" y="8" width="864" height="214" fill="none" stroke="#1B1917" stroke-width="4"/>
+  <rect x="14" y="14" width="852" height="202" fill="none" stroke="#1B1917" stroke-width="1.5"/>
+
+  <!-- Border Inner Corner Triangles & Dot Embellishments -->
+  <polygon points="8,8 30,8 8,30" fill="#1B1917"/>
+  <polygon points="872,8 850,8 872,30" fill="#1B1917"/>
+  <polygon points="8,222 30,222 8,200" fill="#1B1917"/>
+  <polygon points="872,222 850,222 872,200" fill="#1B1917"/>
+
+  <!-- ================= LEFT SIDE: GOND TREE & RUBY GEM SYMBOLISM ================= -->
+  <g id="gond-tree">
+    <!-- Roots / Base -->
+    <path d="M 60 214 Q 75 190 90 214 M 90 214 Q 105 190 120 214 M 120 214 Q 135 190 150 214" fill="none" stroke="#1B1917" stroke-width="3"/>
+    
+    <!-- Tree Trunk -->
+    <path d="M 85 200 L 90 80 L 120 80 L 125 200 Z" fill="#2D6A4F" stroke="#1B1917" stroke-width="3"/>
+    <!-- Trunk Patterns: Parallel Dashes -->
+    <line x1="93" y1="190" x2="117" y2="190" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="93" y1="170" x2="117" y2="170" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="93" y1="150" x2="117" y2="150" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="93" y1="130" x2="117" y2="130" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="93" y1="110" x2="117" y2="110" stroke="#EFE7D6" stroke-width="2"/>
+    <line x1="93" y1="90" x2="117" y2="90" stroke="#EFE7D6" stroke-width="2"/>
+
+    <!-- Sacred Tree Canopy (Ruby Gem Diamond Shape) -->
+    <polygon points="105,20 180,80 105,140 30,80" fill="#C84B31" stroke="#1B1917" stroke-width="4"/>
+    
+    <!-- Canopy Interior Rhythmic Waves and Dots -->
+    <path d="M 45 80 Q 75 60 105 80 Q 135 100 165 80" fill="none" stroke="#EFE7D6" stroke-width="3"/>
+    <path d="M 60 55 Q 85 40 105 55 Q 125 70 150 55" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+    <path d="M 60 105 Q 85 120 105 105 Q 125 90 150 105" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+    
+    <!-- Canopy Dots -->
+    <circle cx="105" cy="80" r="6" fill="#E09F24"/>
+    <circle cx="80" cy="80" r="4" fill="#EFE7D6"/>
+    <circle cx="130" cy="80" r="4" fill="#EFE7D6"/>
+    <circle cx="105" cy="50" r="4" fill="#EFE7D6"/>
+    <circle cx="105" cy="110" r="4" fill="#EFE7D6"/>
+  </g>
+
+
+  <!-- ================= CENTER: HEROKU CLOUD (Gond Bird/Cloud motif) ================= -->
+  <g id="gond-cloud">
+    <!-- Cloud Silhouette -->
+    <path d="M 330 140 
+             C 310 140 295 125 295 105 
+             C 295 90  308 77  323 75 
+             C 333 55  355 40  380 40 
+             C 405 40  427 55  437 75 
+             C 452 77  465 90  465 105 
+             C 465 125 450 140 430 140 
+             Z" 
+          fill="#2D6A4F" stroke="#1B1917" stroke-width="4"/>
+
+    <!-- Cloud Internal Details: Wave lines & Dots -->
+    <path d="M 320 110 Q 380 90 440 110" fill="none" stroke="#EFE7D6" stroke-width="2.5"/>
+    <path d="M 330 90 Q 380 75 430 90" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+    <path d="M 350 70 Q 380 60 410 70" fill="none" stroke="#EFE7D6" stroke-width="2"/>
+
+    <!-- Cloud Gond Dots -->
+    <circle cx="380" cy="90" r="7" fill="#E09F24"/>
+    <circle cx="340" cy="100" r="4" fill="#EFE7D6"/>
+    <circle cx="420" cy="100" r="4" fill="#EFE7D6"/>
+    <circle cx="380" cy="120" r="4" fill="#EFE7D6"/>
+    <circle cx="380" cy="65" r="4" fill="#EFE7D6"/>
+  </g>
+
+
+  <!-- ================= RIGHT SIDE: REDIS STACK (Gond Totem / Animal Stack) ================= -->
+  <g id="gond-redis-stack">
+    <!-- Base Totem Pillar -->
+    <rect x="700" y="40" width="110" height="150" fill="#E09F24" stroke="#1B1917" stroke-width="4"/>
+
+    <!-- Stack Layers (Representing Redis in-memory data structures) -->
+    <line x1="700" y1="78" x2="810" y2="78" stroke="#1B1917" stroke-width="4"/>
+    <line x1="700" y1="116" x2="810" y2="116" stroke="#1B1917" stroke-width="4"/>
+    <line x1="700" y1="154" x2="810" y2="154" stroke="#1B1917" stroke-width="4"/>
+
+    <!-- Layer 1 Patterns (Dashes) -->
+    <line x1="715" y1="59" x2="795" y2="59" stroke="#1B1917" stroke-width="2"/>
+    <line x1="730" y1="52" x2="780" y2="52" stroke="#1B1917" stroke-width="2"/>
+
+    <!-- Layer 2 Patterns (Waves) -->
+    <path d="M 715 97 Q 755 87 795 97" fill="none" stroke="#1B1917" stroke-width="2"/>
+
+    <!-- Layer 3 Patterns (Dots) -->
+    <circle cx="735" cy="135" r="4" fill="#C84B31"/>
+    <circle cx="755" cy="135" r="4" fill="#C84B31"/>
+    <circle cx="775" cy="135" r="4" fill="#C84B31"/>
+
+    <!-- Layer 4 Patterns (Chevrons) -->
+    <polyline points="720,178 755,166 790,178" fill="none" stroke="#1B1917" stroke-width="2"/>
+  </g>
+
+
+  <!-- ================= CONNECTIVE GOND FLORA & FAUNA (FLOWING VINES & BIRDS) ================= -->
+  <!-- Left-to-Center Connecting Vine -->
+  <path d="M 180 110 Q 240 160 295 120" fill="none" stroke="#1B1917" stroke-width="3"/>
+  <!-- Vine Leaves / Dots -->
+  <circle cx="210" cy="138" r="5" fill="#C84B31"/>
+  <path d="M 205 138 Q 210 128 220 133" fill="none" stroke="#1B1917" stroke-width="2"/>
+  
+  <circle cx="255" cy="148" r="5" fill="#2D6A4F"/>
+  <path d="M 250 148 Q 255 138 265 143" fill="none" stroke="#1B1917" stroke-width="2"/>
+
+  <!-- Center-to-Right Connecting Vine -->
+  <path d="M 465 110 Q 580 50 700 90" fill="none" stroke="#1B1917" stroke-width="3"/>
+  <!-- Vine Leaves / Dots -->
+  <circle cx="550" cy="72" r="5" fill="#C84B31"/>
+  <path d="M 545 72 Q 550 62 560 67" fill="none" stroke="#1B1917" stroke-width="2"/>
+
+  <circle cx="620" cy="70" r="5" fill="#2D6A4F"/>
+  <path d="M 615 70 Q 620 60 630 65" fill="none" stroke="#1B1917" stroke-width="2"/>
+
+  <!-- Lower Ground / Horizon Gond Dash Line -->
+  <line x1="30" y1="205" x2="850" y2="205" stroke="#1B1917" stroke-width="2" stroke-dasharray="8 6"/>
+
+</svg>

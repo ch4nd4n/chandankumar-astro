@@ -1,4 +1,5 @@
 ---
+cover: /covers/2014-05-26-inkscape-wouldnt-start-libgtkmm-2-dot-4-so-cant-be-loaded.svg
 title: "Inkscape wouldn't start libgtkmm-2.4.so can't be loaded"
 date: 2014-05-26
 tags: 

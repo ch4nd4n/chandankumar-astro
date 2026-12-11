@@ -1,4 +1,5 @@
 ---
+cover: /covers/macro-photography-focus-stacking.svg
 title: "Macro Photography: Focus Stacking"
 date: 2020-05-16
 tags:
