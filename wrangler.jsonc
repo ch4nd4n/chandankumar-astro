@@ -1,0 +1,10 @@
+{
+  // Assets-only Worker: serves the static Astro build in dist/.
+  // No `main` entry, because the site has no server code.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "chandankumar-astro",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./dist"
+  }
+}
