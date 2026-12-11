@@ -16,7 +16,8 @@ const active = (href: string) =>
 
 <header class="nav">
   <a href="/" class="wordmark" aria-label="Chandan Kumar — home">
-    Chandan <span class="accent">Kumar</span>
+    <img src="/ck-logo.svg" alt="" width="28" height="28" class="logo-mark" />
+    <span>Chandan <span class="accent">Kumar</span></span>
   </a>
 
   <nav class="links" aria-label="Site navigation">
@@ -79,7 +80,15 @@ const active = (href: string) =>
     flex-wrap: wrap;
   }
 
+  .logo-mark {
+    display: block;
+    flex-shrink: 0;
+  }
+
   .wordmark {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     font-size: 17px;
     font-weight: 700;
     letter-spacing: -0.02em;

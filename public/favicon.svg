@@ -1,4 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ck">
-  <rect width="64" height="64" fill="#F4EFE6"></rect>
-  <text x="50%" y="50%" text-anchor="middle" dominant-baseline="central" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="34" fill="#D62828" letter-spacing="-0.04em">ck</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 669 660" width="669" height="660" role="img" aria-label="CK logo">
+  <title>CK logo</title>
+  <g fill="none" stroke="#1d1d1d" stroke-width="62" stroke-linecap="round" stroke-linejoin="round">
+    <!-- top arc -->
+    <path id="ck-arc" pathLength="100" d="M262 252 C228 236 212 196 212 152 C214 92 268 58 330 58 C412 60 470 120 470 210 C470 240 452 254 428 246 C412 240 412 222 424 216"/>
+    <!-- horizontal bar -->
+    <path id="ck-bar" pathLength="100" d="M190 366 C260 346 340 348 400 366 C450 380 486 372 492 368"/>
+    <!-- V strokes -->
+    <path id="ck-vee-left" pathLength="100" d="M190 596 C212 512 246 450 312 426"/>
+    <path id="ck-vee-right" pathLength="100" d="M312 426 C362 458 420 520 460 574"/>
+  </g>
 </svg>
